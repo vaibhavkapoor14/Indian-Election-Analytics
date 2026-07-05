@@ -1,0 +1,13 @@
+party_id,party_name,alliance,ideology_tag
+1,National Progress Congress,National Unity Front,Centrist
+2,Bharat Development Alliance,National Unity Front,Center-right
+3,People's Justice Party,Progressive Coalition,Center-left
+4,Samyukta Kisan Morcha,Progressive Coalition,Agrarian
+5,Rashtriya Samaj Dal,Regional Bloc,Regional
+6,Loktantrik Ekta Party,Regional Bloc,Regional
+7,Swaraj Nirman Party,Independent Bloc,Populist
+8,Communist Workers Front,Left Alliance,Left
+9,Bahujan Mukti Morcha,Social Justice Front,Social Justice
+10,Green Bharat Party,Independent Bloc,Environmentalist
+11,Rashtriya Vikas Dal,National Unity Front,Nationalist
+12,Independent,None,N/A

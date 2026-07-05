@@ -1,0 +1,2173 @@
+election_id,year,state_name,constituency_id,constituency_name,winner_name,winner_party_id,runner_up_name,runner_up_party_id,margin_votes,margin_pct
+1,2009,Assam,32,Assam - 05,Rajesh Nair,9,Ananya Kumar,7,40,0.0
+1,2009,Dadra and Nagar Haveli and Daman and Diu,528,Dadra and Nagar Haveli and Daman and Diu - 02,Riya Sharma,6,Neha Kumar,2,384,0.03
+1,2009,Haryana,125,Haryana - 05,Priya Sheikh,4,Ishaan Iyer,4,504,0.04
+1,2009,Uttar Pradesh,445,Uttar Pradesh - 48,Meera Chauhan,8,Manpreet Yadav,11,538,0.04
+1,2009,Karnataka,171,Karnataka - 23,Rajesh Choudhary,6,Sanjay Fernandes,2,386,0.06
+1,2009,Uttar Pradesh,433,Uttar Pradesh - 36,Sunita Reddy,9,Lakshmi Desai,6,695,0.08
+1,2009,Uttar Pradesh,435,Uttar Pradesh - 38,Ramesh Kumar,6,Arjun Sangma,7,1639,0.12
+1,2009,Meghalaya,276,Meghalaya - 01,Mary Yadav,9,Radha Rao,6,1315,0.13
+1,2009,Bihar,61,Bihar - 20,Aditya Sheikh,2,Pooja Khan,9,1214,0.14
+1,2009,Karnataka,152,Karnataka - 04,Deepak Malhotra,9,Sunita Kumar,2,1546,0.15
+1,2009,Kerala,177,Kerala - 01,Deepak Mukherjee,2,Priya Yadav,4,1214,0.15
+1,2009,Uttar Pradesh,403,Uttar Pradesh - 06,Aadhya Shah,8,Kavita Thomas,6,1741,0.15
+1,2009,West Bengal,510,West Bengal - 28,Neha Rao,9,George Verma,2,1727,0.16
+1,2009,Bihar,51,Bihar - 10,Suresh Yadav,9,Mary Thomas,1,1332,0.18
+1,2009,Uttar Pradesh,469,Uttar Pradesh - 72,Neha Shah,2,Anil Choudhary,9,1462,0.18
+1,2009,Andhra Pradesh,12,Andhra Pradesh - 12,Saanvi Marak,2,Elizabeth Kumar,8,1857,0.19
+1,2009,Chhattisgarh,85,Chhattisgarh - 04,Krishna Iyer,1,Reyansh Iyer,4,2932,0.19
+1,2009,Uttar Pradesh,431,Uttar Pradesh - 34,Harpreet Patel,1,Harpreet Ansari,6,2077,0.19
+1,2009,Rajasthan,322,Rajasthan - 09,Pooja Patel,2,Gurpreet Fernandes,7,2524,0.21
+1,2009,Odisha,298,Odisha - 19,Aadhya Marak,7,Farhan Sharma,7,3135,0.25
+1,2009,Karnataka,153,Karnataka - 05,Diya Khan,9,Sanjay Ansari,8,3082,0.26
+1,2009,Madhya Pradesh,206,Madhya Pradesh - 10,Sunita Choudhary,9,Elizabeth Malhotra,8,2675,0.26
+1,2009,Telangana,391,Telangana - 13,Neha Gupta,6,Manpreet Mukherjee,9,3938,0.29
+1,2009,Uttar Pradesh,460,Uttar Pradesh - 63,Zoya Nair,9,Elizabeth Nair,8,2590,0.29
+1,2009,West Bengal,485,West Bengal - 03,Thomas Chauhan,9,Lakshmi Lyngdoh,2,4401,0.29
+1,2009,Bihar,57,Bihar - 16,Neha Kapoor,6,Lakshmi Malhotra,7,3271,0.31
+1,2009,Assam,30,Assam - 03,Gurpreet Kumar,5,Rohan Khan,11,4169,0.32
+1,2009,Bihar,65,Bihar - 24,Ayesha Naidu,7,Aadhya Kapoor,2,4402,0.32
+1,2009,West Bengal,511,West Bengal - 29,Arjun Yadav,2,Kavita Kulkarni,6,3378,0.32
+1,2009,Bihar,68,Bihar - 27,Farhan Menon,9,Reyansh Reddy,3,4217,0.33
+1,2009,Uttar Pradesh,425,Uttar Pradesh - 28,Kavya Das,2,Aditya Thomas,9,2862,0.33
+1,2009,Karnataka,173,Karnataka - 25,Zoya Sangma,9,Riya Marak,3,2888,0.34
+1,2009,Madhya Pradesh,215,Madhya Pradesh - 19,Anil Ao,7,Krishna Iyer,6,4362,0.35
+1,2009,Bihar,74,Bihar - 33,Lakshmi Iyer,9,George Malhotra,10,5155,0.41
+1,2009,Uttar Pradesh,441,Uttar Pradesh - 44,Riya Kumar,6,Vihaan Desai,2,5345,0.41
+1,2009,Rajasthan,325,Rajasthan - 12,Ishaan Marak,9,Anil Nair,7,4303,0.44
+1,2009,Maharashtra,265,Maharashtra - 40,Sunita Rao,9,Anil Yadav,7,3923,0.46
+1,2009,West Bengal,521,West Bengal - 39,Ishaan Chatterjee,2,Kavya Kulkarni,4,6116,0.46
+1,2009,Maharashtra,226,Maharashtra - 01,Kavya Sharma,8,Saanvi Patel,2,7732,0.47
+1,2009,Odisha,289,Odisha - 10,Aarav Das,9,Anil Nair,8,3728,0.49
+1,2009,Tamil Nadu,347,Tamil Nadu - 08,George Yadav,6,Thomas Naidu,7,3699,0.49
+1,2009,Uttar Pradesh,398,Uttar Pradesh - 01,Saanvi Nair,8,Gurpreet Chauhan,7,4587,0.5
+1,2009,Meghalaya,277,Meghalaya - 02,Riya Kumar,8,Ishaan Malhotra,2,4407,0.52
+1,2009,Assam,38,Assam - 11,Aditya Sangma,4,Ananya Pillai,2,7256,0.54
+1,2009,Assam,28,Assam - 01,Neha Menon,9,Pooja Fernandes,2,7463,0.56
+1,2009,Karnataka,154,Karnataka - 06,Anil Ao,3,Aditya Nair,4,6795,0.58
+1,2009,Tamil Nadu,348,Tamil Nadu - 09,Ishaan Gupta,9,Sanjay Sheikh,8,6252,0.59
+1,2009,Gujarat,120,Gujarat - 26,Neha Yadav,2,Aarav Lyngdoh,5,7732,0.6
+1,2009,Karnataka,164,Karnataka - 16,Kavita Das,9,Riya Iyer,7,4876,0.61
+1,2009,Uttar Pradesh,418,Uttar Pradesh - 21,Manpreet Das,7,Manpreet Pillai,9,5014,0.61
+1,2009,Andhra Pradesh,18,Andhra Pradesh - 18,Gurpreet Sharma,9,Zoya Iyer,9,8060,0.62
+1,2009,Gujarat,109,Gujarat - 15,Ayesha Naidu,4,Anil Verma,1,9871,0.62
+1,2009,West Bengal,495,West Bengal - 13,Neha Lyngdoh,1,Deepak D'Souza,6,9363,0.62
+1,2009,Chhattisgarh,91,Chhattisgarh - 10,Ananya Pillai,2,Krishna Rao,7,5146,0.63
+1,2009,Haryana,127,Haryana - 07,Saanvi Sheikh,9,Sanjay Bhatt,6,6597,0.64
+1,2009,Bihar,73,Bihar - 32,Imran Reddy,7,Vikram Bhatt,6,5596,0.65
+1,2009,Jharkhand,143,Jharkhand - 09,Neha Fernandes,2,Harpreet Bhatt,7,8344,0.65
+1,2009,Maharashtra,260,Maharashtra - 35,Mahesh Kulkarni,10,Lakshmi Sharma,6,8162,0.68
+1,2009,Tamil Nadu,345,Tamil Nadu - 06,Kavya Verma,7,Vikram Malhotra,2,8206,0.68
+1,2009,Gujarat,112,Gujarat - 18,Riya Mukherjee,6,Aarav Das,8,6442,0.69
+1,2009,Madhya Pradesh,216,Madhya Pradesh - 20,Zoya Malhotra,8,Meera Kulkarni,6,8110,0.69
+1,2009,West Bengal,524,West Bengal - 42,Ayesha Chatterjee,1,Priya D'Souza,4,9305,0.69
+1,2009,Jharkhand,141,Jharkhand - 07,Neha Thomas,7,Radha Verma,8,6193,0.71
+1,2009,West Bengal,490,West Bengal - 08,Pooja Gupta,10,Harpreet Bhatt,7,9885,0.73
+1,2009,Gujarat,113,Gujarat - 19,Sunita Nair,8,Zoya Sharma,7,9496,0.74
+1,2009,Uttar Pradesh,462,Uttar Pradesh - 65,Rajesh Nair,6,Kavita Shah,8,6866,0.74
+1,2009,Uttar Pradesh,432,Uttar Pradesh - 35,Diya Menon,2,Harpreet Joshi,6,8402,0.76
+1,2009,Tamil Nadu,361,Tamil Nadu - 22,Deepak Bhatt,1,Ishaan Lyngdoh,2,10490,0.79
+1,2009,Madhya Pradesh,219,Madhya Pradesh - 23,Sunita Marak,7,Rohan D'Souza,9,7870,0.8
+1,2009,Dadra and Nagar Haveli and Daman and Diu,527,Dadra and Nagar Haveli and Daman and Diu - 01,Reyansh Chauhan,2,Arjun Choudhary,7,10481,0.85
+1,2009,Gujarat,115,Gujarat - 21,Elizabeth Rao,6,Lakshmi Chauhan,7,8562,0.88
+1,2009,Kerala,191,Kerala - 15,Vihaan Yadav,1,Sunita Marak,7,8085,0.89
+1,2009,Maharashtra,252,Maharashtra - 27,Reyansh Chatterjee,7,Ananya Das,5,10796,0.91
+1,2009,Maharashtra,253,Maharashtra - 28,Meera Fernandes,7,Lakshmi Gupta,2,9758,0.91
+1,2009,West Bengal,488,West Bengal - 06,Suresh Lyngdoh,7,Manpreet Fernandes,2,11637,0.91
+1,2009,Jammu and Kashmir,536,Jammu and Kashmir - 01,Aadhya Thomas,8,Suresh Lyngdoh,7,9147,0.91
+1,2009,West Bengal,505,West Bengal - 23,Kavita Ansari,4,Aadhya Reddy,2,14535,0.93
+1,2009,Odisha,297,Odisha - 18,Sai Rao,2,Anil Joshi,1,8430,0.94
+1,2009,Punjab,309,Punjab - 09,Deepak Sheikh,3,Vikram Verma,5,10660,0.94
+1,2009,Uttarakhand,481,Uttarakhand - 04,Sunita Chauhan,7,Aarav Lyngdoh,6,10633,0.94
+1,2009,Karnataka,162,Karnataka - 14,Farhan Kapoor,1,Farhan Khan,2,12999,0.96
+1,2009,Uttar Pradesh,470,Uttar Pradesh - 73,Manpreet Rao,2,Suresh Kulkarni,9,8024,0.96
+1,2009,West Bengal,483,West Bengal - 01,Neha Shah,2,Rohan Desai,6,12777,0.96
+1,2009,Tamil Nadu,373,Tamil Nadu - 34,Riya Yadav,9,Aditya Marak,2,14619,0.97
+1,2009,Madhya Pradesh,201,Madhya Pradesh - 05,Ishaan Choudhary,2,Sanjay Sangma,8,7183,0.99
+1,2009,Maharashtra,269,Maharashtra - 44,Sanjay Reddy,9,Suresh Fernandes,8,13511,0.99
+1,2009,Odisha,281,Odisha - 02,Krishna Shah,5,Diya Yadav,5,16221,0.99
+1,2009,Telangana,389,Telangana - 11,Harpreet Das,6,Zoya Bhatt,9,10241,1.0
+1,2009,Karnataka,157,Karnataka - 09,Aarav Lyngdoh,4,Ishaan Naidu,6,13310,1.01
+1,2009,Bihar,49,Bihar - 08,Deepak Lyngdoh,2,Kavya Choudhary,6,11806,1.04
+1,2009,Andhra Pradesh,19,Andhra Pradesh - 19,Saanvi Joshi,2,Radha Singh,6,10198,1.06
+1,2009,West Bengal,494,West Bengal - 12,Arjun Ansari,6,Pooja Iyer,2,10944,1.07
+1,2009,Jharkhand,140,Jharkhand - 06,Gurpreet Sheikh,3,Reyansh Singh,4,17197,1.08
+1,2009,Odisha,282,Odisha - 03,Imran Lyngdoh,6,Mahesh Gupta,9,15680,1.1
+1,2009,Tamil Nadu,362,Tamil Nadu - 23,Sai Iyer,4,Radha Ansari,6,16588,1.1
+1,2009,Maharashtra,233,Maharashtra - 08,Riya Sharma,10,George D'Souza,5,8673,1.11
+1,2009,Odisha,290,Odisha - 11,Saanvi Malhotra,7,Imran Sheikh,2,13558,1.11
+1,2009,Maharashtra,268,Maharashtra - 43,Kavita D'Souza,9,Vivaan Singh,6,12508,1.12
+1,2009,Punjab,301,Punjab - 01,Aditya Reddy,6,Ayesha Chatterjee,8,13365,1.12
+1,2009,Bihar,77,Bihar - 36,Ramesh Kapoor,2,Mahesh Chatterjee,7,12279,1.14
+1,2009,Maharashtra,229,Maharashtra - 04,Deepak Verma,7,Saanvi Joshi,8,10926,1.17
+1,2009,Madhya Pradesh,209,Madhya Pradesh - 13,Deepak Choudhary,9,Sai Marak,7,16154,1.18
+1,2009,Delhi,530,Delhi - 02,Vikram Patel,9,Neha D'Souza,9,8740,1.18
+1,2009,Jharkhand,147,Jharkhand - 13,Vikram Ansari,2,Vivaan Kumar,6,13327,1.19
+1,2009,Uttar Pradesh,430,Uttar Pradesh - 33,Ayesha Khan,8,Deepak Kapoor,1,11441,1.19
+1,2009,Uttar Pradesh,468,Uttar Pradesh - 71,Gurpreet Patel,2,Imran Singh,7,16640,1.2
+1,2009,Rajasthan,314,Rajasthan - 01,Elizabeth Sharma,9,Rohan Joshi,2,12338,1.21
+1,2009,Bihar,50,Bihar - 09,Arjun Thomas,2,Neha Joshi,9,12980,1.22
+1,2009,Haryana,123,Haryana - 03,Diya Lyngdoh,8,Elizabeth Naidu,2,17764,1.25
+1,2009,Uttar Pradesh,427,Uttar Pradesh - 30,Vivaan Reddy,7,Pooja Patel,3,12636,1.25
+1,2009,Uttar Pradesh,407,Uttar Pradesh - 10,Diya Shah,2,Anil Joshi,7,13965,1.26
+1,2009,Gujarat,117,Gujarat - 23,Aditya Naidu,6,Sai Kulkarni,1,15564,1.31
+1,2009,Uttar Pradesh,416,Uttar Pradesh - 19,Imran Bhatt,6,Priya Malhotra,9,21796,1.31
+1,2009,Jammu and Kashmir,537,Jammu and Kashmir - 02,Riya Verma,6,Sanjay Iyer,7,12390,1.33
+1,2009,Telangana,395,Telangana - 17,Kavita D'Souza,6,Priya Patel,9,9742,1.34
+1,2009,Uttarakhand,482,Uttarakhand - 05,Arjun Chatterjee,10,Ramesh Kumar,8,14805,1.34
+1,2009,Gujarat,104,Gujarat - 10,Sunita D'Souza,7,Harpreet Kulkarni,11,18233,1.37
+1,2009,Odisha,294,Odisha - 15,Lakshmi Thomas,2,Aadhya Gupta,8,15981,1.41
+1,2009,Assam,39,Assam - 12,Farhan Reddy,2,Radha Lyngdoh,7,23829,1.42
+1,2009,Madhya Pradesh,198,Madhya Pradesh - 02,Farhan Fernandes,6,Ayesha Verma,8,15215,1.42
+1,2009,Chhattisgarh,82,Chhattisgarh - 01,Gurpreet Ao,6,Sai Fernandes,1,16209,1.43
+1,2009,Gujarat,118,Gujarat - 24,Vihaan Malhotra,7,Deepak Marak,2,16157,1.43
+1,2009,Maharashtra,232,Maharashtra - 07,Vikram Patel,1,Arjun Kapoor,7,10572,1.43
+1,2009,Tamil Nadu,365,Tamil Nadu - 26,Kavita Khan,9,Ramesh Iyer,6,15437,1.43
+1,2009,Bihar,79,Bihar - 38,Pooja Chauhan,1,Manpreet Pillai,3,16478,1.44
+1,2009,Jharkhand,136,Jharkhand - 02,Reyansh Reddy,2,Diya Menon,9,13843,1.44
+1,2009,Uttar Pradesh,455,Uttar Pradesh - 58,Krishna Marak,3,Arjun Mukherjee,6,19722,1.44
+1,2009,Bihar,63,Bihar - 22,Lakshmi Reddy,2,Sunita Ansari,7,19671,1.46
+1,2009,Karnataka,176,Karnataka - 28,Vihaan Das,8,Ramesh Chatterjee,8,18412,1.46
+1,2009,Rajasthan,319,Rajasthan - 06,Rohan Mukherjee,5,Mary Shah,7,14132,1.48
+1,2009,Puducherry,543,Puducherry - 01,Anil Sheikh,4,Harpreet Naidu,3,13712,1.5
+1,2009,Karnataka,155,Karnataka - 07,Radha Bhatt,6,Manpreet Pillai,6,16086,1.51
+1,2009,Chandigarh,526,Chandigarh - 01,Krishna Fernandes,2,Gurpreet Khan,4,22115,1.52
+1,2009,Tamil Nadu,366,Tamil Nadu - 27,Neha Joshi,7,Deepak D'Souza,4,14796,1.53
+1,2009,Uttar Pradesh,450,Uttar Pradesh - 53,Diya Choudhary,8,Reyansh Joshi,7,24306,1.53
+1,2009,Maharashtra,258,Maharashtra - 33,Zoya Choudhary,2,Reyansh D'Souza,1,15471,1.54
+1,2009,Tamil Nadu,360,Tamil Nadu - 21,Rajesh Patel,7,Saanvi Kulkarni,9,20684,1.54
+1,2009,Gujarat,102,Gujarat - 08,Arjun Singh,9,Sunita Ansari,6,13575,1.55
+1,2009,Uttar Pradesh,461,Uttar Pradesh - 64,Harpreet Menon,6,George Desai,9,19920,1.59
+1,2009,Assam,40,Assam - 13,Mary Choudhary,3,Rohan Menon,3,19258,1.6
+1,2009,Karnataka,175,Karnataka - 27,Lakshmi Verma,2,Vivaan Bhatt,6,14016,1.6
+1,2009,Uttar Pradesh,413,Uttar Pradesh - 16,Sunita Ao,2,Harpreet Lyngdoh,7,15248,1.64
+1,2009,Telangana,379,Telangana - 01,Farhan Shah,7,Harpreet Marak,3,14965,1.65
+1,2009,Manipur,275,Manipur - 02,Vivaan Chatterjee,2,Diya D'Souza,6,19220,1.66
+1,2009,Telangana,390,Telangana - 12,Riya Ansari,9,Vivaan Iyer,6,19335,1.66
+1,2009,Andaman and Nicobar Islands,525,Andaman and Nicobar Islands - 01,Aarav Das,7,Sanjay Rao,9,17298,1.67
+1,2009,Manipur,274,Manipur - 01,Rajesh Desai,2,Meera Chatterjee,5,18629,1.68
+1,2009,Tamil Nadu,341,Tamil Nadu - 02,Meera Desai,2,Kavita Thomas,7,19252,1.68
+1,2009,Himachal Pradesh,132,Himachal Pradesh - 02,Anil Yadav,6,Vikram Sheikh,9,22893,1.69
+1,2009,Madhya Pradesh,210,Madhya Pradesh - 14,Rajesh Thomas,8,Mahesh Kulkarni,6,26557,1.71
+1,2009,Uttarakhand,480,Uttarakhand - 03,Aditya Lyngdoh,8,Sai Gupta,7,24361,1.72
+1,2009,Odisha,292,Odisha - 13,Manpreet Ansari,1,Rohan Fernandes,9,19527,1.75
+1,2009,Punjab,312,Punjab - 12,Pooja Joshi,7,Harpreet Joshi,6,23051,1.75
+1,2009,Gujarat,107,Gujarat - 13,Imran Nair,8,Aarav Pillai,7,26012,1.78
+1,2009,Uttar Pradesh,466,Uttar Pradesh - 69,Saanvi Menon,2,Priya Sangma,7,19052,1.78
+1,2009,Madhya Pradesh,218,Madhya Pradesh - 22,Saanvi Malhotra,2,Mary Chatterjee,7,28355,1.79
+1,2009,Delhi,535,Delhi - 07,Aditya Chatterjee,2,Ananya Kumar,6,21596,1.8
+1,2009,West Bengal,487,West Bengal - 05,Arjun Khan,7,Sai Choudhary,2,24032,1.82
+1,2009,Bihar,80,Bihar - 39,Arjun D'Souza,7,Sanjay Fernandes,2,18067,1.84
+1,2009,Karnataka,169,Karnataka - 21,Imran Lyngdoh,6,Krishna Sangma,8,13047,1.84
+1,2009,West Bengal,500,West Bengal - 18,Ramesh Sheikh,2,Deepak Choudhary,10,16622,1.86
+1,2009,Maharashtra,259,Maharashtra - 34,Ayesha Iyer,8,Aadhya Pillai,6,20994,1.88
+1,2009,Bihar,64,Bihar - 23,George Kumar,4,Harpreet Thomas,1,30135,1.9
+1,2009,West Bengal,484,West Bengal - 02,Riya Ao,7,Suresh Kumar,6,15888,1.9
+1,2009,Tamil Nadu,371,Tamil Nadu - 32,Aadhya Verma,5,Suresh Das,1,24150,1.92
+1,2009,Uttar Pradesh,429,Uttar Pradesh - 32,Meera Sharma,6,Mahesh Sharma,1,26361,1.97
+1,2009,Kerala,179,Kerala - 03,Arjun Patel,2,Vivaan Marak,7,17356,1.98
+1,2009,Maharashtra,272,Maharashtra - 47,Lakshmi Marak,9,Rajesh Verma,11,28755,1.99
+1,2009,Odisha,280,Odisha - 01,Zoya Pillai,6,Kavita D'Souza,9,20395,1.99
+1,2009,Tamil Nadu,376,Tamil Nadu - 37,Riya Menon,2,Radha Yadav,1,30418,2.0
+1,2009,Andhra Pradesh,17,Andhra Pradesh - 17,Lakshmi D'Souza,6,Neha Chauhan,2,19496,2.01
+1,2009,Odisha,299,Odisha - 20,Mahesh Patel,6,Kavya Chatterjee,7,28330,2.01
+1,2009,Telangana,394,Telangana - 16,Aarav Singh,7,Aditya Joshi,6,25110,2.11
+1,2009,Maharashtra,262,Maharashtra - 37,Zoya Malhotra,7,Aadhya Khan,9,21914,2.13
+1,2009,Rajasthan,324,Rajasthan - 11,Arjun Khan,6,Krishna Das,7,22088,2.13
+1,2009,Andhra Pradesh,1,Andhra Pradesh - 01,Riya Nair,7,Deepak Ao,8,30946,2.14
+1,2009,Odisha,300,Odisha - 21,Meera Desai,2,Priya Thomas,3,19923,2.16
+1,2009,Uttar Pradesh,406,Uttar Pradesh - 09,Mahesh Ao,1,Vikram Das,7,30010,2.16
+1,2009,Uttar Pradesh,453,Uttar Pradesh - 56,Saanvi Kapoor,8,Suresh Menon,9,17039,2.16
+1,2009,Nagaland,279,Nagaland - 01,Meera D'Souza,8,Reyansh Rao,8,33005,2.18
+1,2009,Odisha,283,Odisha - 04,Lakshmi Shah,4,Deepak Yadav,7,22487,2.19
+1,2009,Uttar Pradesh,447,Uttar Pradesh - 50,Kavita Joshi,6,Pooja Pillai,2,18486,2.19
+1,2009,West Bengal,492,West Bengal - 10,Neha Sheikh,10,Harpreet Choudhary,9,24227,2.2
+1,2009,West Bengal,504,West Bengal - 22,Zoya Sangma,6,Vihaan Sheikh,8,25655,2.2
+1,2009,Odisha,285,Odisha - 06,Sanjay Choudhary,7,Thomas Iyer,1,27604,2.25
+1,2009,Tamil Nadu,364,Tamil Nadu - 25,Kavita Lyngdoh,6,Rohan Pillai,7,25425,2.29
+1,2009,Ladakh,541,Ladakh - 01,Zoya Nair,1,Sai Lyngdoh,9,21967,2.29
+1,2009,Maharashtra,241,Maharashtra - 16,Mahesh Menon,7,Ananya Sharma,2,26906,2.3
+1,2009,Uttar Pradesh,424,Uttar Pradesh - 27,Lakshmi Rao,9,Elizabeth Shah,9,35203,2.3
+1,2009,Tamil Nadu,369,Tamil Nadu - 30,Deepak Kapoor,7,Saanvi Khan,9,32468,2.32
+1,2009,Kerala,182,Kerala - 06,Manpreet Khan,7,Mahesh Das,6,22532,2.35
+1,2009,Kerala,195,Kerala - 19,Lakshmi D'Souza,2,Pooja Patel,8,26447,2.41
+1,2009,Punjab,303,Punjab - 03,Reyansh Das,6,Arjun Kulkarni,2,31693,2.41
+1,2009,Odisha,295,Odisha - 16,Sunita Gupta,7,Sai Iyer,2,25310,2.45
+1,2009,Bihar,46,Bihar - 05,Radha Iyer,8,Manpreet Kumar,7,25566,2.46
+1,2009,Uttar Pradesh,400,Uttar Pradesh - 03,Farhan Lyngdoh,9,Ramesh Marak,2,31686,2.49
+1,2009,Punjab,304,Punjab - 04,Sai Naidu,10,Aditya Das,11,38407,2.52
+1,2009,Haryana,129,Haryana - 09,Anil Shah,2,Aarav Pillai,4,33735,2.55
+1,2009,Uttar Pradesh,420,Uttar Pradesh - 23,George Desai,5,Ayesha Chatterjee,7,34567,2.56
+1,2009,Karnataka,150,Karnataka - 02,Ananya Yadav,2,Rohan Sheikh,9,41253,2.58
+1,2009,Maharashtra,255,Maharashtra - 30,Meera Fernandes,2,Gurpreet Chatterjee,1,21044,2.58
+1,2009,West Bengal,516,West Bengal - 34,Arjun Marak,7,Sanjay Lyngdoh,2,24961,2.58
+1,2009,Tamil Nadu,358,Tamil Nadu - 19,Ramesh Khan,8,Ananya Bhatt,7,24534,2.6
+1,2009,Maharashtra,249,Maharashtra - 24,Elizabeth Bhatt,2,Krishna Mukherjee,8,44744,2.66
+1,2009,Tamil Nadu,340,Tamil Nadu - 01,Pooja Thomas,10,Kavita Verma,6,33788,2.68
+1,2009,Karnataka,174,Karnataka - 26,Neha Bhatt,7,Krishna Chauhan,6,23248,2.72
+1,2009,Tamil Nadu,349,Tamil Nadu - 10,Ayesha Mukherjee,2,Riya Menon,7,27045,2.75
+1,2009,Jammu and Kashmir,539,Jammu and Kashmir - 04,Vivaan Lyngdoh,8,Diya Verma,4,31246,2.76
+1,2009,Maharashtra,254,Maharashtra - 29,Vikram Malhotra,6,Imran Ao,7,44300,2.77
+1,2009,Tamil Nadu,367,Tamil Nadu - 28,Sunita Ao,6,Mahesh Choudhary,7,23729,2.77
+1,2009,Andhra Pradesh,20,Andhra Pradesh - 20,Mahesh Reddy,9,Vihaan Joshi,7,43561,2.86
+1,2009,Delhi,532,Delhi - 04,Aadhya Rao,4,Radha Malhotra,4,47688,2.87
+1,2009,Haryana,122,Haryana - 02,Aditya Pillai,2,Anil Lyngdoh,8,23582,2.9
+1,2009,Uttar Pradesh,414,Uttar Pradesh - 17,Mahesh Patel,6,Krishna Ansari,9,40882,2.91
+1,2009,Tamil Nadu,357,Tamil Nadu - 18,Vikram Mukherjee,9,Suresh Reddy,7,31919,2.92
+1,2009,Tamil Nadu,363,Tamil Nadu - 24,Ananya Kapoor,2,Riya Menon,6,29136,2.92
+1,2009,Andhra Pradesh,10,Andhra Pradesh - 10,George Rao,2,Aadhya Das,3,39755,2.93
+1,2009,Madhya Pradesh,225,Madhya Pradesh - 29,Aditya Rao,2,Suresh Yadav,6,35469,2.95
+1,2009,Andhra Pradesh,7,Andhra Pradesh - 07,Saanvi Malhotra,6,Kavita Ansari,2,31366,2.97
+1,2009,Bihar,60,Bihar - 19,Ishaan Bhatt,7,Kavya Bhatt,5,34759,2.99
+1,2009,Rajasthan,334,Rajasthan - 21,Suresh Chatterjee,6,Sanjay Reddy,7,23074,2.99
+1,2009,Andhra Pradesh,25,Andhra Pradesh - 25,Manpreet Reddy,6,Vikram Sheikh,9,29905,3.03
+1,2009,Kerala,194,Kerala - 18,Vivaan Ao,6,Vikram Menon,8,32034,3.03
+1,2009,Uttar Pradesh,412,Uttar Pradesh - 15,George Pillai,6,Mahesh Desai,7,28936,3.03
+1,2009,Assam,35,Assam - 08,Sunita Pillai,7,Vikram Verma,9,37693,3.05
+1,2009,Andhra Pradesh,5,Andhra Pradesh - 05,Vikram Choudhary,9,Meera Mukherjee,2,31808,3.06
+1,2009,Bihar,59,Bihar - 18,Imran Mukherjee,2,Ananya Das,8,32855,3.13
+1,2009,Rajasthan,338,Rajasthan - 25,Vihaan Bhatt,1,Harpreet Pillai,5,31398,3.15
+1,2009,Uttar Pradesh,467,Uttar Pradesh - 70,Kavya Nair,2,Meera Joshi,9,28591,3.15
+1,2009,Assam,37,Assam - 10,Suresh Rao,9,Arjun Sangma,6,45535,3.17
+1,2009,Madhya Pradesh,208,Madhya Pradesh - 12,Vikram Fernandes,8,Radha Ao,7,35359,3.2
+1,2009,Delhi,534,Delhi - 06,Deepak Marak,7,Vivaan D'Souza,2,38524,3.22
+1,2009,Bihar,71,Bihar - 30,Ramesh Malhotra,2,Aadhya Chauhan,9,36763,3.23
+1,2009,Gujarat,116,Gujarat - 22,Meera Iyer,2,Rajesh Singh,5,37953,3.23
+1,2009,Punjab,311,Punjab - 11,Meera Reddy,8,Thomas Shah,4,34502,3.23
+1,2009,West Bengal,499,West Bengal - 17,George Joshi,9,Aadhya Lyngdoh,6,51056,3.23
+1,2009,Kerala,196,Kerala - 20,Mahesh Kumar,7,Zoya Mukherjee,2,34129,3.26
+1,2009,Maharashtra,264,Maharashtra - 39,Rajesh Kulkarni,8,Elizabeth Sheikh,7,39650,3.26
+1,2009,Karnataka,172,Karnataka - 24,Aarav Menon,7,Kavya Das,9,39437,3.27
+1,2009,Tamil Nadu,355,Tamil Nadu - 16,Farhan Malhotra,2,George Iyer,6,38894,3.27
+1,2009,Andhra Pradesh,24,Andhra Pradesh - 24,Diya Sharma,2,Lakshmi Reddy,9,40180,3.28
+1,2009,Rajasthan,335,Rajasthan - 22,Vikram Iyer,6,Riya Lyngdoh,8,33407,3.29
+1,2009,Karnataka,149,Karnataka - 01,Vihaan Kumar,8,Kavita Sangma,6,33999,3.31
+1,2009,Tamil Nadu,351,Tamil Nadu - 12,Elizabeth Ansari,7,Ayesha Sharma,2,46681,3.32
+1,2009,Tamil Nadu,343,Tamil Nadu - 04,Suresh Sangma,7,Arjun Pillai,2,40638,3.38
+1,2009,Telangana,384,Telangana - 06,Mahesh Shah,6,Imran Singh,9,24607,3.38
+1,2009,Tamil Nadu,378,Tamil Nadu - 39,Meera Iyer,6,Deepak Sheikh,9,37715,3.39
+1,2009,Uttar Pradesh,473,Uttar Pradesh - 76,Imran Chatterjee,6,Reyansh Menon,7,44693,3.41
+1,2009,Chhattisgarh,83,Chhattisgarh - 02,Vikram Malhotra,2,Aadhya Sharma,6,30310,3.43
+1,2009,Odisha,286,Odisha - 07,Deepak Kumar,9,Farhan Choudhary,8,40648,3.43
+1,2009,West Bengal,520,West Bengal - 38,Gurpreet Gupta,6,Sai Chatterjee,2,31214,3.43
+1,2009,Maharashtra,236,Maharashtra - 11,Vivaan Kulkarni,2,Rohan Patel,7,30165,3.45
+1,2009,Maharashtra,257,Maharashtra - 32,Anil Thomas,2,Aadhya Verma,8,43299,3.45
+1,2009,Uttar Pradesh,436,Uttar Pradesh - 39,Suresh Chauhan,9,Mahesh Thomas,2,41309,3.46
+1,2009,Himachal Pradesh,134,Himachal Pradesh - 04,Thomas Choudhary,6,Mahesh Thomas,5,41581,3.48
+1,2009,Madhya Pradesh,200,Madhya Pradesh - 04,Vihaan Menon,2,Mary Naidu,2,35560,3.48
+1,2009,Bihar,81,Bihar - 40,Mahesh Shah,2,Mahesh Khan,1,54451,3.5
+1,2009,Uttar Pradesh,415,Uttar Pradesh - 18,Gurpreet Kumar,9,Harpreet Sheikh,2,38052,3.53
+1,2009,Madhya Pradesh,221,Madhya Pradesh - 25,Krishna Das,2,Gurpreet Fernandes,9,25255,3.56
+1,2009,Andhra Pradesh,6,Andhra Pradesh - 06,Anil Sangma,7,Sanjay Sheikh,9,34846,3.58
+1,2009,Uttar Pradesh,428,Uttar Pradesh - 31,Zoya Chauhan,3,Anil Ao,11,31170,3.6
+1,2009,West Bengal,515,West Bengal - 33,Mary Desai,7,Rohan Mukherjee,8,35379,3.61
+1,2009,Maharashtra,273,Maharashtra - 48,Riya Verma,7,Aarav Bhatt,9,43653,3.62
+1,2009,Kerala,187,Kerala - 11,Ayesha Iyer,9,Rohan Choudhary,3,45647,3.65
+1,2009,Uttar Pradesh,405,Uttar Pradesh - 08,Meera Chauhan,6,Sanjay Iyer,7,35415,3.7
+1,2009,Madhya Pradesh,223,Madhya Pradesh - 27,Ramesh Marak,7,Ananya Pillai,6,36173,3.75
+1,2009,Haryana,130,Haryana - 10,Sanjay Kulkarni,5,Imran Bhatt,2,37909,3.76
+1,2009,Bihar,56,Bihar - 15,Mahesh Thomas,9,Mahesh Naidu,3,38304,3.77
+1,2009,Kerala,184,Kerala - 08,Diya Shah,8,Priya Sheikh,9,46931,3.77
+1,2009,Rajasthan,336,Rajasthan - 23,Vihaan Ansari,2,Radha Nair,9,38250,3.77
+1,2009,Karnataka,161,Karnataka - 13,Manpreet Desai,9,Ishaan Fernandes,1,42092,3.78
+1,2009,Madhya Pradesh,213,Madhya Pradesh - 17,Farhan D'Souza,2,Farhan Das,8,41797,3.78
+1,2009,Rajasthan,337,Rajasthan - 24,Radha Das,7,Radha Mukherjee,2,51545,3.78
+1,2009,Maharashtra,244,Maharashtra - 19,Sanjay Khan,6,Thomas Yadav,8,45812,3.82
+1,2009,Uttar Pradesh,448,Uttar Pradesh - 51,Kavya Ansari,1,Sunita Rao,3,33140,3.82
+1,2009,Karnataka,160,Karnataka - 12,Sanjay D'Souza,6,Riya Ao,6,35949,3.84
+1,2009,West Bengal,493,West Bengal - 11,Diya Desai,7,Sanjay Malhotra,7,40802,3.86
+1,2009,Tamil Nadu,350,Tamil Nadu - 11,Lakshmi Mukherjee,2,Neha Mukherjee,8,52045,3.89
+1,2009,West Bengal,513,West Bengal - 31,Manpreet Pillai,4,Vivaan Nair,6,36277,3.89
+1,2009,Maharashtra,228,Maharashtra - 03,Imran Mukherjee,2,Radha Rao,8,34098,3.94
+1,2009,Rajasthan,316,Rajasthan - 03,Rohan Chatterjee,8,Sai Sangma,2,33544,3.95
+1,2009,Chhattisgarh,90,Chhattisgarh - 09,Krishna Menon,6,Pooja Malhotra,6,31970,3.97
+1,2009,Madhya Pradesh,211,Madhya Pradesh - 15,Ananya Khan,2,Arjun Marak,6,50680,4.0
+1,2009,Himachal Pradesh,131,Himachal Pradesh - 01,Kavita Sharma,8,Diya Ao,7,44662,4.03
+1,2009,Bihar,54,Bihar - 13,Aadhya Verma,8,Radha Menon,6,57902,4.06
+1,2009,Madhya Pradesh,199,Madhya Pradesh - 03,Anil Nair,5,Rohan Ao,4,41440,4.12
+1,2009,West Bengal,491,West Bengal - 09,Ananya Ansari,4,Elizabeth Ansari,7,47513,4.14
+1,2009,Bihar,66,Bihar - 25,Riya Patel,7,Aarav Choudhary,2,54390,4.16
+1,2009,Andhra Pradesh,23,Andhra Pradesh - 23,Farhan Gupta,7,Pooja Chatterjee,5,63388,4.17
+1,2009,Punjab,305,Punjab - 05,Sanjay Gupta,6,Reyansh Kapoor,9,47945,4.18
+1,2009,Andhra Pradesh,14,Andhra Pradesh - 14,Ishaan Iyer,8,Kavita Sangma,7,56800,4.24
+1,2009,Kerala,178,Kerala - 02,Radha Thomas,6,Pooja Sangma,2,59463,4.3
+1,2009,Madhya Pradesh,202,Madhya Pradesh - 06,Mary Sangma,2,Farhan Khan,8,41455,4.38
+1,2009,Karnataka,167,Karnataka - 19,Sanjay Lyngdoh,8,Ishaan Chatterjee,6,64171,4.43
+1,2009,West Bengal,489,West Bengal - 07,Ayesha Chatterjee,8,Arjun Sheikh,6,46392,4.43
+1,2009,Uttar Pradesh,459,Uttar Pradesh - 62,Gurpreet Sharma,2,Krishna Rao,6,46937,4.45
+1,2009,Andhra Pradesh,9,Andhra Pradesh - 09,Lakshmi Fernandes,6,Ananya Kapoor,2,50456,4.46
+1,2009,Tamil Nadu,368,Tamil Nadu - 29,Elizabeth Das,2,Arjun Mukherjee,8,40332,4.46
+1,2009,Bihar,43,Bihar - 02,Anil D'Souza,7,Aarav Patel,10,56037,4.47
+1,2009,Haryana,121,Haryana - 01,Vivaan Verma,6,Thomas Ao,9,65908,4.48
+1,2009,Madhya Pradesh,204,Madhya Pradesh - 08,Arjun Bhatt,8,Meera Verma,9,51597,4.48
+1,2009,West Bengal,503,West Bengal - 21,Reyansh Sangma,6,Imran Marak,9,66920,4.49
+1,2009,Gujarat,110,Gujarat - 16,Saanvi Desai,2,Farhan Reddy,9,44794,4.5
+1,2009,Tamil Nadu,359,Tamil Nadu - 20,Ishaan Patel,9,George Sharma,6,62309,4.51
+1,2009,Kerala,180,Kerala - 04,Mahesh Verma,7,Anil Sharma,9,32778,4.52
+1,2009,Bihar,72,Bihar - 31,Aadhya Choudhary,8,Kavita Shah,4,47212,4.54
+1,2009,Bihar,78,Bihar - 37,Pooja Patel,2,Sunita Kulkarni,9,55168,4.59
+1,2009,Maharashtra,231,Maharashtra - 06,Radha Pillai,2,Sunita Shah,3,37760,4.6
+1,2009,West Bengal,523,West Bengal - 41,Meera Pillai,6,Farhan Kulkarni,2,56052,4.68
+1,2009,Jharkhand,137,Jharkhand - 03,Ananya Khan,2,Saanvi Reddy,7,67215,4.74
+1,2009,Uttar Pradesh,419,Uttar Pradesh - 22,Krishna Gupta,1,Farhan Sheikh,1,43485,4.74
+1,2009,Uttar Pradesh,454,Uttar Pradesh - 57,Saanvi Sharma,8,Arjun Sheikh,6,46190,4.74
+1,2009,Jammu and Kashmir,538,Jammu and Kashmir - 03,Sai Yadav,2,Imran Bhatt,9,61520,4.79
+1,2009,Andhra Pradesh,21,Andhra Pradesh - 21,Reyansh Malhotra,8,Arjun Sheikh,1,39300,4.84
+1,2009,Uttar Pradesh,402,Uttar Pradesh - 05,Harpreet Patel,6,Anil Pillai,9,53410,4.84
+1,2009,Maharashtra,238,Maharashtra - 13,Radha Patel,6,Imran Nair,9,58878,4.89
+1,2009,Kerala,183,Kerala - 07,Lakshmi Joshi,8,Rohan Verma,1,49481,4.9
+1,2009,Uttar Pradesh,442,Uttar Pradesh - 45,Sunita Shah,2,Sunita Malhotra,9,58016,4.93
+1,2009,Bihar,52,Bihar - 11,Sai Choudhary,6,Mahesh Ao,1,69394,4.97
+1,2009,Bihar,53,Bihar - 12,Aadhya Kapoor,9,Vivaan Gupta,8,42932,4.98
+1,2009,Rajasthan,331,Rajasthan - 18,Arjun Khan,6,Aadhya Pillai,1,64603,4.98
+1,2009,Jharkhand,144,Jharkhand - 10,Elizabeth Lyngdoh,7,Pooja Naidu,2,46267,5.0
+1,2009,Karnataka,163,Karnataka - 15,Riya Naidu,2,Harpreet Fernandes,6,49663,5.03
+1,2009,Chhattisgarh,88,Chhattisgarh - 07,Mary Nair,6,Kavita Shah,4,46444,5.05
+1,2009,Telangana,386,Telangana - 08,Pooja Reddy,2,Arjun Pillai,9,53838,5.05
+1,2009,Telangana,388,Telangana - 10,Mary Das,7,Deepak Marak,9,45609,5.11
+1,2009,Uttarakhand,479,Uttarakhand - 02,Ramesh Chatterjee,2,Zoya Naidu,7,54661,5.12
+1,2009,West Bengal,509,West Bengal - 27,Manpreet Yadav,2,Deepak Lyngdoh,1,77480,5.14
+1,2009,Karnataka,159,Karnataka - 11,Saanvi Choudhary,9,Vikram Rao,3,50974,5.22
+1,2009,Lakshadweep,542,Lakshadweep - 01,Saanvi Iyer,7,Harpreet Rao,9,38886,5.22
+1,2009,Gujarat,98,Gujarat - 04,Aarav Chatterjee,2,Aarav Chatterjee,11,80540,5.24
+1,2009,West Bengal,512,West Bengal - 30,Ayesha Chauhan,7,Rohan Malhotra,9,48626,5.24
+1,2009,Chhattisgarh,92,Chhattisgarh - 11,Ishaan Nair,9,Suresh Singh,3,43138,5.29
+1,2009,Tamil Nadu,356,Tamil Nadu - 17,Suresh Choudhary,7,Kavita Sharma,7,53462,5.29
+1,2009,Uttar Pradesh,417,Uttar Pradesh - 20,George Ansari,2,Vivaan Ansari,8,44433,5.29
+1,2009,Jharkhand,145,Jharkhand - 11,Manpreet Yadav,7,Rajesh Lyngdoh,9,43034,5.3
+1,2009,Maharashtra,266,Maharashtra - 41,Imran Singh,9,Kavya Pillai,9,57868,5.31
+1,2009,Madhya Pradesh,212,Madhya Pradesh - 16,Krishna Thomas,2,Arjun Mukherjee,4,45667,5.33
+1,2009,Rajasthan,330,Rajasthan - 17,Neha Kulkarni,9,Diya Kumar,10,65451,5.44
+1,2009,Chhattisgarh,89,Chhattisgarh - 08,Saanvi Choudhary,7,Thomas Sharma,2,82536,5.59
+1,2009,Uttar Pradesh,399,Uttar Pradesh - 02,Rohan Patel,2,Vivaan Gupta,8,80646,5.61
+1,2009,Gujarat,103,Gujarat - 09,Arjun Chauhan,3,Rohan Kapoor,5,93356,5.62
+1,2009,Assam,29,Assam - 02,Saanvi Kulkarni,7,Priya Sangma,4,77019,5.63
+1,2009,Maharashtra,240,Maharashtra - 15,Aadhya Joshi,2,Mary Lyngdoh,7,67064,5.63
+1,2009,West Bengal,514,West Bengal - 32,Deepak Singh,7,Krishna Kapoor,6,57351,5.65
+1,2009,Mizoram,278,Mizoram - 01,Pooja Kulkarni,7,Thomas Chauhan,6,51295,5.69
+1,2009,Uttar Pradesh,401,Uttar Pradesh - 04,Imran Malhotra,7,Imran Verma,4,69682,5.69
+1,2009,Goa,93,Goa - 01,Sanjay Iyer,7,Pooja Sheikh,1,49753,5.76
+1,2009,Kerala,186,Kerala - 10,Priya Ao,2,Aditya Shah,6,55292,5.76
+1,2009,Sikkim,339,Sikkim - 01,Deepak Pillai,2,Harpreet Das,4,50730,5.78
+1,2009,Uttar Pradesh,422,Uttar Pradesh - 25,Ramesh Mukherjee,9,Ayesha Nair,8,77604,5.78
+1,2009,Rajasthan,329,Rajasthan - 16,Vihaan Chauhan,6,Rohan Ansari,8,47602,5.82
+1,2009,Bihar,48,Bihar - 07,Mahesh Yadav,2,Deepak Chauhan,7,60424,5.83
+1,2009,Telangana,383,Telangana - 05,Elizabeth Patel,7,Krishna Thomas,2,65873,5.85
+1,2009,Uttar Pradesh,456,Uttar Pradesh - 59,Thomas Desai,9,Krishna Kulkarni,10,68545,5.87
+1,2009,Madhya Pradesh,205,Madhya Pradesh - 09,Arjun Naidu,7,Ayesha Yadav,8,66404,5.93
+1,2009,Jharkhand,139,Jharkhand - 05,Mary Malhotra,8,Neha Kumar,2,63144,5.94
+1,2009,Andhra Pradesh,8,Andhra Pradesh - 08,Radha D'Souza,6,Lakshmi Marak,7,58600,5.95
+1,2009,Kerala,193,Kerala - 17,Reyansh Pillai,2,Sai Singh,10,82623,5.95
+1,2009,Madhya Pradesh,214,Madhya Pradesh - 18,Suresh Mukherjee,7,Kavita Thomas,2,75806,5.99
+1,2009,Uttar Pradesh,463,Uttar Pradesh - 66,Ayesha Mukherjee,9,Ananya Marak,6,60910,5.99
+1,2009,Uttar Pradesh,449,Uttar Pradesh - 52,Lakshmi Malhotra,2,Sunita Bhatt,9,75887,6.03
+1,2009,Rajasthan,315,Rajasthan - 02,Manpreet Ao,6,Ananya Joshi,1,68218,6.05
+1,2009,Telangana,385,Telangana - 07,Ananya Choudhary,9,Aarav Rao,7,65309,6.1
+1,2009,Andhra Pradesh,3,Andhra Pradesh - 03,Arjun Patel,9,Rajesh Rao,1,74047,6.11
+1,2009,Goa,94,Goa - 02,Sanjay D'Souza,2,Ishaan Joshi,1,66939,6.21
+1,2009,Karnataka,156,Karnataka - 08,Diya Shah,6,Reyansh Kulkarni,8,86906,6.23
+1,2009,Uttar Pradesh,411,Uttar Pradesh - 14,Kavya Ao,6,Ayesha Marak,7,81786,6.23
+1,2009,Maharashtra,234,Maharashtra - 09,Manpreet Yadav,5,Rohan Desai,8,64558,6.25
+1,2009,Maharashtra,227,Maharashtra - 02,Saanvi Menon,1,Zoya Singh,8,86855,6.27
+1,2009,Uttar Pradesh,439,Uttar Pradesh - 42,Elizabeth Verma,2,Priya Nair,9,99079,6.28
+1,2009,Punjab,307,Punjab - 07,Meera Pillai,8,Farhan Kapoor,6,96953,6.31
+1,2009,Bihar,44,Bihar - 03,Vihaan Chauhan,6,Manpreet Khan,9,84750,6.34
+1,2009,West Bengal,496,West Bengal - 14,Krishna Shah,8,Aarav Chatterjee,6,75775,6.37
+1,2009,Madhya Pradesh,203,Madhya Pradesh - 07,Mahesh Ansari,7,Krishna D'Souza,9,72073,6.38
+1,2009,Telangana,392,Telangana - 14,Gurpreet Marak,8,Pooja Bhatt,9,84342,6.44
+1,2009,Madhya Pradesh,224,Madhya Pradesh - 28,Krishna Menon,7,Meera Verma,6,77974,6.54
+1,2009,Tamil Nadu,377,Tamil Nadu - 38,Gurpreet Ao,2,Ishaan Gupta,1,102949,6.59
+1,2009,Andhra Pradesh,22,Andhra Pradesh - 22,Reyansh Yadav,9,Krishna Das,11,65650,6.63
+1,2009,Uttar Pradesh,471,Uttar Pradesh - 74,Harpreet Iyer,9,Lakshmi Thomas,7,95303,6.71
+1,2009,Bihar,45,Bihar - 04,Diya Marak,7,Aadhya Sangma,3,66866,6.79
+1,2009,Bihar,55,Bihar - 14,Riya Das,7,Reyansh Mukherjee,4,93014,6.79
+1,2009,Tripura,397,Tripura - 02,Rohan Ao,7,Diya Naidu,2,61667,6.8
+1,2009,Madhya Pradesh,222,Madhya Pradesh - 26,Reyansh Malhotra,8,Vikram Iyer,4,61159,6.81
+1,2009,Maharashtra,245,Maharashtra - 20,Rajesh Iyer,2,Rohan Kapoor,4,70505,6.81
+1,2009,Rajasthan,317,Rajasthan - 04,Ayesha Rao,7,Sai Singh,6,50867,6.82
+1,2009,Jharkhand,148,Jharkhand - 14,Pooja Sharma,7,Vihaan Menon,8,91851,6.86
+1,2009,Punjab,313,Punjab - 13,Ananya Fernandes,7,Farhan Naidu,2,104321,6.88
+1,2009,Bihar,75,Bihar - 34,Thomas Yadav,9,Reyansh Joshi,11,81158,6.95
+1,2009,Tamil Nadu,353,Tamil Nadu - 14,Kavita Patel,4,George Desai,3,90071,6.95
+1,2009,Jharkhand,135,Jharkhand - 01,Sanjay Ansari,7,Diya Singh,1,63514,6.98
+1,2009,Assam,31,Assam - 04,Kavya Yadav,7,Aarav Verma,8,78085,6.99
+1,2009,Odisha,287,Odisha - 08,Saanvi Pillai,7,Zoya Malhotra,8,75101,7.12
+1,2009,Telangana,380,Telangana - 02,Aadhya Chauhan,2,Elizabeth Chauhan,8,80801,7.2
+1,2009,Telangana,381,Telangana - 03,Riya Bhatt,2,George Chauhan,6,93540,7.21
+1,2009,Haryana,126,Haryana - 06,Mary Ao,2,Saanvi D'Souza,6,81758,7.22
+1,2009,Gujarat,101,Gujarat - 07,Elizabeth Joshi,4,Aadhya Fernandes,1,96997,7.25
+1,2009,Uttar Pradesh,408,Uttar Pradesh - 11,Rajesh Thomas,9,Riya Das,2,99977,7.29
+1,2009,Kerala,188,Kerala - 12,Neha Chatterjee,9,Krishna Naidu,2,77097,7.32
+1,2009,Maharashtra,267,Maharashtra - 42,Harpreet Pillai,9,Elizabeth Menon,3,105968,7.32
+1,2009,Uttar Pradesh,464,Uttar Pradesh - 67,Ayesha Kapoor,7,Ishaan Shah,6,87052,7.33
+1,2009,Andhra Pradesh,15,Andhra Pradesh - 15,Aditya Yadav,7,Mary Reddy,1,121292,7.35
+1,2009,Assam,36,Assam - 09,Kavya Mukherjee,6,Kavita Malhotra,7,88179,7.36
+1,2009,Maharashtra,250,Maharashtra - 25,Mary Rao,6,Imran Sangma,3,76081,7.5
+1,2009,Tamil Nadu,346,Tamil Nadu - 07,Manpreet Desai,2,Rohan Singh,5,112584,7.57
+1,2009,Bihar,47,Bihar - 06,Pooja Malhotra,6,Meera Ao,5,89951,7.63
+1,2009,Bihar,58,Bihar - 17,Aarav D'Souza,2,Farhan Chauhan,1,86308,7.73
+1,2009,West Bengal,518,West Bengal - 36,Harpreet Joshi,7,Sunita D'Souza,9,82167,7.73
+1,2009,Uttar Pradesh,440,Uttar Pradesh - 43,George Rao,7,Suresh Chatterjee,2,61790,7.74
+1,2009,Tamil Nadu,375,Tamil Nadu - 36,Elizabeth Kapoor,2,Sai Kapoor,7,87248,7.75
+1,2009,Uttar Pradesh,451,Uttar Pradesh - 54,Kavya Sangma,7,Vihaan Chatterjee,8,123054,7.78
+1,2009,Punjab,310,Punjab - 10,Ishaan Ao,7,Zoya Verma,2,76211,7.88
+1,2009,Jammu and Kashmir,540,Jammu and Kashmir - 05,Kavya Reddy,7,Priya Das,6,82087,7.91
+1,2009,Delhi,531,Delhi - 03,Diya Das,2,Imran Khan,4,96740,7.94
+1,2009,West Bengal,522,West Bengal - 40,Sunita Kulkarni,2,Neha Marak,7,115291,7.99
+1,2009,Uttar Pradesh,472,Uttar Pradesh - 75,Sunita Das,8,Aditya Pillai,4,97628,8.02
+1,2009,Chhattisgarh,86,Chhattisgarh - 05,Sai Verma,2,Elizabeth Gupta,2,110998,8.05
+1,2009,Gujarat,95,Gujarat - 01,Elizabeth Lyngdoh,6,Kavya Thomas,1,95526,8.08
+1,2009,West Bengal,498,West Bengal - 16,Manpreet Reddy,8,Mahesh D'Souza,9,72621,8.19
+1,2009,Rajasthan,321,Rajasthan - 08,Mary Verma,6,Krishna Verma,8,82305,8.2
+1,2009,Telangana,387,Telangana - 09,Saanvi Sheikh,2,Ishaan Malhotra,10,81140,8.22
+1,2009,Odisha,293,Odisha - 14,Manpreet Thomas,6,Aarav Bhatt,1,83394,8.24
+1,2009,Haryana,128,Haryana - 08,Vihaan Menon,2,Vihaan Ansari,9,113280,8.38
+1,2009,Arunachal Pradesh,27,Arunachal Pradesh - 02,Elizabeth Verma,6,Kavita Fernandes,10,115472,8.4
+1,2009,Rajasthan,323,Rajasthan - 10,Ayesha Choudhary,8,Mahesh Kumar,7,78674,8.53
+1,2009,Uttar Pradesh,474,Uttar Pradesh - 77,Kavya Menon,7,Elizabeth Sharma,6,105472,8.53
+1,2009,Uttar Pradesh,458,Uttar Pradesh - 61,Zoya Verma,2,Sai Thomas,3,103675,8.58
+1,2009,Andhra Pradesh,2,Andhra Pradesh - 02,Kavya Malhotra,2,Elizabeth Ao,9,128917,8.59
+1,2009,Uttar Pradesh,434,Uttar Pradesh - 37,George Sharma,6,Ishaan Das,8,95418,8.59
+1,2009,Andhra Pradesh,11,Andhra Pradesh - 11,Riya Malhotra,4,Suresh Gupta,6,97098,8.62
+1,2009,Uttar Pradesh,421,Uttar Pradesh - 24,Kavita Lyngdoh,2,Deepak Yadav,9,79317,8.67
+1,2009,Uttar Pradesh,446,Uttar Pradesh - 49,Suresh Chauhan,8,Ishaan Pillai,4,89700,8.84
+1,2009,Gujarat,119,Gujarat - 25,Rajesh Bhatt,2,Diya Ao,8,97601,8.91
+1,2009,Gujarat,97,Gujarat - 03,Radha Yadav,7,Vivaan Mukherjee,9,75580,8.96
+1,2009,Kerala,190,Kerala - 14,Suresh Fernandes,8,Meera Sheikh,4,73841,9.17
+1,2009,Gujarat,106,Gujarat - 12,Zoya Reddy,7,Sanjay Chauhan,9,115753,9.18
+1,2009,Jharkhand,142,Jharkhand - 08,Ananya Bhatt,7,Diya Kapoor,9,133059,9.18
+1,2009,Jharkhand,146,Jharkhand - 12,Farhan Iyer,7,Vihaan Khan,6,93912,9.22
+1,2009,Uttar Pradesh,475,Uttar Pradesh - 78,Thomas Das,7,Imran D'Souza,9,77421,9.3
+1,2009,Madhya Pradesh,197,Madhya Pradesh - 01,Ananya Ao,2,Vikram Ao,3,101828,9.41
+1,2009,Tamil Nadu,352,Tamil Nadu - 13,Vivaan Ansari,6,Radha Sheikh,4,95660,9.41
+1,2009,Punjab,308,Punjab - 08,Rohan Sharma,7,Imran Kapoor,10,94930,9.43
+1,2009,West Bengal,486,West Bengal - 04,Vivaan Mukherjee,8,Krishna Sangma,10,130539,9.44
+1,2009,Arunachal Pradesh,26,Arunachal Pradesh - 01,Krishna Kapoor,6,Gurpreet Pillai,8,114903,9.51
+1,2009,Punjab,302,Punjab - 02,Deepak Das,9,Ramesh Chatterjee,3,90022,9.56
+1,2009,Rajasthan,318,Rajasthan - 05,Gurpreet Joshi,2,Meera Menon,2,72867,9.57
+1,2009,Tamil Nadu,370,Tamil Nadu - 31,Gurpreet Sharma,2,Aditya Khan,4,132245,9.58
+1,2009,Punjab,306,Punjab - 06,Ramesh Mukherjee,4,Vivaan Joshi,6,114421,9.62
+1,2009,Madhya Pradesh,217,Madhya Pradesh - 21,Kavya Naidu,2,Harpreet Joshi,9,84586,9.68
+1,2009,West Bengal,508,West Bengal - 26,Arjun Desai,2,Radha Marak,8,134072,9.72
+1,2009,Andhra Pradesh,16,Andhra Pradesh - 16,Vihaan Bhatt,2,Rohan Iyer,4,87339,9.92
+1,2009,Chhattisgarh,87,Chhattisgarh - 06,Priya Singh,6,Radha Chauhan,4,97502,10.02
+1,2009,Telangana,393,Telangana - 15,Aadhya Chauhan,6,Sai Khan,1,130471,10.03
+1,2009,Rajasthan,333,Rajasthan - 20,Manpreet Gupta,9,Rajesh Kapoor,6,112821,10.13
+1,2009,Tamil Nadu,372,Tamil Nadu - 33,Pooja Fernandes,7,Kavita Desai,4,109596,10.28
+1,2009,West Bengal,507,West Bengal - 25,Farhan Lyngdoh,8,Meera Naidu,5,129573,10.28
+1,2009,Maharashtra,251,Maharashtra - 26,Suresh Das,8,Mahesh Marak,10,99882,10.35
+1,2009,Karnataka,165,Karnataka - 17,Thomas Gupta,2,Aarav Khan,3,122494,10.37
+1,2009,Gujarat,111,Gujarat - 17,Anil Thomas,6,Deepak Marak,7,96869,10.4
+1,2009,Maharashtra,248,Maharashtra - 23,Riya Rao,7,Aditya Pillai,11,117748,10.4
+1,2009,West Bengal,502,West Bengal - 20,Vihaan Iyer,2,Ishaan Naidu,11,95290,10.5
+1,2009,Madhya Pradesh,220,Madhya Pradesh - 24,Ayesha Pillai,7,Radha Das,4,108419,10.56
+1,2009,Odisha,284,Odisha - 05,Sanjay Marak,7,Manpreet Kulkarni,6,103771,10.58
+1,2009,Uttarakhand,478,Uttarakhand - 01,Arjun Nair,9,Ishaan Verma,4,127766,10.6
+1,2009,Andhra Pradesh,13,Andhra Pradesh - 13,Rohan Patel,6,George Gupta,3,146148,10.61
+1,2009,Jharkhand,138,Jharkhand - 04,Ishaan Reddy,7,Aditya Kulkarni,3,91218,10.82
+1,2009,Uttar Pradesh,404,Uttar Pradesh - 07,Ramesh Shah,6,Anil Sangma,9,162975,10.83
+1,2009,Bihar,70,Bihar - 29,Deepak Patel,6,Arjun Nair,5,141927,11.08
+1,2009,Karnataka,168,Karnataka - 20,Vikram Ao,2,Sanjay Patel,1,122784,11.15
+1,2009,Uttar Pradesh,477,Uttar Pradesh - 80,Ananya Pillai,7,Kavya Desai,5,126813,11.15
+1,2009,Maharashtra,230,Maharashtra - 05,Harpreet Thomas,2,Mahesh Singh,8,101250,11.25
+1,2009,Chhattisgarh,84,Chhattisgarh - 03,Vivaan Sangma,9,Farhan Sangma,3,101413,11.48
+1,2009,West Bengal,497,West Bengal - 15,Farhan Chatterjee,7,Saanvi Malhotra,4,86799,11.49
+1,2009,Maharashtra,243,Maharashtra - 18,Kavya Kumar,7,Diya Menon,11,143250,11.55
+1,2009,Bihar,76,Bihar - 35,Imran Kulkarni,8,Meera Sheikh,3,171382,11.65
+1,2009,Rajasthan,320,Rajasthan - 07,Krishna Lyngdoh,6,Neha Thomas,8,124331,11.83
+1,2009,West Bengal,517,West Bengal - 35,Lakshmi Kulkarni,7,Ananya D'Souza,8,144126,11.98
+1,2009,Karnataka,158,Karnataka - 10,Kavya Patel,6,Kavya Gupta,3,127478,12.04
+1,2009,Maharashtra,261,Maharashtra - 36,Neha Desai,6,Priya Verma,8,140772,12.12
+1,2009,Assam,34,Assam - 07,Gurpreet Yadav,2,Mahesh Desai,9,128981,12.18
+1,2009,Odisha,296,Odisha - 17,Rohan Rao,6,Farhan Chauhan,7,161412,12.18
+1,2009,Gujarat,114,Gujarat - 20,Mahesh Rao,2,Suresh Kapoor,7,91781,12.43
+1,2009,Delhi,529,Delhi - 01,Imran Desai,6,Farhan Sharma,6,140832,12.46
+1,2009,Uttar Pradesh,437,Uttar Pradesh - 40,Saanvi Kulkarni,2,Ishaan Pillai,9,150168,12.49
+1,2009,Rajasthan,328,Rajasthan - 15,Aadhya Marak,2,Mary Choudhary,10,187789,12.58
+1,2009,Uttar Pradesh,438,Uttar Pradesh - 41,Anil Sharma,7,Ananya Iyer,4,120503,12.82
+1,2009,West Bengal,506,West Bengal - 24,Ananya Sheikh,6,Ayesha Patel,3,112324,12.89
+1,2009,Uttar Pradesh,409,Uttar Pradesh - 12,Vihaan Verma,6,Thomas Lyngdoh,1,181392,12.92
+1,2009,Tamil Nadu,354,Tamil Nadu - 15,Zoya Bhatt,7,Krishna Singh,1,152685,13.0
+1,2009,Maharashtra,247,Maharashtra - 22,Radha Sangma,7,Suresh Patel,2,106066,13.01
+1,2009,Rajasthan,327,Rajasthan - 14,Elizabeth Khan,6,Aadhya Sangma,8,157169,13.07
+1,2009,Uttar Pradesh,444,Uttar Pradesh - 47,Ananya Naidu,6,Rajesh Thomas,11,132825,13.17
+1,2009,Uttar Pradesh,410,Uttar Pradesh - 13,Vikram Patel,6,Priya Desai,1,146522,13.18
+1,2009,Bihar,62,Bihar - 21,Aarav Pillai,7,Zoya Patel,9,158743,13.25
+1,2009,Madhya Pradesh,207,Madhya Pradesh - 11,Saanvi Kumar,9,Gurpreet Fernandes,11,180707,13.46
+1,2009,Delhi,533,Delhi - 05,Ayesha Gupta,2,Rohan Marak,8,148944,13.67
+1,2009,Kerala,189,Kerala - 13,Rohan Pillai,6,Aarav Singh,3,102941,13.77
+1,2009,Kerala,185,Kerala - 09,Saanvi Thomas,7,Saanvi Menon,3,120262,13.78
+1,2009,Bihar,67,Bihar - 26,Ramesh Sharma,7,Riya Das,10,116149,14.27
+1,2009,Maharashtra,246,Maharashtra - 21,Farhan Desai,8,Pooja Nair,4,146423,14.34
+1,2009,Uttar Pradesh,452,Uttar Pradesh - 55,Kavita Sharma,2,Pooja Sheikh,11,196023,14.34
+1,2009,Uttar Pradesh,443,Uttar Pradesh - 46,Imran D'Souza,6,Aadhya Kulkarni,11,189615,14.62
+1,2009,Uttar Pradesh,423,Uttar Pradesh - 26,Mahesh Menon,9,Kavita Verma,11,182943,14.67
+1,2009,Uttar Pradesh,426,Uttar Pradesh - 29,Ananya Sangma,2,Zoya Kumar,1,222956,14.7
+1,2009,Maharashtra,237,Maharashtra - 12,Ramesh Marak,7,Rohan Patel,10,213077,14.83
+1,2009,Tamil Nadu,374,Tamil Nadu - 35,Aarav Pillai,2,Farhan Kapoor,4,204608,14.88
+1,2009,Maharashtra,271,Maharashtra - 46,Elizabeth Sangma,7,Kavya Khan,3,197833,14.92
+1,2009,Uttar Pradesh,457,Uttar Pradesh - 60,Kavita Ao,6,Suresh Pillai,8,242361,15.04
+1,2009,Karnataka,170,Karnataka - 22,Riya Malhotra,7,Ayesha Menon,9,176085,15.07
+1,2009,Andhra Pradesh,4,Andhra Pradesh - 04,Meera Kulkarni,8,Suresh Lyngdoh,5,223169,15.18
+1,2009,Haryana,124,Haryana - 04,George Singh,6,Vikram Joshi,10,121005,15.21
+1,2009,West Bengal,501,West Bengal - 19,George Gupta,2,George Menon,1,200997,15.25
+1,2009,Assam,41,Assam - 14,Priya Sangma,2,Sanjay Thomas,5,200976,15.28
+1,2009,Bihar,69,Bihar - 28,Kavya Nair,2,Aditya Naidu,10,131896,15.29
+1,2009,Gujarat,96,Gujarat - 02,Sai Naidu,6,Ishaan Pillai,8,219673,15.48
+1,2009,Maharashtra,270,Maharashtra - 45,Radha Chauhan,6,George Naidu,4,181710,15.48
+1,2009,Maharashtra,239,Maharashtra - 14,Gurpreet Singh,7,Riya Verma,10,195776,15.62
+1,2009,Kerala,192,Kerala - 16,George D'Souza,2,Harpreet Thomas,7,162479,16.02
+1,2009,Karnataka,166,Karnataka - 18,Farhan Desai,2,Neha Sheikh,4,174167,16.06
+1,2009,Gujarat,105,Gujarat - 11,Suresh Desai,9,Rajesh Choudhary,7,144292,16.3
+1,2009,Karnataka,151,Karnataka - 03,Ramesh Rao,2,Mahesh Fernandes,4,131945,16.32
+1,2009,Maharashtra,263,Maharashtra - 38,Manpreet Reddy,2,George Lyngdoh,3,200621,16.33
+1,2009,Maharashtra,235,Maharashtra - 10,Pooja Desai,8,Pooja D'Souza,1,207139,17.25
+1,2009,Rajasthan,332,Rajasthan - 19,Kavya Ao,2,Kavya Chauhan,9,227977,17.28
+1,2009,Gujarat,100,Gujarat - 06,Manpreet Ansari,2,Gurpreet Naidu,4,220551,17.92
+1,2009,Tamil Nadu,342,Tamil Nadu - 03,Mary Nair,6,Anil Menon,9,198235,18.17
+1,2009,Telangana,382,Telangana - 04,Anil Khan,6,Meera Yadav,6,163109,18.18
+1,2009,Gujarat,108,Gujarat - 14,Ananya Thomas,7,Aarav Das,6,207554,18.8
+1,2009,Odisha,288,Odisha - 09,Harpreet Pillai,7,Sunita Iyer,9,158051,18.86
+1,2009,Odisha,291,Odisha - 12,Radha Ansari,2,Farhan Yadav,11,295303,19.28
+1,2009,Kerala,181,Kerala - 05,Vikram Rao,2,Aarav Rao,4,194899,19.55
+1,2009,Gujarat,99,Gujarat - 05,Farhan Thomas,2,Ayesha Reddy,3,209077,20.07
+1,2009,Himachal Pradesh,133,Himachal Pradesh - 03,Sai Naidu,6,Harpreet Desai,3,247024,20.23
+1,2009,Rajasthan,326,Rajasthan - 13,Farhan Gupta,7,Saanvi Gupta,9,210436,20.41
+1,2009,Uttar Pradesh,465,Uttar Pradesh - 68,Meera Rao,2,Gurpreet Ansari,3,302831,20.45
+1,2009,West Bengal,519,West Bengal - 37,Elizabeth Mukherjee,8,Harpreet Bhatt,10,290715,20.97
+1,2009,Tamil Nadu,344,Tamil Nadu - 05,Lakshmi Reddy,2,Ananya Singh,1,176402,21.12
+1,2009,Maharashtra,256,Maharashtra - 31,Harpreet Choudhary,7,Manpreet Menon,9,229222,21.57
+1,2009,Maharashtra,242,Maharashtra - 17,Elizabeth Chauhan,6,Reyansh Mukherjee,11,186560,22.13
+1,2009,Bihar,42,Bihar - 01,Riya Yadav,7,Mahesh Yadav,3,283251,22.58
+1,2009,Assam,33,Assam - 06,Gurpreet Sharma,6,Ananya Thomas,1,181420,24.29
+1,2009,Tripura,396,Tripura - 01,Arjun Yadav,7,George Pillai,5,264290,24.9
+1,2009,Uttar Pradesh,476,Uttar Pradesh - 79,Aarav Yadav,2,Deepak Malhotra,10,304136,25.27
+2,2014,Madhya Pradesh,204,Madhya Pradesh - 08,Sai Kulkarni,2,Sunita Chatterjee,7,143,0.01
+2,2014,West Bengal,493,West Bengal - 11,Krishna Rao,8,Sunita Sangma,4,151,0.01
+2,2014,Madhya Pradesh,222,Madhya Pradesh - 26,Suresh Khan,9,Ananya Mukherjee,7,306,0.02
+2,2014,Uttar Pradesh,452,Uttar Pradesh - 55,Aadhya Desai,8,Riya Thomas,3,150,0.02
+2,2014,West Bengal,511,West Bengal - 29,Krishna Sheikh,4,Priya Khan,7,153,0.02
+2,2014,Gujarat,98,Gujarat - 04,Aarav Mukherjee,9,Anil Naidu,8,475,0.03
+2,2014,Uttar Pradesh,425,Uttar Pradesh - 28,Ayesha Ao,2,Sanjay Kulkarni,7,359,0.04
+2,2014,Haryana,127,Haryana - 07,Zoya Gupta,9,Aarav Sangma,7,519,0.06
+2,2014,Uttar Pradesh,406,Uttar Pradesh - 09,George Joshi,4,Elizabeth Nair,8,711,0.07
+2,2014,West Bengal,487,West Bengal - 05,Rajesh Thomas,6,Sai Thomas,8,451,0.07
+2,2014,Punjab,310,Punjab - 10,George Chatterjee,4,Ramesh Shah,11,903,0.09
+2,2014,Telangana,395,Telangana - 17,Anil Pillai,6,Saanvi Thomas,7,851,0.09
+2,2014,Uttar Pradesh,434,Uttar Pradesh - 37,Lakshmi Gupta,7,Saanvi Yadav,1,1456,0.12
+2,2014,Delhi,531,Delhi - 03,Radha Shah,6,Gurpreet Sheikh,9,1238,0.12
+2,2014,Himachal Pradesh,131,Himachal Pradesh - 01,Arjun Thomas,4,Kavita Singh,2,1582,0.14
+2,2014,Gujarat,103,Gujarat - 09,Arjun Lyngdoh,6,Zoya Gupta,9,1856,0.18
+2,2014,Maharashtra,263,Maharashtra - 38,Ayesha Nair,2,Arjun Menon,9,1714,0.18
+2,2014,Kerala,187,Kerala - 11,Deepak Sangma,7,Reyansh Sharma,9,2017,0.19
+2,2014,West Bengal,506,West Bengal - 24,Elizabeth Kumar,9,Saanvi Patel,6,2073,0.19
+2,2014,Chhattisgarh,87,Chhattisgarh - 06,Deepak Fernandes,9,Anil Bhatt,7,1418,0.2
+2,2014,Madhya Pradesh,207,Madhya Pradesh - 11,George Fernandes,7,Neha Patel,9,2607,0.22
+2,2014,Gujarat,120,Gujarat - 26,Harpreet Naidu,5,Aditya Bhatt,1,2014,0.24
+2,2014,Odisha,294,Odisha - 15,Gurpreet Chauhan,7,Suresh Pillai,7,2689,0.27
+2,2014,Odisha,280,Odisha - 01,Pooja Khan,9,Manpreet Nair,6,3484,0.28
+2,2014,Punjab,302,Punjab - 02,Sai Choudhary,2,Harpreet Reddy,6,3899,0.28
+2,2014,Delhi,530,Delhi - 02,Kavya Pillai,2,Arjun Marak,7,3682,0.29
+2,2014,Maharashtra,265,Maharashtra - 40,Rajesh Sheikh,9,Mary Sharma,6,4077,0.3
+2,2014,Himachal Pradesh,133,Himachal Pradesh - 03,Sunita Ao,8,Aarav Sharma,3,3100,0.31
+2,2014,Kerala,182,Kerala - 06,Vivaan Malhotra,2,Ayesha Ansari,9,3372,0.31
+2,2014,Tamil Nadu,375,Tamil Nadu - 36,Radha Lyngdoh,2,Anil Ao,6,3087,0.31
+2,2014,West Bengal,486,West Bengal - 04,Vivaan Thomas,7,Elizabeth Sharma,7,2572,0.33
+2,2014,West Bengal,523,West Bengal - 41,Krishna Fernandes,7,Reyansh Ao,6,4135,0.34
+2,2014,Jammu and Kashmir,536,Jammu and Kashmir - 01,Deepak Sheikh,2,Zoya D'Souza,7,2712,0.34
+2,2014,Karnataka,150,Karnataka - 02,Mary Lyngdoh,8,Krishna Das,5,3520,0.35
+2,2014,Uttar Pradesh,421,Uttar Pradesh - 24,Vivaan Nair,3,Aditya Reddy,8,4937,0.35
+2,2014,Bihar,67,Bihar - 26,Thomas Choudhary,4,Arjun Ao,8,3493,0.36
+2,2014,Rajasthan,318,Rajasthan - 05,Rohan Kapoor,8,Ishaan Singh,2,4466,0.36
+2,2014,Madhya Pradesh,201,Madhya Pradesh - 05,Elizabeth Lyngdoh,9,Mahesh Marak,6,2889,0.37
+2,2014,Tamil Nadu,347,Tamil Nadu - 08,Imran Menon,3,Ananya Rao,5,5963,0.44
+2,2014,Andhra Pradesh,7,Andhra Pradesh - 07,Sai Naidu,9,Zoya Pillai,7,5630,0.46
+2,2014,Kerala,190,Kerala - 14,Meera Naidu,4,Kavita Yadav,8,3891,0.46
+2,2014,Bihar,72,Bihar - 31,Suresh Mukherjee,8,Radha Das,3,4301,0.47
+2,2014,Kerala,177,Kerala - 01,Thomas Kumar,8,Gurpreet Kapoor,3,4756,0.49
+2,2014,Rajasthan,338,Rajasthan - 25,Anil Chauhan,4,Riya Chatterjee,8,5655,0.49
+2,2014,Nagaland,279,Nagaland - 01,Zoya Kumar,9,Rajesh D'Souza,2,4513,0.51
+2,2014,Uttar Pradesh,448,Uttar Pradesh - 51,Ayesha Mukherjee,2,Gurpreet Sheikh,7,5484,0.51
+2,2014,Jharkhand,137,Jharkhand - 03,Elizabeth Thomas,9,Sunita Gupta,4,4081,0.53
+2,2014,Uttarakhand,479,Uttarakhand - 02,Diya Mukherjee,2,Vihaan Kapoor,2,5054,0.53
+2,2014,Andhra Pradesh,21,Andhra Pradesh - 21,Ishaan Chatterjee,9,Pooja Verma,2,3666,0.54
+2,2014,Gujarat,110,Gujarat - 16,Neha Thomas,6,Riya Thomas,5,8528,0.55
+2,2014,Karnataka,160,Karnataka - 12,Manpreet Ansari,3,Vikram Joshi,8,8263,0.58
+2,2014,West Bengal,522,West Bengal - 40,Diya Choudhary,4,Ishaan Marak,3,6419,0.63
+2,2014,Maharashtra,233,Maharashtra - 08,Rohan Rao,9,Radha Yadav,1,6780,0.65
+2,2014,West Bengal,501,West Bengal - 19,Reyansh Gupta,6,George Pillai,6,8301,0.69
+2,2014,Jharkhand,135,Jharkhand - 01,Manpreet Sangma,6,Arjun Naidu,7,6664,0.72
+2,2014,Uttar Pradesh,404,Uttar Pradesh - 07,Farhan Ao,1,Pooja Mukherjee,8,8705,0.73
+2,2014,Maharashtra,268,Maharashtra - 43,Riya Malhotra,7,Gurpreet Khan,9,6572,0.78
+2,2014,Tamil Nadu,367,Tamil Nadu - 28,Thomas Naidu,4,Aarav Choudhary,9,9202,0.78
+2,2014,Delhi,534,Delhi - 06,Mary Mukherjee,7,Ramesh Singh,2,8598,0.78
+2,2014,Madhya Pradesh,223,Madhya Pradesh - 27,Imran Kapoor,5,Pooja Kumar,11,13160,0.81
+2,2014,Bihar,43,Bihar - 02,Zoya Kumar,9,Saanvi Das,2,8949,0.82
+2,2014,Jharkhand,142,Jharkhand - 08,Elizabeth Sheikh,9,Farhan Shah,8,9179,0.82
+2,2014,Andhra Pradesh,12,Andhra Pradesh - 12,Ishaan Patel,7,Kavya Yadav,2,9947,0.83
+2,2014,Uttar Pradesh,469,Uttar Pradesh - 72,Sunita Marak,9,Gurpreet Das,2,7894,0.83
+2,2014,Gujarat,113,Gujarat - 19,Harpreet Patel,10,Mahesh Joshi,8,11892,0.91
+2,2014,Maharashtra,241,Maharashtra - 16,Saanvi Nair,2,Aditya Naidu,6,11292,0.91
+2,2014,Maharashtra,257,Maharashtra - 32,Arjun Yadav,3,Arjun Verma,8,6971,0.94
+2,2014,Odisha,295,Odisha - 16,Riya Menon,7,Lakshmi Rao,2,12971,0.94
+2,2014,Uttar Pradesh,408,Uttar Pradesh - 11,Ishaan Sharma,3,Aditya Verma,7,10080,0.95
+2,2014,Uttar Pradesh,476,Uttar Pradesh - 79,Vikram Fernandes,7,Kavita Sangma,6,9566,0.95
+2,2014,Bihar,57,Bihar - 16,Mahesh Mukherjee,7,Suresh Iyer,2,8066,1.0
+2,2014,Chhattisgarh,88,Chhattisgarh - 07,Ramesh Iyer,7,Anil Choudhary,2,12025,1.0
+2,2014,Uttar Pradesh,442,Uttar Pradesh - 45,Harpreet Patel,7,Reyansh Das,9,10460,1.01
+2,2014,Gujarat,118,Gujarat - 24,Vivaan Marak,2,George Fernandes,6,9207,1.03
+2,2014,Maharashtra,256,Maharashtra - 31,Saanvi Reddy,2,Ishaan Gupta,9,11574,1.03
+2,2014,Tamil Nadu,360,Tamil Nadu - 21,Aadhya Reddy,9,Deepak Menon,3,17325,1.04
+2,2014,Andhra Pradesh,6,Andhra Pradesh - 06,Pooja Thomas,8,Sanjay Singh,6,12490,1.06
+2,2014,Uttar Pradesh,463,Uttar Pradesh - 66,Suresh Khan,2,Harpreet Iyer,7,10043,1.07
+2,2014,Jharkhand,139,Jharkhand - 05,Sanjay Mukherjee,3,Deepak Chauhan,6,10379,1.13
+2,2014,West Bengal,499,West Bengal - 17,Zoya Chauhan,6,Mahesh Kumar,9,13704,1.14
+2,2014,Bihar,74,Bihar - 33,Suresh Desai,2,Meera Desai,9,11246,1.15
+2,2014,Jharkhand,141,Jharkhand - 07,Saanvi Sangma,6,Ishaan Fernandes,7,10643,1.15
+2,2014,Goa,93,Goa - 01,George Singh,3,Thomas Lyngdoh,8,12876,1.17
+2,2014,Madhya Pradesh,205,Madhya Pradesh - 09,Reyansh Sharma,9,Vikram Marak,7,11414,1.17
+2,2014,West Bengal,492,West Bengal - 10,Sai Verma,2,Deepak Mukherjee,8,14814,1.18
+2,2014,Maharashtra,240,Maharashtra - 15,Mahesh Sangma,2,Neha Nair,7,11316,1.21
+2,2014,Gujarat,106,Gujarat - 12,George Joshi,7,Arjun Patel,9,10667,1.27
+2,2014,Haryana,129,Haryana - 09,Reyansh Gupta,9,Aarav Marak,4,11262,1.27
+2,2014,Assam,37,Assam - 10,Radha Sheikh,2,Arjun Iyer,2,13924,1.28
+2,2014,Karnataka,171,Karnataka - 23,Pooja Joshi,7,Sanjay Pillai,9,18811,1.28
+2,2014,Karnataka,169,Karnataka - 21,Ananya Sheikh,2,Sunita Bhatt,9,14105,1.29
+2,2014,Rajasthan,314,Rajasthan - 01,Pooja Choudhary,7,Aarav Sangma,2,17168,1.29
+2,2014,Gujarat,102,Gujarat - 08,Mary Mukherjee,6,Gurpreet Desai,7,17278,1.31
+2,2014,Uttar Pradesh,417,Uttar Pradesh - 20,Meera Ansari,9,Anil Thomas,7,13328,1.31
+2,2014,Sikkim,339,Sikkim - 01,Zoya Verma,8,Farhan Chatterjee,9,9779,1.32
+2,2014,Maharashtra,226,Maharashtra - 01,Rohan Sheikh,9,George Lyngdoh,7,12428,1.33
+2,2014,Bihar,54,Bihar - 13,Vikram Desai,6,Lakshmi Fernandes,2,14204,1.36
+2,2014,Maharashtra,249,Maharashtra - 24,Ishaan Marak,9,Sanjay Sharma,7,15652,1.36
+2,2014,Kerala,195,Kerala - 19,Deepak Gupta,4,Riya Kulkarni,1,12344,1.37
+2,2014,Andhra Pradesh,5,Andhra Pradesh - 05,Mahesh Marak,6,Sunita Das,6,16696,1.38
+2,2014,Tamil Nadu,346,Tamil Nadu - 07,Thomas Singh,7,Gurpreet Nair,9,18229,1.38
+2,2014,Jharkhand,144,Jharkhand - 10,Meera Naidu,6,Elizabeth Bhatt,9,18098,1.41
+2,2014,Karnataka,162,Karnataka - 14,Zoya Malhotra,7,Pooja Sangma,2,19202,1.41
+2,2014,Uttar Pradesh,399,Uttar Pradesh - 02,Ishaan Yadav,6,Reyansh Desai,9,15118,1.42
+2,2014,Maharashtra,266,Maharashtra - 41,Diya Mukherjee,3,Sanjay Das,4,14982,1.43
+2,2014,Telangana,380,Telangana - 02,Pooja Kapoor,7,Zoya Malhotra,3,11279,1.43
+2,2014,Kerala,186,Kerala - 10,Pooja Mukherjee,7,Aarav Chatterjee,6,15719,1.45
+2,2014,Madhya Pradesh,217,Madhya Pradesh - 21,George Choudhary,2,Sunita Malhotra,7,19153,1.47
+2,2014,Jharkhand,146,Jharkhand - 12,Saanvi Sangma,9,Anil Bhatt,2,18446,1.51
+2,2014,Uttar Pradesh,440,Uttar Pradesh - 43,George Yadav,3,Radha Kumar,4,12940,1.52
+2,2014,Bihar,71,Bihar - 30,Aarav Ansari,3,Lakshmi Menon,1,14202,1.53
+2,2014,Telangana,383,Telangana - 05,Kavya Ansari,6,Vivaan Patel,9,11875,1.53
+2,2014,Haryana,128,Haryana - 08,Zoya Kapoor,7,Vikram Ansari,6,14769,1.55
+2,2014,Odisha,283,Odisha - 04,Farhan Malhotra,8,Meera Malhotra,9,21125,1.55
+2,2014,Assam,39,Assam - 12,Sanjay Lyngdoh,9,Diya Nair,7,18923,1.56
+2,2014,Telangana,388,Telangana - 10,Rohan Bhatt,9,Pooja Lyngdoh,8,17915,1.58
+2,2014,Uttar Pradesh,454,Uttar Pradesh - 57,Neha Fernandes,6,Aadhya Chatterjee,3,21343,1.58
+2,2014,Tamil Nadu,361,Tamil Nadu - 22,Ayesha Malhotra,7,Deepak Kulkarni,9,18714,1.59
+2,2014,Maharashtra,258,Maharashtra - 33,Riya Singh,6,Krishna Yadav,6,14147,1.6
+2,2014,Odisha,290,Odisha - 11,Krishna Iyer,2,Zoya Kulkarni,9,21883,1.61
+2,2014,Andhra Pradesh,18,Andhra Pradesh - 18,Reyansh Kumar,9,Ayesha Yadav,7,14479,1.62
+2,2014,Karnataka,172,Karnataka - 24,Neha Khan,2,Ishaan Singh,8,24218,1.62
+2,2014,Jammu and Kashmir,537,Jammu and Kashmir - 02,Ayesha Thomas,3,Aditya Gupta,8,18184,1.63
+2,2014,Andhra Pradesh,9,Andhra Pradesh - 09,Harpreet Bhatt,7,Krishna Chatterjee,2,26794,1.66
+2,2014,Rajasthan,332,Rajasthan - 19,Suresh Choudhary,8,Zoya Ansari,1,17724,1.66
+2,2014,Assam,41,Assam - 14,Sai Verma,7,Aditya Patel,7,25158,1.68
+2,2014,Madhya Pradesh,218,Madhya Pradesh - 22,Rajesh D'Souza,6,Zoya Fernandes,9,18918,1.7
+2,2014,Assam,28,Assam - 01,Lakshmi Choudhary,11,Sunita Singh,8,22023,1.71
+2,2014,Uttar Pradesh,413,Uttar Pradesh - 16,Rajesh Thomas,2,Neha Iyer,3,21383,1.73
+2,2014,Uttar Pradesh,410,Uttar Pradesh - 13,Saanvi Kulkarni,7,Riya Malhotra,9,16613,1.74
+2,2014,Karnataka,173,Karnataka - 25,Meera Menon,9,Sunita Joshi,3,22056,1.75
+2,2014,Maharashtra,247,Maharashtra - 22,Meera Menon,11,Aditya Iyer,1,24391,1.75
+2,2014,Himachal Pradesh,134,Himachal Pradesh - 04,Mary Pillai,2,Aditya Naidu,9,13371,1.79
+2,2014,Bihar,60,Bihar - 19,Ayesha Gupta,7,Anil Patel,2,19368,1.8
+2,2014,Madhya Pradesh,225,Madhya Pradesh - 29,Sanjay Joshi,6,Ayesha Lyngdoh,11,18600,1.8
+2,2014,Gujarat,116,Gujarat - 22,Mary Gupta,6,Sanjay Ao,2,17323,1.81
+2,2014,Jammu and Kashmir,538,Jammu and Kashmir - 03,Mary Khan,9,Aarav Rao,7,17049,1.82
+2,2014,Maharashtra,260,Maharashtra - 35,Riya Gupta,8,Reyansh Bhatt,8,24469,1.87
+2,2014,Gujarat,112,Gujarat - 18,Krishna Fernandes,9,Kavita Sharma,1,30603,1.88
+2,2014,Madhya Pradesh,212,Madhya Pradesh - 16,Sanjay D'Souza,8,Mahesh Fernandes,4,23531,1.93
+2,2014,Tamil Nadu,352,Tamil Nadu - 13,Neha Ao,3,Elizabeth Kumar,8,18787,1.93
+2,2014,Bihar,80,Bihar - 39,Saanvi Sangma,7,Lakshmi D'Souza,5,30555,1.95
+2,2014,Karnataka,168,Karnataka - 20,Suresh Thomas,4,Aarav Verma,1,24351,1.96
+2,2014,Chhattisgarh,83,Chhattisgarh - 02,Zoya Choudhary,7,Radha Rao,2,27142,1.98
+2,2014,Bihar,50,Bihar - 09,Sai Khan,7,Suresh Joshi,6,20114,2.01
+2,2014,Madhya Pradesh,206,Madhya Pradesh - 10,Suresh Kumar,7,Imran Patel,2,27670,2.01
+2,2014,Punjab,301,Punjab - 01,Sunita Malhotra,6,Elizabeth Nair,8,20944,2.02
+2,2014,Uttar Pradesh,444,Uttar Pradesh - 47,Vikram Choudhary,7,Ayesha Desai,6,20745,2.05
+2,2014,Uttar Pradesh,427,Uttar Pradesh - 30,Ramesh Gupta,4,Kavya Khan,1,17931,2.06
+2,2014,Odisha,287,Odisha - 08,Sai Joshi,2,Deepak Rao,6,18055,2.09
+2,2014,Tamil Nadu,358,Tamil Nadu - 19,Sunita Fernandes,7,Priya Ao,6,21942,2.11
+2,2014,Uttar Pradesh,450,Uttar Pradesh - 53,Thomas Mukherjee,9,Lakshmi Mukherjee,2,21732,2.13
+2,2014,Madhya Pradesh,219,Madhya Pradesh - 23,Kavya Thomas,7,Ananya Verma,2,24585,2.14
+2,2014,Uttar Pradesh,462,Uttar Pradesh - 65,Gurpreet Pillai,7,Reyansh Chatterjee,6,26131,2.14
+2,2014,Telangana,379,Telangana - 01,Farhan Verma,6,Suresh Menon,8,25928,2.15
+2,2014,Uttar Pradesh,438,Uttar Pradesh - 41,Farhan Das,3,Ayesha Sharma,1,25711,2.15
+2,2014,West Bengal,510,West Bengal - 28,Gurpreet Lyngdoh,2,George Desai,6,26049,2.16
+2,2014,Maharashtra,239,Maharashtra - 14,Deepak Pillai,6,Ramesh Singh,9,31149,2.18
+2,2014,Tamil Nadu,377,Tamil Nadu - 38,Lakshmi Chatterjee,2,Elizabeth Verma,1,20653,2.19
+2,2014,Gujarat,104,Gujarat - 10,Aadhya Joshi,3,Radha Desai,9,31328,2.2
+2,2014,Rajasthan,326,Rajasthan - 13,Harpreet Chatterjee,9,Gurpreet D'Souza,7,28249,2.2
+2,2014,Uttar Pradesh,471,Uttar Pradesh - 74,Priya Pillai,8,Manpreet Sangma,5,34396,2.2
+2,2014,Uttar Pradesh,474,Uttar Pradesh - 77,Diya Pillai,2,Riya Gupta,8,24983,2.22
+2,2014,Uttarakhand,478,Uttarakhand - 01,Neha Iyer,9,Mary Nair,6,25144,2.23
+2,2014,Uttar Pradesh,443,Uttar Pradesh - 46,Manpreet Rao,9,Ayesha Patel,2,23260,2.25
+2,2014,Bihar,61,Bihar - 20,Ananya Chauhan,6,Vivaan Sheikh,7,32677,2.29
+2,2014,Maharashtra,235,Maharashtra - 10,Elizabeth Marak,2,Sunita Joshi,9,18479,2.3
+2,2014,Tamil Nadu,370,Tamil Nadu - 31,Pooja Khan,2,Vihaan Pillai,9,29838,2.3
+2,2014,Odisha,300,Odisha - 21,Thomas Gupta,9,Rohan Sangma,1,21249,2.32
+2,2014,Odisha,289,Odisha - 10,Neha Shah,1,Radha Chauhan,1,28091,2.33
+2,2014,Gujarat,97,Gujarat - 03,Mary Rao,8,Elizabeth Choudhary,6,22810,2.34
+2,2014,Karnataka,152,Karnataka - 04,Neha Singh,9,Vivaan Menon,2,28713,2.34
+2,2014,Madhya Pradesh,214,Madhya Pradesh - 18,Rajesh Sheikh,7,Sunita Kulkarni,2,25288,2.34
+2,2014,Punjab,303,Punjab - 03,Aditya Kapoor,3,Lakshmi Pillai,2,33014,2.41
+2,2014,Punjab,305,Punjab - 05,Vihaan Nair,2,Thomas Sheikh,7,18851,2.44
+2,2014,Odisha,298,Odisha - 19,Ayesha D'Souza,6,Ayesha Das,3,26238,2.45
+2,2014,Uttar Pradesh,468,Uttar Pradesh - 71,Ayesha Ansari,9,Ishaan Ansari,10,35008,2.49
+2,2014,Telangana,381,Telangana - 03,Reyansh Singh,7,Mahesh Nair,2,26195,2.52
+2,2014,West Bengal,512,West Bengal - 30,Sai Iyer,2,Imran Bhatt,7,23162,2.52
+2,2014,Bihar,45,Bihar - 04,Reyansh Sangma,7,Sanjay Gupta,2,27727,2.54
+2,2014,Maharashtra,248,Maharashtra - 23,Deepak Kulkarni,2,Zoya Chatterjee,6,22057,2.55
+2,2014,Kerala,178,Kerala - 02,Ayesha Desai,3,Deepak Gupta,2,26019,2.62
+2,2014,Uttar Pradesh,458,Uttar Pradesh - 61,Vivaan Sangma,7,Manpreet Malhotra,2,37518,2.62
+2,2014,West Bengal,489,West Bengal - 07,Pooja Rao,3,Farhan Malhotra,9,33427,2.62
+2,2014,Rajasthan,333,Rajasthan - 20,Pooja Bhatt,7,Kavya Bhatt,9,41179,2.63
+2,2014,Uttar Pradesh,415,Uttar Pradesh - 18,Vihaan Bhatt,4,Arjun Nair,3,25798,2.65
+2,2014,Uttar Pradesh,429,Uttar Pradesh - 32,Zoya Pillai,7,Sanjay Reddy,7,34799,2.67
+2,2014,Bihar,66,Bihar - 25,Aadhya Desai,2,Kavya Sangma,9,36582,2.72
+2,2014,Tamil Nadu,363,Tamil Nadu - 24,Sunita Fernandes,6,Thomas Mukherjee,2,29707,2.72
+2,2014,Uttar Pradesh,400,Uttar Pradesh - 03,Zoya Choudhary,7,Harpreet Nair,6,40377,2.73
+2,2014,Tamil Nadu,354,Tamil Nadu - 15,Rohan Desai,9,Gurpreet D'Souza,8,20326,2.74
+2,2014,Bihar,76,Bihar - 35,Farhan Fernandes,7,Elizabeth Nair,9,36693,2.76
+2,2014,Karnataka,153,Karnataka - 05,Vivaan Naidu,2,Ananya Nair,9,35016,2.76
+2,2014,Andhra Pradesh,25,Andhra Pradesh - 25,Suresh Fernandes,7,Vihaan Reddy,2,30692,2.78
+2,2014,Uttar Pradesh,446,Uttar Pradesh - 49,Arjun Gupta,9,Suresh Chatterjee,8,29291,2.79
+2,2014,Tamil Nadu,359,Tamil Nadu - 20,Reyansh Bhatt,6,Mahesh Reddy,8,33797,2.8
+2,2014,Odisha,296,Odisha - 17,Ramesh Ao,2,Sai Menon,3,26452,2.81
+2,2014,Maharashtra,254,Maharashtra - 29,Anil Naidu,9,Meera Thomas,7,19840,2.88
+2,2014,Karnataka,158,Karnataka - 10,Neha Chatterjee,2,Vivaan Kapoor,6,27897,2.9
+2,2014,Odisha,291,Odisha - 12,Priya Yadav,2,Anil Bhatt,6,24821,2.92
+2,2014,Maharashtra,272,Maharashtra - 47,Meera Fernandes,7,Ramesh Joshi,6,24048,2.95
+2,2014,Karnataka,155,Karnataka - 07,Deepak Joshi,2,Vihaan Nair,7,34259,2.97
+2,2014,Jammu and Kashmir,539,Jammu and Kashmir - 04,Farhan Kapoor,7,Arjun Iyer,9,26195,2.97
+2,2014,Uttar Pradesh,423,Uttar Pradesh - 26,Elizabeth Mukherjee,9,Krishna Desai,9,39522,3.03
+2,2014,Andhra Pradesh,4,Andhra Pradesh - 04,Sanjay Ansari,8,Reyansh Thomas,3,31754,3.04
+2,2014,Kerala,196,Kerala - 20,Mahesh Malhotra,7,Saanvi Joshi,6,36615,3.04
+2,2014,Haryana,123,Haryana - 03,Vikram Ao,2,Vivaan Thomas,2,32727,3.05
+2,2014,Madhya Pradesh,208,Madhya Pradesh - 12,Reyansh Ansari,7,Priya Sangma,1,35198,3.05
+2,2014,Assam,34,Assam - 07,Harpreet Thomas,2,Manpreet Kulkarni,6,35957,3.07
+2,2014,Andhra Pradesh,24,Andhra Pradesh - 24,Kavya Fernandes,7,Krishna Verma,2,25857,3.08
+2,2014,Tamil Nadu,348,Tamil Nadu - 09,Krishna Chatterjee,6,Rajesh Marak,3,26808,3.12
+2,2014,Andhra Pradesh,16,Andhra Pradesh - 16,Meera D'Souza,8,Saanvi D'Souza,9,25282,3.14
+2,2014,Rajasthan,317,Rajasthan - 04,Sunita Reddy,9,Diya Patel,2,38198,3.19
+2,2014,Dadra and Nagar Haveli and Daman and Diu,527,Dadra and Nagar Haveli and Daman and Diu - 01,Lakshmi Fernandes,7,Ananya Menon,6,50380,3.19
+2,2014,Madhya Pradesh,202,Madhya Pradesh - 06,Reyansh Iyer,7,Deepak Rao,9,26871,3.2
+2,2014,Kerala,194,Kerala - 18,Saanvi Rao,6,Sanjay Naidu,8,30410,3.22
+2,2014,Madhya Pradesh,224,Madhya Pradesh - 28,Vikram Ao,9,Mahesh Marak,8,51063,3.28
+2,2014,Punjab,313,Punjab - 13,Vivaan Kulkarni,3,Suresh Kumar,8,51605,3.31
+2,2014,Chhattisgarh,85,Chhattisgarh - 04,Thomas Menon,5,Sai Reddy,3,52032,3.32
+2,2014,Madhya Pradesh,216,Madhya Pradesh - 20,Vikram Ansari,6,Arjun Chatterjee,7,38893,3.37
+2,2014,Rajasthan,327,Rajasthan - 14,Krishna D'Souza,8,Neha Naidu,9,41262,3.37
+2,2014,Bihar,69,Bihar - 28,Imran Chauhan,2,Sai Sheikh,1,40581,3.39
+2,2014,Uttar Pradesh,414,Uttar Pradesh - 17,Priya Marak,9,Farhan Joshi,2,39125,3.4
+2,2014,Maharashtra,242,Maharashtra - 17,Ananya Ao,2,Imran Sheikh,3,31756,3.42
+2,2014,Gujarat,99,Gujarat - 05,Aditya Sangma,6,Farhan Das,7,25916,3.43
+2,2014,Assam,35,Assam - 08,Diya Shah,9,Meera Verma,2,44800,3.45
+2,2014,Gujarat,107,Gujarat - 13,Pooja Yadav,9,Pooja Kapoor,6,28385,3.47
+2,2014,West Bengal,494,West Bengal - 12,Manpreet Menon,3,Reyansh Pillai,8,35650,3.47
+2,2014,Andhra Pradesh,17,Andhra Pradesh - 17,Kavita Lyngdoh,7,Pooja Joshi,9,36021,3.55
+2,2014,Chhattisgarh,92,Chhattisgarh - 11,Rohan Nair,8,Ayesha Kumar,1,29929,3.62
+2,2014,Uttar Pradesh,401,Uttar Pradesh - 04,Arjun Choudhary,7,Vihaan Sharma,9,41331,3.65
+2,2014,Tamil Nadu,373,Tamil Nadu - 34,Rajesh Lyngdoh,7,Priya Rao,3,35841,3.66
+2,2014,Andhra Pradesh,22,Andhra Pradesh - 22,Sai Bhatt,2,Vivaan Reddy,7,42265,3.67
+2,2014,Karnataka,154,Karnataka - 06,Rohan Menon,9,Diya Chatterjee,7,45062,3.7
+2,2014,Kerala,193,Kerala - 17,Suresh Das,8,Pooja Kapoor,1,33869,3.74
+2,2014,Tamil Nadu,357,Tamil Nadu - 18,Neha Pillai,8,Rajesh Reddy,5,35784,3.75
+2,2014,Uttar Pradesh,409,Uttar Pradesh - 12,Rajesh Desai,2,Vihaan Ao,7,35895,3.75
+2,2014,Bihar,55,Bihar - 14,Suresh Sharma,2,Deepak Sharma,6,51283,3.83
+2,2014,Gujarat,114,Gujarat - 20,Harpreet Patel,7,Manpreet Reddy,2,32746,3.83
+2,2014,Uttar Pradesh,418,Uttar Pradesh - 21,Zoya Das,7,Harpreet Thomas,3,41005,3.85
+2,2014,Maharashtra,245,Maharashtra - 20,Reyansh Sheikh,7,Anil Bhatt,2,39562,3.86
+2,2014,Bihar,49,Bihar - 08,Deepak Menon,8,Radha Naidu,4,35927,3.91
+2,2014,Telangana,384,Telangana - 06,Rohan Thomas,2,Zoya Menon,3,31823,3.95
+2,2014,Uttar Pradesh,455,Uttar Pradesh - 58,Imran Das,6,Mary Pillai,2,51518,3.98
+2,2014,Maharashtra,230,Maharashtra - 05,Diya Iyer,2,Saanvi Desai,9,41916,4.1
+2,2014,Rajasthan,334,Rajasthan - 21,Thomas Iyer,2,Vivaan Mukherjee,4,38435,4.11
+2,2014,Uttar Pradesh,435,Uttar Pradesh - 38,Imran D'Souza,2,Mahesh Patel,5,56573,4.13
+2,2014,Madhya Pradesh,198,Madhya Pradesh - 02,Manpreet Chatterjee,4,Ishaan Reddy,6,39740,4.14
+2,2014,Manipur,275,Manipur - 02,Aditya Sharma,6,Ananya Ao,8,42959,4.14
+2,2014,Punjab,308,Punjab - 08,Mary Rao,9,Meera Patel,6,71406,4.19
+2,2014,Himachal Pradesh,132,Himachal Pradesh - 02,Neha Singh,7,Lakshmi Ansari,7,51110,4.2
+2,2014,Maharashtra,252,Maharashtra - 27,Mahesh Fernandes,9,Aarav Nair,7,46656,4.24
+2,2014,Karnataka,163,Karnataka - 15,Rohan Nair,7,Meera Ansari,4,55226,4.27
+2,2014,Telangana,387,Telangana - 09,Farhan Malhotra,4,Thomas Joshi,3,35505,4.28
+2,2014,Uttar Pradesh,407,Uttar Pradesh - 10,Kavya Choudhary,9,Vihaan Rao,7,44995,4.32
+2,2014,Odisha,286,Odisha - 07,Mary Bhatt,7,Thomas Patel,9,60976,4.37
+2,2014,Uttar Pradesh,432,Uttar Pradesh - 35,Riya Malhotra,6,Harpreet Singh,7,50631,4.37
+2,2014,Maharashtra,253,Maharashtra - 28,Manpreet Sangma,6,Sunita Singh,3,47830,4.39
+2,2014,Telangana,386,Telangana - 08,Priya Pillai,6,Aadhya Kumar,6,50151,4.42
+2,2014,Tripura,396,Tripura - 01,Diya Sheikh,2,Ramesh Marak,5,51058,4.42
+2,2014,Uttar Pradesh,411,Uttar Pradesh - 14,Vihaan Marak,6,Lakshmi Shah,7,49752,4.42
+2,2014,Tamil Nadu,353,Tamil Nadu - 14,Mary Joshi,6,Ishaan Reddy,4,34667,4.46
+2,2014,Bihar,46,Bihar - 05,Farhan Iyer,2,Vivaan Desai,8,51408,4.47
+2,2014,Gujarat,119,Gujarat - 25,Gurpreet Sharma,7,Farhan Joshi,6,56964,4.47
+2,2014,Uttar Pradesh,461,Uttar Pradesh - 64,Gurpreet Iyer,2,Kavita Menon,3,73810,4.47
+2,2014,West Bengal,505,West Bengal - 23,Aditya Chauhan,7,Meera Nair,6,50172,4.48
+2,2014,Bihar,70,Bihar - 29,Pooja Pillai,7,Anil Menon,2,55476,4.52
+2,2014,Tamil Nadu,362,Tamil Nadu - 23,Vihaan Chauhan,8,Imran Mukherjee,1,44158,4.56
+2,2014,West Bengal,507,West Bengal - 25,Deepak Verma,2,Gurpreet Pillai,9,34078,4.56
+2,2014,Karnataka,174,Karnataka - 26,Vikram D'Souza,7,Imran Desai,9,44108,4.57
+2,2014,Gujarat,109,Gujarat - 15,Vivaan Iyer,6,Vikram Reddy,9,47626,4.59
+2,2014,Kerala,184,Kerala - 08,Mary Chauhan,2,Vivaan Sheikh,9,40748,4.65
+2,2014,West Bengal,490,West Bengal - 08,Mahesh Kulkarni,9,Sunita Sangma,2,43555,4.65
+2,2014,Telangana,382,Telangana - 04,Rohan Mukherjee,8,Radha Iyer,6,71558,4.69
+2,2014,Gujarat,115,Gujarat - 21,Deepak D'Souza,8,Elizabeth Khan,3,69384,4.73
+2,2014,Uttar Pradesh,456,Uttar Pradesh - 59,Reyansh Das,7,Sunita Khan,9,65950,4.73
+2,2014,West Bengal,502,West Bengal - 20,Mahesh Bhatt,2,Aarav Iyer,7,33155,4.74
+2,2014,Uttar Pradesh,430,Uttar Pradesh - 33,Elizabeth Fernandes,9,Aarav Kulkarni,1,44034,4.78
+2,2014,West Bengal,517,West Bengal - 35,Ayesha Yadav,9,Aarav Lyngdoh,7,47585,4.83
+2,2014,Bihar,77,Bihar - 36,Riya Singh,7,Vivaan Mukherjee,2,59569,4.88
+2,2014,Bihar,56,Bihar - 15,Elizabeth Marak,9,Pooja Rao,6,73431,4.89
+2,2014,Maharashtra,264,Maharashtra - 39,Rajesh Pillai,7,Mary Rao,2,54017,4.9
+2,2014,Tamil Nadu,365,Tamil Nadu - 26,Ananya Verma,7,Suresh Mukherjee,2,44480,4.9
+2,2014,Assam,29,Assam - 02,Ishaan Shah,2,Arjun Patel,9,60762,4.91
+2,2014,Delhi,533,Delhi - 05,Diya Khan,8,Saanvi Kumar,9,53430,4.93
+2,2014,Tamil Nadu,345,Tamil Nadu - 06,Aditya Mukherjee,2,Radha Desai,9,53421,4.99
+2,2014,Bihar,44,Bihar - 03,Harpreet Fernandes,7,Rajesh Lyngdoh,2,49796,5.01
+2,2014,Tamil Nadu,351,Tamil Nadu - 12,Zoya Marak,7,Kavya Thomas,2,59359,5.01
+2,2014,Karnataka,170,Karnataka - 22,Meera Menon,9,Anil Khan,7,71432,5.03
+2,2014,Uttarakhand,480,Uttarakhand - 03,Aadhya Khan,2,Neha Patel,8,41045,5.07
+2,2014,Punjab,312,Punjab - 12,Suresh Kapoor,7,Krishna Malhotra,9,41373,5.08
+2,2014,Andhra Pradesh,23,Andhra Pradesh - 23,Sunita Sharma,7,Diya Patel,2,51607,5.09
+2,2014,Uttar Pradesh,472,Uttar Pradesh - 75,Imran Joshi,7,Meera Choudhary,8,74954,5.2
+2,2014,Maharashtra,269,Maharashtra - 44,Ananya Kulkarni,9,Rohan Thomas,3,50446,5.21
+2,2014,Assam,32,Assam - 05,Rohan Yadav,9,Reyansh Ansari,6,56792,5.22
+2,2014,Telangana,385,Telangana - 07,Pooja Chatterjee,7,Anil Desai,9,77193,5.22
+2,2014,West Bengal,519,West Bengal - 37,Saanvi Pillai,2,Sai Marak,9,54435,5.22
+2,2014,Chhattisgarh,84,Chhattisgarh - 03,Vikram Shah,2,Rajesh Malhotra,4,51125,5.24
+2,2014,Punjab,309,Punjab - 09,George Nair,9,Lakshmi Patel,6,40916,5.26
+2,2014,Maharashtra,261,Maharashtra - 36,Aarav Khan,2,Neha Naidu,3,76767,5.27
+2,2014,Maharashtra,262,Maharashtra - 37,Ramesh Naidu,2,Vivaan D'Souza,7,67543,5.29
+2,2014,Delhi,535,Delhi - 07,Saanvi Chatterjee,9,Anil Malhotra,10,76446,5.29
+2,2014,West Bengal,524,West Bengal - 42,Arjun Kapoor,9,Aarav Sharma,8,59086,5.32
+2,2014,Karnataka,151,Karnataka - 03,Zoya Chauhan,7,Aadhya Fernandes,5,50948,5.38
+2,2014,Uttar Pradesh,464,Uttar Pradesh - 67,Ishaan Lyngdoh,7,Vivaan Chauhan,6,77056,5.39
+2,2014,Andhra Pradesh,19,Andhra Pradesh - 19,Aadhya Sheikh,2,Ishaan Reddy,1,71818,5.42
+2,2014,Odisha,299,Odisha - 20,Mary Khan,2,Ayesha Malhotra,9,80135,5.42
+2,2014,Chhattisgarh,90,Chhattisgarh - 09,Arjun Naidu,7,Deepak D'Souza,9,90219,5.51
+2,2014,Uttar Pradesh,402,Uttar Pradesh - 05,Kavita Joshi,1,Sanjay Thomas,11,39611,5.51
+2,2014,Andhra Pradesh,11,Andhra Pradesh - 11,Sanjay Sheikh,8,Priya Das,6,71430,5.56
+2,2014,Punjab,306,Punjab - 06,Pooja Khan,6,Pooja Choudhary,5,70114,5.59
+2,2014,West Bengal,484,West Bengal - 02,Pooja Verma,1,Ananya Naidu,8,56253,5.6
+2,2014,West Bengal,515,West Bengal - 33,Reyansh Iyer,6,Sai Patel,1,53611,5.61
+2,2014,Meghalaya,276,Meghalaya - 01,Zoya Khan,7,Farhan Nair,2,70863,5.65
+2,2014,Andhra Pradesh,2,Andhra Pradesh - 02,Deepak Kulkarni,9,Arjun Choudhary,11,82730,5.75
+2,2014,Karnataka,156,Karnataka - 08,Rajesh Yadav,2,Neha Verma,4,64632,5.77
+2,2014,Uttar Pradesh,477,Uttar Pradesh - 80,Suresh Khan,7,Rajesh Sangma,6,83621,5.78
+2,2014,Odisha,285,Odisha - 06,Ishaan Rao,9,Kavya Ao,3,71864,5.82
+2,2014,Uttar Pradesh,457,Uttar Pradesh - 60,Mahesh Yadav,2,Saanvi Verma,7,56603,5.84
+2,2014,Maharashtra,246,Maharashtra - 21,Ananya Naidu,5,Sai Sharma,8,97975,5.85
+2,2014,Uttar Pradesh,422,Uttar Pradesh - 25,George Yadav,7,Sanjay Nair,6,66416,5.88
+2,2014,Rajasthan,325,Rajasthan - 12,Mary Pillai,6,Anil Lyngdoh,4,80997,5.9
+2,2014,Maharashtra,251,Maharashtra - 26,Gurpreet Chauhan,6,Aadhya Bhatt,8,61696,5.93
+2,2014,Andaman and Nicobar Islands,525,Andaman and Nicobar Islands - 01,Sanjay Patel,7,Lakshmi Shah,6,57851,6.05
+2,2014,Uttar Pradesh,453,Uttar Pradesh - 56,Manpreet Chatterjee,8,Aditya Rao,1,84412,6.08
+2,2014,Tamil Nadu,355,Tamil Nadu - 16,Deepak Lyngdoh,3,Gurpreet Menon,6,63429,6.1
+2,2014,Maharashtra,267,Maharashtra - 42,Ayesha Khan,9,Kavita Desai,1,86345,6.11
+2,2014,Maharashtra,237,Maharashtra - 12,Radha Fernandes,2,Ramesh Mukherjee,6,85854,6.15
+2,2014,Bihar,52,Bihar - 11,Sai Shah,7,Sunita Sheikh,6,81247,6.17
+2,2014,Uttar Pradesh,449,Uttar Pradesh - 52,Suresh Khan,7,Thomas Desai,3,65615,6.18
+2,2014,Madhya Pradesh,203,Madhya Pradesh - 07,Suresh D'Souza,8,Kavya Thomas,7,74886,6.19
+2,2014,Uttar Pradesh,451,Uttar Pradesh - 54,Kavita Patel,6,Meera Kapoor,3,99316,6.25
+2,2014,Odisha,282,Odisha - 03,Kavya Yadav,9,Ramesh Joshi,8,78859,6.28
+2,2014,Maharashtra,270,Maharashtra - 45,Harpreet Fernandes,7,Manpreet Desai,2,48582,6.29
+2,2014,Chhattisgarh,86,Chhattisgarh - 05,Arjun Verma,6,Harpreet Yadav,7,47769,6.3
+2,2014,Maharashtra,232,Maharashtra - 07,Sanjay Iyer,7,Ramesh Gupta,8,60238,6.31
+2,2014,West Bengal,513,West Bengal - 31,Ishaan Patel,7,Priya Ao,2,87836,6.31
+2,2014,Rajasthan,322,Rajasthan - 09,Mary Nair,7,Vihaan D'Souza,2,65616,6.43
+2,2014,Uttar Pradesh,416,Uttar Pradesh - 19,Vivaan Pillai,7,Anil Shah,6,68622,6.45
+2,2014,Kerala,185,Kerala - 09,Radha Kumar,9,Meera Shah,1,79480,6.46
+2,2014,Delhi,529,Delhi - 01,Priya Patel,7,Anil Ao,8,58919,6.47
+2,2014,Maharashtra,238,Maharashtra - 13,Vikram Thomas,6,Ramesh D'Souza,8,53730,6.49
+2,2014,Uttar Pradesh,398,Uttar Pradesh - 01,Priya Chauhan,6,Aarav Naidu,11,64708,6.6
+2,2014,Rajasthan,330,Rajasthan - 17,Mahesh Lyngdoh,7,Zoya Marak,3,76368,6.72
+2,2014,Chandigarh,526,Chandigarh - 01,Suresh Singh,7,Krishna Thomas,9,92584,6.73
+2,2014,Madhya Pradesh,220,Madhya Pradesh - 24,Sunita Reddy,2,Diya Menon,6,70000,6.77
+2,2014,Manipur,274,Manipur - 01,Diya Mukherjee,7,Sunita Marak,9,90833,6.81
+2,2014,Andhra Pradesh,10,Andhra Pradesh - 10,Harpreet Sheikh,5,Sai D'Souza,11,72406,6.85
+2,2014,West Bengal,485,West Bengal - 03,Kavya Singh,9,Mary Chauhan,6,88532,6.92
+2,2014,Uttar Pradesh,466,Uttar Pradesh - 69,Imran Reddy,7,Ayesha D'Souza,6,76534,6.93
+2,2014,Uttar Pradesh,460,Uttar Pradesh - 63,Aditya Kapoor,2,Ayesha Desai,7,64364,6.95
+2,2014,Tamil Nadu,364,Tamil Nadu - 25,Aditya Chauhan,7,Harpreet Singh,2,85089,6.96
+2,2014,Assam,31,Assam - 04,Zoya Kumar,9,Vivaan Desai,8,83830,7.0
+2,2014,Karnataka,165,Karnataka - 17,Lakshmi Joshi,2,Ishaan Lyngdoh,6,58377,7.0
+2,2014,Tamil Nadu,374,Tamil Nadu - 35,Saanvi Sangma,7,Sunita Shah,8,88207,7.0
+2,2014,Rajasthan,315,Rajasthan - 02,Farhan Pillai,7,Rohan Naidu,8,80133,7.15
+2,2014,Madhya Pradesh,221,Madhya Pradesh - 25,Ishaan Sheikh,9,Pooja Rao,2,89707,7.16
+2,2014,Bihar,64,Bihar - 23,Vihaan Yadav,7,Meera Kumar,6,80132,7.18
+2,2014,Maharashtra,234,Maharashtra - 09,Thomas Naidu,9,Deepak Pillai,2,86526,7.21
+2,2014,Maharashtra,229,Maharashtra - 04,Rohan Verma,7,Farhan Fernandes,8,80011,7.23
+2,2014,Assam,33,Assam - 06,Harpreet Menon,7,Aadhya Malhotra,2,68129,7.26
+2,2014,Uttar Pradesh,467,Uttar Pradesh - 70,George Kulkarni,7,Elizabeth Gupta,5,98138,7.28
+2,2014,Tamil Nadu,342,Tamil Nadu - 03,Ayesha Menon,2,Harpreet Chatterjee,8,69690,7.31
+2,2014,Maharashtra,273,Maharashtra - 48,Rohan Menon,6,Rajesh Joshi,3,88744,7.32
+2,2014,Punjab,307,Punjab - 07,Sanjay Marak,9,Aditya Gupta,5,94595,7.37
+2,2014,Rajasthan,337,Rajasthan - 24,Neha Nair,2,Ramesh Lyngdoh,4,76358,7.39
+2,2014,Gujarat,96,Gujarat - 02,Deepak Nair,2,Zoya Das,8,98925,7.4
+2,2014,West Bengal,495,West Bengal - 13,Sunita Ao,9,Ramesh Lyngdoh,7,89231,7.4
+2,2014,Jharkhand,138,Jharkhand - 04,Kavya Kumar,2,Farhan Iyer,7,77339,7.51
+2,2014,Uttar Pradesh,428,Uttar Pradesh - 31,Sunita Ansari,7,Pooja Iyer,9,93487,7.56
+2,2014,Andhra Pradesh,15,Andhra Pradesh - 15,Rajesh Verma,2,Lakshmi Lyngdoh,1,104305,7.57
+2,2014,Rajasthan,323,Rajasthan - 10,Riya Shah,7,Ishaan Singh,9,80049,7.6
+2,2014,Bihar,53,Bihar - 12,Lakshmi Desai,6,Aadhya Ansari,4,126326,7.65
+2,2014,Tamil Nadu,369,Tamil Nadu - 30,Rajesh Bhatt,7,Reyansh Chatterjee,8,99887,7.68
+2,2014,Odisha,297,Odisha - 18,Aditya D'Souza,2,Deepak Choudhary,9,75294,7.75
+2,2014,Assam,40,Assam - 13,Zoya Singh,2,Manpreet Ansari,7,90298,7.81
+2,2014,Uttar Pradesh,431,Uttar Pradesh - 34,George Pillai,7,Aarav Ansari,6,102129,7.85
+2,2014,Maharashtra,236,Maharashtra - 11,Sanjay Chatterjee,6,Mary Yadav,9,104908,7.86
+2,2014,Punjab,311,Punjab - 11,Priya Kumar,7,Aditya Marak,2,87790,7.86
+2,2014,Uttar Pradesh,445,Uttar Pradesh - 48,Farhan Bhatt,7,Thomas D'Souza,1,86628,7.86
+2,2014,Chhattisgarh,89,Chhattisgarh - 08,Sunita Chatterjee,9,Suresh Pillai,6,74063,7.87
+2,2014,Andhra Pradesh,20,Andhra Pradesh - 20,Ishaan Iyer,2,Arjun Bhatt,7,74011,7.95
+2,2014,Tripura,397,Tripura - 02,Priya Fernandes,7,Krishna Sharma,6,80461,8.02
+2,2014,West Bengal,516,West Bengal - 34,Vivaan Sheikh,7,Saanvi Malhotra,9,98615,8.04
+2,2014,Telangana,391,Telangana - 13,Radha Fernandes,7,Mahesh Iyer,8,72538,8.05
+2,2014,Odisha,281,Odisha - 02,Aarav Marak,9,Gurpreet Thomas,1,81782,8.06
+2,2014,Kerala,189,Kerala - 13,Deepak Sangma,7,Sai Reddy,8,114195,8.22
+2,2014,West Bengal,518,West Bengal - 36,Neha Naidu,2,Ananya Ao,3,117878,8.36
+2,2014,Rajasthan,331,Rajasthan - 18,Saanvi Khan,2,Mahesh Das,10,74261,8.45
+2,2014,Telangana,392,Telangana - 14,Vihaan Sharma,6,Vikram Das,10,104534,8.45
+2,2014,Karnataka,157,Karnataka - 09,Mary Verma,8,Suresh Joshi,4,67157,8.52
+2,2014,Madhya Pradesh,209,Madhya Pradesh - 13,Kavya Chauhan,2,Suresh Kapoor,7,80438,8.52
+2,2014,Uttar Pradesh,403,Uttar Pradesh - 06,Farhan Choudhary,6,Neha Naidu,8,73295,8.63
+2,2014,Bihar,62,Bihar - 21,Aditya Pillai,7,Neha Thomas,6,127771,8.67
+2,2014,Kerala,183,Kerala - 07,Vikram Iyer,7,Mahesh Rao,9,119913,8.67
+2,2014,Bihar,78,Bihar - 37,Manpreet Fernandes,2,Aarav Yadav,5,96470,8.72
+2,2014,Jharkhand,143,Jharkhand - 09,Anil Patel,7,Krishna Lyngdoh,5,83138,8.72
+2,2014,Haryana,126,Haryana - 06,Aarav Das,9,Pooja Chauhan,4,109649,8.75
+2,2014,West Bengal,500,West Bengal - 18,Aadhya Yadav,7,Kavita Patel,3,137091,8.78
+2,2014,Bihar,59,Bihar - 18,Anil Yadav,2,Priya Nair,8,72418,8.82
+2,2014,Uttar Pradesh,439,Uttar Pradesh - 42,Rohan Thomas,7,Arjun D'Souza,3,102064,8.94
+2,2014,Bihar,75,Bihar - 34,Diya Kapoor,9,Priya Joshi,1,94051,8.97
+2,2014,Uttar Pradesh,459,Uttar Pradesh - 62,Aadhya Ao,7,Ayesha Kumar,6,97710,9.02
+2,2014,Rajasthan,336,Rajasthan - 23,Ayesha Kapoor,6,Radha Desai,4,140435,9.03
+2,2014,Rajasthan,320,Rajasthan - 07,Gurpreet Desai,9,Krishna Khan,1,118347,9.1
+2,2014,Telangana,390,Telangana - 12,Anil Khan,9,Elizabeth Sharma,4,69744,9.11
+2,2014,Tamil Nadu,343,Tamil Nadu - 04,Anil Nair,2,Vihaan Das,7,109519,9.12
+2,2014,Jharkhand,136,Jharkhand - 02,Saanvi Marak,2,Rohan Das,1,131457,9.14
+2,2014,Chhattisgarh,91,Chhattisgarh - 10,Vikram Naidu,7,Ayesha Patel,6,88104,9.18
+2,2014,Tamil Nadu,350,Tamil Nadu - 11,Elizabeth Patel,8,Ramesh Ansari,3,96106,9.24
+2,2014,Assam,38,Assam - 11,Ramesh Choudhary,2,Radha Shah,7,125888,9.26
+2,2014,Odisha,292,Odisha - 13,Anil Sangma,2,Vivaan D'Souza,4,112973,9.29
+2,2014,Karnataka,176,Karnataka - 28,Farhan Khan,2,Aadhya Pillai,9,113643,9.32
+2,2014,Gujarat,100,Gujarat - 06,Ananya Bhatt,3,Meera Iyer,4,113173,9.35
+2,2014,Andhra Pradesh,1,Andhra Pradesh - 01,Vihaan Sharma,7,Thomas Das,6,91720,9.36
+2,2014,Rajasthan,335,Rajasthan - 22,Mary Rao,2,Diya Naidu,4,106876,9.37
+2,2014,Haryana,121,Haryana - 01,Sanjay Nair,6,Ayesha D'Souza,7,102035,9.4
+2,2014,Andhra Pradesh,3,Andhra Pradesh - 03,Saanvi Chatterjee,9,Deepak Yadav,5,86656,9.45
+2,2014,Haryana,130,Haryana - 10,Aditya Shah,7,Ramesh Pillai,8,120023,9.46
+2,2014,Andhra Pradesh,8,Andhra Pradesh - 08,Gurpreet Pillai,2,Rohan Das,9,82181,9.5
+2,2014,Karnataka,166,Karnataka - 18,Elizabeth Sheikh,9,Ananya Kulkarni,2,83731,9.51
+2,2014,West Bengal,503,West Bengal - 21,Zoya Singh,7,Anil Iyer,6,105854,9.53
+2,2014,Maharashtra,250,Maharashtra - 25,Neha Singh,7,Aadhya Sheikh,6,103677,9.55
+2,2014,Telangana,394,Telangana - 16,Reyansh Lyngdoh,3,Harpreet Sharma,8,100805,9.55
+2,2014,Karnataka,149,Karnataka - 01,Ramesh Chatterjee,7,Harpreet Malhotra,2,106089,9.61
+2,2014,Telangana,389,Telangana - 11,Anil Iyer,7,Krishna Verma,6,126559,9.63
+2,2014,Kerala,179,Kerala - 03,Mary Desai,7,Gurpreet Thomas,3,124205,9.71
+2,2014,Uttar Pradesh,426,Uttar Pradesh - 29,Lakshmi Ao,7,George Chatterjee,3,91931,9.73
+2,2014,Meghalaya,277,Meghalaya - 02,Gurpreet Fernandes,2,Elizabeth Thomas,6,108710,9.77
+2,2014,Karnataka,175,Karnataka - 27,Vihaan Iyer,7,Vihaan Chatterjee,3,114177,9.82
+2,2014,Maharashtra,255,Maharashtra - 30,Elizabeth Choudhary,6,Aadhya Naidu,5,94969,9.86
+2,2014,West Bengal,520,West Bengal - 38,Zoya Choudhary,7,Neha Reddy,9,147379,9.88
+2,2014,Uttar Pradesh,412,Uttar Pradesh - 15,Diya Lyngdoh,7,Krishna Patel,7,84501,10.04
+2,2014,Bihar,58,Bihar - 17,Harpreet Rao,2,Sunita Verma,4,138192,10.07
+2,2014,Rajasthan,329,Rajasthan - 16,Ananya Iyer,2,Farhan Kumar,5,96520,10.08
+2,2014,Rajasthan,328,Rajasthan - 15,Arjun Singh,7,Saanvi Sheikh,3,160891,10.2
+2,2014,Karnataka,161,Karnataka - 13,Harpreet Lyngdoh,3,Pooja Ansari,3,96555,10.21
+2,2014,Jammu and Kashmir,540,Jammu and Kashmir - 05,Thomas Iyer,9,Radha Gupta,8,103118,10.25
+2,2014,Tamil Nadu,344,Tamil Nadu - 05,Sunita Kumar,9,Saanvi Nair,5,93944,10.3
+2,2014,Gujarat,117,Gujarat - 23,Rajesh Ansari,9,Aarav Sharma,6,81730,10.32
+2,2014,West Bengal,514,West Bengal - 32,Aarav Reddy,7,Elizabeth Malhotra,8,148873,10.33
+2,2014,Maharashtra,259,Maharashtra - 34,Rajesh Reddy,2,Vivaan Chauhan,7,118060,10.35
+2,2014,Tamil Nadu,340,Tamil Nadu - 01,Vikram Sheikh,7,Ananya Sheikh,8,117712,10.35
+2,2014,Uttarakhand,482,Uttarakhand - 05,Kavya Desai,2,Ramesh Sangma,8,136817,10.36
+2,2014,Tamil Nadu,378,Tamil Nadu - 39,Manpreet Desai,7,Meera Verma,8,152698,10.37
+2,2014,Madhya Pradesh,213,Madhya Pradesh - 17,Kavita Chatterjee,7,Priya Lyngdoh,5,83541,10.45
+2,2014,Karnataka,159,Karnataka - 11,George Ao,7,Mary Nair,6,82847,10.58
+2,2014,Bihar,73,Bihar - 32,Ishaan Bhatt,7,Imran Reddy,2,111530,10.61
+2,2014,Karnataka,164,Karnataka - 16,Vihaan Kulkarni,2,Deepak Ao,8,149262,10.63
+2,2014,West Bengal,521,West Bengal - 39,Elizabeth Naidu,7,Vikram Khan,7,122710,10.67
+2,2014,Puducherry,543,Puducherry - 01,Mary Fernandes,7,Farhan Choudhary,8,78289,10.67
+2,2014,Bihar,48,Bihar - 07,Neha Patel,7,Meera Fernandes,5,153506,10.77
+2,2014,Punjab,304,Punjab - 04,Imran Marak,9,Saanvi Shah,4,91033,10.82
+2,2014,Tamil Nadu,376,Tamil Nadu - 37,Sanjay Joshi,2,George Menon,7,134736,10.83
+2,2014,Haryana,124,Haryana - 04,Sunita Verma,2,Krishna Kumar,5,174408,10.85
+2,2014,Rajasthan,319,Rajasthan - 06,Riya Lyngdoh,7,Mahesh Das,6,129339,10.89
+2,2014,Arunachal Pradesh,26,Arunachal Pradesh - 01,Elizabeth Verma,2,Riya Desai,5,177956,10.99
+2,2014,Uttar Pradesh,433,Uttar Pradesh - 36,Aarav Verma,7,Arjun Pillai,9,108652,10.99
+2,2014,Uttar Pradesh,420,Uttar Pradesh - 23,Saanvi Shah,2,Sanjay Kapoor,7,121885,11.07
+2,2014,Maharashtra,231,Maharashtra - 06,Meera Desai,6,Kavita Malhotra,9,79103,11.09
+2,2014,Assam,30,Assam - 03,Priya Singh,2,Vikram Pillai,8,142026,11.12
+2,2014,Tamil Nadu,341,Tamil Nadu - 02,Aadhya Das,7,Ishaan Pillai,8,108718,11.13
+2,2014,Gujarat,105,Gujarat - 11,Aadhya Reddy,7,Rajesh Thomas,8,95354,11.15
+2,2014,Madhya Pradesh,215,Madhya Pradesh - 19,Farhan Naidu,2,Suresh Thomas,7,116209,11.16
+2,2014,Bihar,42,Bihar - 01,Gurpreet D'Souza,7,Rajesh Das,8,121270,11.18
+2,2014,Kerala,188,Kerala - 12,Imran Pillai,2,Ananya Patel,9,119108,11.38
+2,2014,Bihar,68,Bihar - 27,Mary Kumar,7,Arjun Joshi,1,103615,11.41
+2,2014,Gujarat,95,Gujarat - 01,Reyansh Joshi,9,Priya Chatterjee,2,132278,11.44
+2,2014,Jharkhand,147,Jharkhand - 13,Kavya Sangma,9,Suresh Kumar,4,186230,11.47
+2,2014,Kerala,181,Kerala - 05,Aarav Pillai,7,Krishna Mukherjee,8,117313,11.53
+2,2014,Uttar Pradesh,441,Uttar Pradesh - 44,Ramesh Kapoor,7,Neha Das,4,164351,11.71
+2,2014,Bihar,79,Bihar - 38,Sunita Patel,6,Reyansh Verma,4,93025,11.81
+2,2014,Jharkhand,140,Jharkhand - 06,Sanjay Naidu,7,Mahesh Naidu,2,147727,11.91
+2,2014,Bihar,81,Bihar - 40,Ananya Sharma,8,Diya Singh,6,124761,12.03
+2,2014,Maharashtra,227,Maharashtra - 02,Sunita Shah,9,Manpreet Desai,7,102922,12.07
+2,2014,Arunachal Pradesh,27,Arunachal Pradesh - 02,Sunita Sharma,2,Elizabeth Mukherjee,3,102798,12.08
+2,2014,Maharashtra,243,Maharashtra - 18,Vihaan Rao,9,Sai D'Souza,1,146045,12.1
+2,2014,Tamil Nadu,366,Tamil Nadu - 27,Anil Chatterjee,2,Aadhya Das,3,170662,12.11
+2,2014,Rajasthan,324,Rajasthan - 11,Suresh Lyngdoh,7,Aarav Kulkarni,3,136501,12.23
+2,2014,Maharashtra,271,Maharashtra - 46,Riya Gupta,7,Sunita Das,8,159547,12.28
+2,2014,Uttar Pradesh,475,Uttar Pradesh - 78,Gurpreet Verma,9,Reyansh Nair,4,169196,12.38
+2,2014,Odisha,288,Odisha - 09,Zoya Thomas,2,Suresh Joshi,9,108761,12.45
+2,2014,Kerala,180,Kerala - 04,Priya Fernandes,2,Mary Lyngdoh,8,155148,12.77
+2,2014,Andhra Pradesh,14,Andhra Pradesh - 14,Priya Ansari,7,Lakshmi Kulkarni,3,186388,12.85
+2,2014,Uttar Pradesh,437,Uttar Pradesh - 40,Riya Das,8,Deepak Sharma,5,210318,13.12
+2,2014,Dadra and Nagar Haveli and Daman and Diu,528,Dadra and Nagar Haveli and Daman and Diu - 02,Suresh Pillai,6,Sanjay Reddy,3,162481,13.14
+2,2014,Rajasthan,316,Rajasthan - 03,Kavita Das,2,Anil Pillai,9,185807,13.46
+2,2014,Tamil Nadu,356,Tamil Nadu - 17,Kavya Marak,7,Ayesha Yadav,3,116426,13.47
+2,2014,Uttar Pradesh,470,Uttar Pradesh - 73,Farhan Chauhan,2,Aditya Kumar,6,200545,13.51
+2,2014,West Bengal,504,West Bengal - 22,Vivaan Sharma,7,Kavita Chauhan,3,146569,13.55
+2,2014,Uttar Pradesh,405,Uttar Pradesh - 08,Elizabeth Chauhan,7,Sunita Khan,6,178000,13.83
+2,2014,Jharkhand,145,Jharkhand - 11,Meera Iyer,8,Rohan Pillai,11,149774,13.97
+2,2014,Bihar,51,Bihar - 10,Imran Kumar,5,Meera Nair,1,185263,14.15
+2,2014,Madhya Pradesh,210,Madhya Pradesh - 14,Elizabeth Desai,2,Arjun Menon,9,212023,14.44
+2,2014,Uttar Pradesh,436,Uttar Pradesh - 39,Arjun Rao,7,Lakshmi Kumar,10,198289,14.52
+2,2014,Madhya Pradesh,197,Madhya Pradesh - 01,Mahesh Sheikh,7,Rajesh Mukherjee,8,179353,14.54
+2,2014,Uttar Pradesh,465,Uttar Pradesh - 68,Riya Ansari,4,Sanjay Joshi,11,138401,14.95
+2,2014,Kerala,191,Kerala - 15,Ishaan Gupta,6,Harpreet Gupta,3,183260,15.04
+2,2014,Bihar,47,Bihar - 06,Meera Pillai,7,Saanvi Verma,3,153719,15.09
+2,2014,West Bengal,483,West Bengal - 01,Zoya Menon,2,Krishna Desai,4,196919,15.32
+2,2014,Madhya Pradesh,211,Madhya Pradesh - 15,Ramesh Sharma,9,Farhan Sangma,5,129606,15.4
+2,2014,Bihar,63,Bihar - 22,Sai Thomas,2,Neha Iyer,1,130495,15.46
+2,2014,Madhya Pradesh,199,Madhya Pradesh - 03,Deepak Joshi,2,Mary Desai,1,180128,15.52
+2,2014,West Bengal,496,West Bengal - 14,Neha Khan,7,Aadhya Menon,1,234500,15.58
+2,2014,Haryana,125,Haryana - 05,Suresh Pillai,7,Vivaan Verma,11,234961,15.76
+2,2014,West Bengal,508,West Bengal - 26,Priya Malhotra,9,Priya Rao,1,145816,15.97
+2,2014,Lakshadweep,542,Lakshadweep - 01,Radha Thomas,7,Reyansh Yadav,6,245285,16.01
+2,2014,Gujarat,111,Gujarat - 17,George Desai,9,Vikram D'Souza,10,156934,16.03
+2,2014,Chhattisgarh,82,Chhattisgarh - 01,Thomas Sharma,9,Manpreet Khan,4,207471,16.26
+2,2014,Uttar Pradesh,447,Uttar Pradesh - 50,Lakshmi Rao,2,Saanvi Ao,4,191361,16.26
+2,2014,Uttar Pradesh,419,Uttar Pradesh - 22,Deepak D'Souza,7,Ramesh Menon,1,162188,16.37
+2,2014,Tamil Nadu,371,Tamil Nadu - 32,Vikram Yadav,2,Gurpreet Menon,10,190557,16.5
+2,2014,Ladakh,541,Ladakh - 01,Lakshmi Naidu,2,Pooja Marak,9,148865,16.54
+2,2014,Haryana,122,Haryana - 02,Ramesh Verma,7,Aditya Fernandes,6,154064,16.86
+2,2014,Uttar Pradesh,473,Uttar Pradesh - 76,Thomas Verma,7,Manpreet Malhotra,3,253527,17.16
+2,2014,Goa,94,Goa - 02,Meera Malhotra,7,Mahesh Chauhan,1,224253,17.78
+2,2014,Mizoram,278,Mizoram - 01,Aditya Kapoor,6,Aarav Naidu,1,173140,17.85
+2,2014,Tamil Nadu,349,Tamil Nadu - 10,Sai Kapoor,7,Arjun Desai,2,181185,17.86
+2,2014,West Bengal,497,West Bengal - 15,Zoya Sharma,8,Ananya Patel,5,178551,18.14
+2,2014,Odisha,284,Odisha - 05,Krishna Chauhan,2,Vikram Fernandes,8,207265,18.15
+2,2014,Andhra Pradesh,13,Andhra Pradesh - 13,Diya Kulkarni,2,Anil Menon,4,204460,18.18
+2,2014,Uttar Pradesh,424,Uttar Pradesh - 27,Neha Pillai,7,Thomas Fernandes,7,256379,18.43
+2,2014,Maharashtra,228,Maharashtra - 03,Kavya Chauhan,7,Ramesh Thomas,5,170897,18.55
+2,2014,Jharkhand,148,Jharkhand - 14,Ananya Nair,7,Zoya Desai,11,281469,18.78
+2,2014,Telangana,393,Telangana - 15,Ramesh D'Souza,2,Mahesh Pillai,10,262592,18.8
+2,2014,Bihar,65,Bihar - 24,Lakshmi Choudhary,7,Sanjay Fernandes,3,225799,19.06
+2,2014,Madhya Pradesh,200,Madhya Pradesh - 04,Radha Nair,2,Kavita Kulkarni,1,253373,19.71
+2,2014,West Bengal,491,West Bengal - 09,Sanjay Nair,2,Anil Pillai,10,210080,19.71
+2,2014,Assam,36,Assam - 09,Thomas Sharma,7,Krishna Thomas,1,240874,19.75
+2,2014,Maharashtra,244,Maharashtra - 19,Mary Kulkarni,5,Pooja Sharma,1,192027,20.19
+2,2014,West Bengal,498,West Bengal - 16,Neha Kulkarni,9,Ishaan Chauhan,8,182285,20.32
+2,2014,Kerala,192,Kerala - 16,Rohan Ansari,2,Sai Pillai,6,208974,20.36
+2,2014,Odisha,293,Odisha - 14,Ishaan Naidu,6,Zoya Fernandes,6,292836,20.79
+2,2014,Uttarakhand,481,Uttarakhand - 04,Ishaan Marak,7,Radha Verma,5,300257,20.84
+2,2014,Rajasthan,321,Rajasthan - 08,Imran Kulkarni,9,Anil Mukherjee,1,288293,23.58
+2,2014,Delhi,532,Delhi - 04,Rohan Malhotra,7,Farhan Rao,11,293950,23.65
+2,2014,Gujarat,101,Gujarat - 07,Reyansh Lyngdoh,7,Pooja Menon,5,301839,24.58
+2,2014,West Bengal,509,West Bengal - 27,Farhan Malhotra,6,Kavita D'Souza,3,243154,24.86
+2,2014,Karnataka,167,Karnataka - 19,Riya Kumar,9,Krishna Lyngdoh,11,267689,26.03
+2,2014,Tamil Nadu,372,Tamil Nadu - 33,Mary Pillai,2,Manpreet Nair,10,321728,28.07
+2,2014,Tamil Nadu,368,Tamil Nadu - 29,Kavya Khan,2,Riya Chatterjee,5,292697,28.73
+2,2014,Gujarat,108,Gujarat - 14,Kavya Rao,7,Vihaan Gupta,3,315948,29.41
+2,2014,West Bengal,488,West Bengal - 06,Pooja Malhotra,7,Mahesh Lyngdoh,1,374325,29.82
+3,2019,Rajasthan,336,Rajasthan - 23,Neha Khan,6,Manpreet Shah,6,47,0.0
+3,2019,Jharkhand,138,Jharkhand - 04,Sai Sangma,9,Ananya Choudhary,2,111,0.01
+3,2019,Uttar Pradesh,455,Uttar Pradesh - 58,Suresh Lyngdoh,7,Sai Sharma,2,404,0.03
+3,2019,Maharashtra,251,Maharashtra - 26,Gurpreet Menon,2,Suresh Marak,6,1009,0.11
+3,2019,Uttar Pradesh,475,Uttar Pradesh - 78,Krishna Joshi,7,Kavya Mukherjee,6,1400,0.12
+3,2019,Bihar,51,Bihar - 10,Sanjay Verma,8,Deepak Chauhan,3,1392,0.13
+3,2019,Bihar,64,Bihar - 23,Suresh Sheikh,9,Ramesh Choudhary,2,1590,0.14
+3,2019,Meghalaya,277,Meghalaya - 02,Krishna Joshi,2,Aditya Sharma,6,1359,0.14
+3,2019,Uttar Pradesh,437,Uttar Pradesh - 40,Pooja Patel,7,Anil Ansari,2,1476,0.14
+3,2019,Maharashtra,273,Maharashtra - 48,Priya Reddy,9,Kavya Marak,3,1272,0.17
+3,2019,Rajasthan,326,Rajasthan - 13,Krishna Sheikh,2,Deepak Reddy,7,2166,0.18
+3,2019,Maharashtra,260,Maharashtra - 35,Pooja Fernandes,6,Aarav Pillai,7,1812,0.2
+3,2019,Rajasthan,316,Rajasthan - 03,Gurpreet Kumar,9,Pooja Singh,6,3018,0.2
+3,2019,Uttar Pradesh,399,Uttar Pradesh - 02,Vivaan Chatterjee,7,Aditya Patel,2,3033,0.21
+3,2019,Gujarat,97,Gujarat - 03,Krishna Kumar,1,Aarav Gupta,6,2712,0.22
+3,2019,Uttarakhand,479,Uttarakhand - 02,Ananya Reddy,2,Suresh Chatterjee,2,1857,0.23
+3,2019,Karnataka,172,Karnataka - 24,Sanjay Lyngdoh,4,Aarav Menon,1,1961,0.25
+3,2019,Madhya Pradesh,210,Madhya Pradesh - 14,Lakshmi Malhotra,9,Manpreet Yadav,7,2011,0.27
+3,2019,West Bengal,511,West Bengal - 29,Riya Nair,2,Kavya Naidu,6,3212,0.27
+3,2019,Maharashtra,261,Maharashtra - 36,Sunita D'Souza,2,Harpreet Sheikh,2,4464,0.28
+3,2019,Odisha,297,Odisha - 18,Sanjay Iyer,8,Suresh Sangma,2,2616,0.29
+3,2019,Odisha,299,Odisha - 20,Ananya Kulkarni,1,Priya Verma,2,2716,0.29
+3,2019,Maharashtra,259,Maharashtra - 34,Radha Ao,7,Pooja Rao,1,2884,0.32
+3,2019,Tamil Nadu,347,Tamil Nadu - 08,Ishaan Malhotra,2,Kavya Marak,8,3800,0.32
+3,2019,Kerala,190,Kerala - 14,Kavya Chatterjee,2,Riya Marak,6,2897,0.35
+3,2019,Andhra Pradesh,1,Andhra Pradesh - 01,Mahesh Gupta,7,Krishna Kulkarni,1,4253,0.36
+3,2019,Karnataka,167,Karnataka - 19,Aditya D'Souza,5,Vikram Mukherjee,3,4609,0.36
+3,2019,Tamil Nadu,373,Tamil Nadu - 34,George Thomas,2,Imran Chatterjee,6,4543,0.36
+3,2019,Telangana,387,Telangana - 09,Anil Pillai,2,Sai Rao,6,3201,0.36
+3,2019,Bihar,65,Bihar - 24,Mahesh Khan,11,Lakshmi Yadav,6,4595,0.37
+3,2019,Jharkhand,145,Jharkhand - 11,Riya Kapoor,7,Ishaan Lyngdoh,1,4436,0.38
+3,2019,Madhya Pradesh,208,Madhya Pradesh - 12,Aadhya Patel,9,Vivaan Chatterjee,7,4566,0.38
+3,2019,Bihar,79,Bihar - 38,Mahesh Fernandes,8,Vikram Singh,7,2998,0.4
+3,2019,Haryana,125,Haryana - 05,Aadhya Kumar,9,Aadhya Verma,2,3696,0.42
+3,2019,Tamil Nadu,354,Tamil Nadu - 15,Krishna Kapoor,9,Mahesh Joshi,2,5899,0.42
+3,2019,Tripura,396,Tripura - 01,Imran Chatterjee,6,Farhan Chatterjee,2,2887,0.42
+3,2019,Arunachal Pradesh,26,Arunachal Pradesh - 01,Reyansh Singh,6,Reyansh Khan,7,5847,0.44
+3,2019,Jharkhand,144,Jharkhand - 10,Arjun Das,2,Ayesha Rao,6,4880,0.44
+3,2019,West Bengal,492,West Bengal - 10,Kavita Reddy,6,Farhan Sheikh,2,5061,0.44
+3,2019,Bihar,70,Bihar - 29,Rohan Patel,8,Arjun Pillai,1,5864,0.46
+3,2019,Tamil Nadu,362,Tamil Nadu - 23,Radha Chauhan,7,Diya Malhotra,3,4582,0.47
+3,2019,Bihar,46,Bihar - 05,Aadhya Ansari,9,Aadhya Menon,8,7275,0.5
+3,2019,Uttar Pradesh,412,Uttar Pradesh - 15,George Ao,2,Riya Desai,6,4515,0.5
+3,2019,Uttar Pradesh,428,Uttar Pradesh - 31,Sai Gupta,9,Diya Bhatt,5,4716,0.51
+3,2019,Bihar,60,Bihar - 19,Gurpreet Malhotra,6,Reyansh Marak,10,5561,0.52
+3,2019,Uttar Pradesh,472,Uttar Pradesh - 75,Manpreet Choudhary,9,Zoya Das,7,5279,0.52
+3,2019,Kerala,182,Kerala - 06,Thomas Pillai,8,Sanjay Naidu,3,6055,0.53
+3,2019,Bihar,47,Bihar - 06,Sai Sheikh,2,Harpreet Yadav,6,7062,0.54
+3,2019,Gujarat,100,Gujarat - 06,Aarav Nair,4,Thomas Ansari,3,6203,0.57
+3,2019,Maharashtra,234,Maharashtra - 09,Ishaan Thomas,11,Saanvi Yadav,9,4949,0.57
+3,2019,Uttar Pradesh,433,Uttar Pradesh - 36,Ayesha Nair,7,Manpreet Ao,6,6559,0.57
+3,2019,Uttar Pradesh,430,Uttar Pradesh - 33,Zoya Iyer,6,Rajesh Ao,8,5238,0.58
+3,2019,Punjab,307,Punjab - 07,Harpreet Sangma,8,Ishaan Nair,3,5175,0.6
+3,2019,Karnataka,173,Karnataka - 25,Rohan Menon,7,Kavya Fernandes,8,6727,0.65
+3,2019,Assam,29,Assam - 02,Reyansh Malhotra,9,Vihaan Marak,3,9634,0.69
+3,2019,Tamil Nadu,341,Tamil Nadu - 02,Ishaan Yadav,7,Deepak Desai,2,9152,0.7
+3,2019,Maharashtra,235,Maharashtra - 10,Reyansh Naidu,6,Ananya Marak,7,8220,0.71
+3,2019,Rajasthan,319,Rajasthan - 06,Vikram Menon,3,Ramesh Iyer,9,8164,0.71
+3,2019,Maharashtra,241,Maharashtra - 16,Sanjay Yadav,7,Ramesh Joshi,2,7839,0.72
+3,2019,Uttar Pradesh,431,Uttar Pradesh - 34,Mary Fernandes,5,Saanvi Sharma,11,6514,0.74
+3,2019,Haryana,128,Haryana - 08,Kavya Bhatt,6,Saanvi Choudhary,2,6200,0.76
+3,2019,Odisha,282,Odisha - 03,Vikram Yadav,2,Vihaan Sharma,2,6525,0.77
+3,2019,Punjab,310,Punjab - 10,Sunita Sharma,7,Zoya Gupta,1,8165,0.78
+3,2019,Punjab,308,Punjab - 08,Mahesh Yadav,2,Manpreet Marak,9,11487,0.79
+3,2019,Uttar Pradesh,451,Uttar Pradesh - 54,Pooja Sharma,6,Mary Marak,6,12071,0.82
+3,2019,Uttar Pradesh,454,Uttar Pradesh - 57,Imran Joshi,3,Neha Mukherjee,2,12402,0.83
+3,2019,West Bengal,505,West Bengal - 23,Ananya Sharma,1,Aditya Das,10,11428,0.83
+3,2019,Telangana,384,Telangana - 06,Rohan Khan,3,Zoya Choudhary,2,10903,0.85
+3,2019,Assam,30,Assam - 03,Sanjay Kapoor,9,Farhan Ao,8,8568,0.86
+3,2019,Punjab,309,Punjab - 09,Reyansh Mukherjee,9,Elizabeth Naidu,7,11552,0.92
+3,2019,Tamil Nadu,360,Tamil Nadu - 21,Aadhya Mukherjee,2,George Ao,2,11020,0.92
+3,2019,Tamil Nadu,358,Tamil Nadu - 19,Pooja Singh,9,Mary Rao,9,11615,0.93
+3,2019,Madhya Pradesh,219,Madhya Pradesh - 23,Suresh Verma,9,Lakshmi Menon,8,10071,0.94
+3,2019,Maharashtra,250,Maharashtra - 25,Sai Shah,6,Aditya Ao,2,13398,0.97
+3,2019,Nagaland,279,Nagaland - 01,Elizabeth Yadav,6,Lakshmi Gupta,9,13171,0.98
+3,2019,Bihar,57,Bihar - 16,Arjun Chatterjee,3,Aadhya Reddy,6,9360,1.0
+3,2019,Chhattisgarh,84,Chhattisgarh - 03,Ramesh Nair,9,Imran Verma,7,11309,1.01
+3,2019,Uttar Pradesh,407,Uttar Pradesh - 10,Farhan Khan,2,Rohan Kapoor,8,13962,1.01
+3,2019,Uttar Pradesh,461,Uttar Pradesh - 64,Radha Verma,2,Gurpreet Ao,6,12345,1.02
+3,2019,Gujarat,120,Gujarat - 26,Gurpreet Sharma,7,Elizabeth Joshi,1,9278,1.03
+3,2019,Gujarat,104,Gujarat - 10,Farhan Shah,2,Saanvi Ansari,6,11914,1.08
+3,2019,Punjab,301,Punjab - 01,Manpreet Ao,8,Priya Thomas,7,8009,1.08
+3,2019,Arunachal Pradesh,27,Arunachal Pradesh - 02,Aarav Malhotra,8,Radha Mukherjee,7,16669,1.09
+3,2019,Uttar Pradesh,462,Uttar Pradesh - 65,Suresh Chauhan,2,Kavita Desai,6,14526,1.1
+3,2019,Tamil Nadu,377,Tamil Nadu - 38,Krishna Sheikh,7,Aditya Marak,2,10665,1.12
+3,2019,Bihar,77,Bihar - 36,Riya Desai,7,Thomas Rao,6,14091,1.13
+3,2019,West Bengal,494,West Bengal - 12,Imran Joshi,7,Kavita Sharma,3,17155,1.15
+3,2019,West Bengal,524,West Bengal - 42,Ayesha Yadav,1,Neha Kulkarni,9,14183,1.15
+3,2019,West Bengal,521,West Bengal - 39,Aditya Lyngdoh,3,Kavita Nair,1,11306,1.17
+3,2019,Andhra Pradesh,19,Andhra Pradesh - 19,Imran Chatterjee,7,Harpreet Sharma,8,14315,1.18
+3,2019,Assam,41,Assam - 14,Ayesha Yadav,2,George Das,7,17621,1.21
+3,2019,Rajasthan,314,Rajasthan - 01,Kavya Khan,8,Deepak Gupta,1,12644,1.21
+3,2019,Kerala,194,Kerala - 18,Rohan Ansari,6,Sai Iyer,7,15443,1.24
+3,2019,Tamil Nadu,350,Tamil Nadu - 11,Farhan Menon,8,Riya Chatterjee,9,17739,1.25
+3,2019,Andhra Pradesh,18,Andhra Pradesh - 18,Reyansh Kumar,9,Mary Kumar,7,17512,1.26
+3,2019,Uttar Pradesh,406,Uttar Pradesh - 09,Priya D'Souza,1,Thomas Verma,8,18831,1.28
+3,2019,Bihar,66,Bihar - 25,Aarav Gupta,8,Ramesh Gupta,9,19665,1.29
+3,2019,West Bengal,510,West Bengal - 28,Ramesh Joshi,6,Vikram Kapoor,2,17224,1.29
+3,2019,Maharashtra,240,Maharashtra - 15,Farhan Sangma,3,Rajesh Ao,11,20732,1.3
+3,2019,Madhya Pradesh,207,Madhya Pradesh - 11,Neha Malhotra,2,Harpreet Kapoor,6,13367,1.31
+3,2019,Tamil Nadu,359,Tamil Nadu - 20,Rajesh Singh,7,Krishna Malhotra,9,11790,1.31
+3,2019,Chhattisgarh,88,Chhattisgarh - 07,Krishna Gupta,9,Harpreet Kapoor,3,10201,1.33
+3,2019,Kerala,183,Kerala - 07,Vihaan Shah,8,Harpreet Marak,9,17940,1.33
+3,2019,West Bengal,502,West Bengal - 20,Saanvi Singh,8,Neha Choudhary,9,13787,1.33
+3,2019,Andhra Pradesh,14,Andhra Pradesh - 14,Neha Patel,7,Sanjay Desai,6,20309,1.34
+3,2019,West Bengal,518,West Bengal - 36,Reyansh Joshi,7,Aarav Gupta,9,11141,1.34
+3,2019,Maharashtra,264,Maharashtra - 39,Aadhya Chatterjee,2,Radha Iyer,9,17715,1.41
+3,2019,Telangana,389,Telangana - 11,Deepak Sangma,2,Zoya Bhatt,7,18881,1.43
+3,2019,Uttar Pradesh,460,Uttar Pradesh - 63,Zoya Patel,9,Thomas Pillai,6,15072,1.43
+3,2019,Uttar Pradesh,453,Uttar Pradesh - 56,Neha Khan,9,Mary Marak,2,15831,1.44
+3,2019,Uttar Pradesh,402,Uttar Pradesh - 05,Rohan Nair,7,Kavya Ao,2,11359,1.46
+3,2019,Chhattisgarh,83,Chhattisgarh - 02,Ananya Rao,6,Sunita Bhatt,2,21969,1.47
+3,2019,Tamil Nadu,367,Tamil Nadu - 28,Diya Iyer,2,Priya Rao,6,24229,1.47
+3,2019,Uttar Pradesh,420,Uttar Pradesh - 23,Mahesh Sharma,7,Rajesh Kumar,2,14224,1.5
+3,2019,West Bengal,495,West Bengal - 13,Vikram Ao,7,George Reddy,9,22467,1.5
+3,2019,Rajasthan,332,Rajasthan - 19,Radha Marak,7,George Shah,9,12629,1.51
+3,2019,Delhi,530,Delhi - 02,Neha Naidu,8,Rajesh Yadav,9,22056,1.53
+3,2019,Odisha,298,Odisha - 19,Neha Chauhan,9,Sai Singh,8,10745,1.54
+3,2019,West Bengal,493,West Bengal - 11,Kavita Gupta,9,Vihaan Chauhan,6,20088,1.56
+3,2019,Bihar,50,Bihar - 09,Elizabeth Sheikh,7,Aarav Das,2,17282,1.59
+3,2019,Uttar Pradesh,410,Uttar Pradesh - 13,Lakshmi Nair,9,Rajesh Chatterjee,4,23536,1.59
+3,2019,Gujarat,98,Gujarat - 04,Riya Ao,2,Ayesha Sangma,7,12719,1.63
+3,2019,Kerala,184,Kerala - 08,Riya Khan,9,Sanjay Kumar,7,13814,1.63
+3,2019,Uttar Pradesh,400,Uttar Pradesh - 03,Mahesh Sharma,7,Diya Menon,2,23767,1.63
+3,2019,Himachal Pradesh,133,Himachal Pradesh - 03,Suresh Fernandes,8,Rajesh Bhatt,3,19093,1.65
+3,2019,Bihar,43,Bihar - 02,Radha Kulkarni,8,Kavya Sharma,2,12625,1.67
+3,2019,Punjab,312,Punjab - 12,Radha Thomas,7,Ishaan Verma,6,13807,1.67
+3,2019,Himachal Pradesh,134,Himachal Pradesh - 04,Ishaan Desai,9,Priya Nair,2,17515,1.69
+3,2019,Uttar Pradesh,441,Uttar Pradesh - 44,Vihaan Desai,6,Kavya Shah,9,20186,1.69
+3,2019,Sikkim,339,Sikkim - 01,Meera Chatterjee,3,Vivaan Joshi,4,17920,1.7
+3,2019,Maharashtra,253,Maharashtra - 28,Suresh Pillai,2,Vikram Yadav,6,17565,1.71
+3,2019,Uttar Pradesh,442,Uttar Pradesh - 45,Deepak Shah,9,Anil Iyer,8,21706,1.71
+3,2019,Gujarat,114,Gujarat - 20,Ayesha Ao,2,Rajesh Nair,9,24470,1.72
+3,2019,Maharashtra,270,Maharashtra - 45,George Bhatt,6,Vivaan Sharma,3,18505,1.72
+3,2019,Telangana,383,Telangana - 05,Vivaan Nair,7,Kavita Kapoor,9,24496,1.72
+3,2019,Karnataka,152,Karnataka - 04,Riya D'Souza,7,Aarav Kumar,9,14364,1.73
+3,2019,Maharashtra,243,Maharashtra - 18,Riya Sangma,7,Neha Kumar,2,15767,1.74
+3,2019,Uttar Pradesh,434,Uttar Pradesh - 37,Mary Lyngdoh,7,Pooja Pillai,2,15790,1.74
+3,2019,Madhya Pradesh,204,Madhya Pradesh - 08,Mary Fernandes,7,Sanjay Desai,2,15742,1.77
+3,2019,Uttar Pradesh,438,Uttar Pradesh - 41,Thomas Ao,6,Kavita Singh,8,12930,1.79
+3,2019,Uttar Pradesh,456,Uttar Pradesh - 59,Manpreet Rao,1,Rajesh Sangma,9,19011,1.79
+3,2019,Uttar Pradesh,413,Uttar Pradesh - 16,Sunita Iyer,8,Reyansh Sangma,7,18625,1.81
+3,2019,Madhya Pradesh,213,Madhya Pradesh - 17,Farhan Reddy,7,Neha Kapoor,6,16541,1.82
+3,2019,Bihar,56,Bihar - 15,George Joshi,7,Elizabeth Ao,9,19379,1.83
+3,2019,Kerala,180,Kerala - 04,Ananya Choudhary,9,Ayesha Fernandes,1,26276,1.86
+3,2019,Karnataka,156,Karnataka - 08,Vivaan Nair,9,Elizabeth Verma,2,26203,1.88
+3,2019,Punjab,305,Punjab - 05,Mahesh Ansari,8,Zoya Kapoor,7,24786,1.9
+3,2019,Maharashtra,268,Maharashtra - 43,Ayesha Sharma,9,Ananya Yadav,7,19720,1.92
+3,2019,Tamil Nadu,340,Tamil Nadu - 01,Neha Malhotra,2,Vihaan Chatterjee,7,18976,1.92
+3,2019,Odisha,292,Odisha - 13,Riya Ao,8,Rajesh Shah,4,28230,1.93
+3,2019,West Bengal,498,West Bengal - 16,Vivaan Sheikh,8,Vihaan Thomas,1,22710,1.93
+3,2019,Uttar Pradesh,458,Uttar Pradesh - 61,Krishna Nair,6,Manpreet Verma,9,26029,1.94
+3,2019,West Bengal,489,West Bengal - 07,Kavya Menon,2,Neha Naidu,6,21965,1.94
+3,2019,Odisha,283,Odisha - 04,Neha Gupta,9,Diya Patel,6,17729,1.99
+3,2019,Uttar Pradesh,477,Uttar Pradesh - 80,Pooja Kapoor,6,Kavita Patel,2,24748,1.99
+3,2019,West Bengal,497,West Bengal - 15,Arjun Kapoor,1,Ananya Ao,3,22075,2.0
+3,2019,Rajasthan,331,Rajasthan - 18,Neha Choudhary,1,Gurpreet Naidu,3,27632,2.01
+3,2019,Gujarat,108,Gujarat - 14,Gurpreet Thomas,2,Ishaan Reddy,6,29421,2.06
+3,2019,Andhra Pradesh,23,Andhra Pradesh - 23,Rohan Fernandes,3,Ramesh Gupta,7,28869,2.1
+3,2019,Uttar Pradesh,476,Uttar Pradesh - 79,Suresh Kapoor,7,Harpreet Patel,2,20419,2.15
+3,2019,Uttar Pradesh,450,Uttar Pradesh - 53,Reyansh Yadav,7,Suresh Sheikh,6,21827,2.16
+3,2019,Andhra Pradesh,2,Andhra Pradesh - 02,Ishaan D'Souza,8,Neha Fernandes,11,21123,2.18
+3,2019,Maharashtra,244,Maharashtra - 19,Rohan Fernandes,7,Aadhya Joshi,3,30987,2.19
+3,2019,Rajasthan,337,Rajasthan - 24,George Sharma,2,Manpreet Nair,5,25977,2.19
+3,2019,Uttar Pradesh,417,Uttar Pradesh - 20,Thomas Fernandes,6,Suresh Iyer,9,22707,2.19
+3,2019,Karnataka,158,Karnataka - 10,Vihaan Kulkarni,7,Sai Fernandes,6,25580,2.2
+3,2019,Bihar,78,Bihar - 37,Manpreet Sangma,2,Reyansh Rao,6,24776,2.23
+3,2019,Rajasthan,338,Rajasthan - 25,Gurpreet Fernandes,7,Mary Iyer,9,23481,2.23
+3,2019,Chhattisgarh,87,Chhattisgarh - 06,Saanvi Malhotra,2,Mahesh Kapoor,9,24284,2.27
+3,2019,Assam,39,Assam - 12,Elizabeth D'Souza,1,Diya Pillai,2,26664,2.28
+3,2019,West Bengal,509,West Bengal - 27,Kavita Iyer,1,Priya Mukherjee,5,17997,2.29
+3,2019,Jharkhand,140,Jharkhand - 06,Vikram Singh,9,Priya Khan,7,36970,2.32
+3,2019,Tamil Nadu,378,Tamil Nadu - 39,Sai Pillai,8,Riya Marak,6,20339,2.34
+3,2019,West Bengal,516,West Bengal - 34,Manpreet Das,3,Aditya Mukherjee,6,26626,2.37
+3,2019,Andhra Pradesh,15,Andhra Pradesh - 15,Kavita Ansari,9,Anil Nair,2,23600,2.39
+3,2019,Andhra Pradesh,11,Andhra Pradesh - 11,Pooja Verma,2,Sai Iyer,6,27187,2.43
+3,2019,Bihar,80,Bihar - 39,Aadhya Menon,6,Aditya Malhotra,7,26659,2.43
+3,2019,Tamil Nadu,344,Tamil Nadu - 05,Radha Yadav,7,Saanvi Ao,2,26212,2.43
+3,2019,Andhra Pradesh,12,Andhra Pradesh - 12,Aadhya Pillai,8,Mahesh Gupta,2,21906,2.51
+3,2019,Lakshadweep,542,Lakshadweep - 01,Neha Mukherjee,2,Reyansh D'Souza,7,28726,2.58
+3,2019,Tamil Nadu,366,Tamil Nadu - 27,Suresh Menon,2,Pooja Shah,6,31299,2.61
+3,2019,West Bengal,500,West Bengal - 18,Kavya Bhatt,9,Vikram Iyer,8,36851,2.65
+3,2019,Assam,35,Assam - 08,Reyansh Nair,2,Ananya D'Souza,6,39690,2.66
+3,2019,Karnataka,170,Karnataka - 22,Krishna Bhatt,2,Pooja Rao,9,33152,2.7
+3,2019,Maharashtra,231,Maharashtra - 06,Anil Reddy,7,Ishaan Kulkarni,7,23082,2.7
+3,2019,Tamil Nadu,371,Tamil Nadu - 32,Kavya Das,9,Kavita Chauhan,2,24825,2.7
+3,2019,Madhya Pradesh,197,Madhya Pradesh - 01,Gurpreet Joshi,8,Kavya Kapoor,9,43602,2.73
+3,2019,Jharkhand,143,Jharkhand - 09,Aadhya Nair,6,Kavya Ao,7,21955,2.76
+3,2019,Andhra Pradesh,9,Andhra Pradesh - 09,Reyansh Joshi,3,Krishna Shah,8,38769,2.78
+3,2019,Karnataka,164,Karnataka - 16,Sanjay Chatterjee,7,Riya Chauhan,2,32615,2.8
+3,2019,Telangana,394,Telangana - 16,Ishaan Malhotra,2,Aditya Shah,7,31472,2.8
+3,2019,Odisha,288,Odisha - 09,George Verma,2,Neha Reddy,7,37651,2.82
+3,2019,Gujarat,95,Gujarat - 01,Zoya Sharma,8,Elizabeth Thomas,2,32234,2.84
+3,2019,Assam,37,Assam - 10,Riya Mukherjee,2,Arjun Naidu,6,22507,2.86
+3,2019,Maharashtra,256,Maharashtra - 31,Neha Pillai,7,Radha Marak,9,37293,2.89
+3,2019,West Bengal,499,West Bengal - 17,Vihaan Menon,9,Gurpreet Khan,3,39716,2.89
+3,2019,Ladakh,541,Ladakh - 01,Thomas Singh,2,Aarav Shah,7,34990,2.91
+3,2019,Gujarat,110,Gujarat - 16,Priya Naidu,2,Mary Pillai,7,45791,2.92
+3,2019,Maharashtra,247,Maharashtra - 22,Ramesh Menon,2,Harpreet Patel,2,26201,2.92
+3,2019,Haryana,127,Haryana - 07,Kavya Verma,9,Mahesh Menon,6,22765,2.96
+3,2019,Telangana,390,Telangana - 12,Imran Sheikh,2,Zoya Shah,9,26761,2.96
+3,2019,Madhya Pradesh,203,Madhya Pradesh - 07,Priya Rao,7,Aditya Bhatt,9,39714,2.98
+3,2019,Maharashtra,249,Maharashtra - 24,Ananya Menon,8,Pooja D'Souza,3,30708,3.02
+3,2019,Uttar Pradesh,468,Uttar Pradesh - 71,Rajesh Khan,2,Suresh Malhotra,7,40275,3.02
+3,2019,Bihar,48,Bihar - 07,Krishna Nair,9,Vihaan Gupta,1,27783,3.03
+3,2019,Andhra Pradesh,4,Andhra Pradesh - 04,Thomas Rao,7,Imran Desai,2,37276,3.05
+3,2019,Kerala,188,Kerala - 12,Manpreet Malhotra,8,Ayesha Naidu,9,30322,3.06
+3,2019,Karnataka,160,Karnataka - 12,Farhan Joshi,2,Deepak Mukherjee,6,37954,3.1
+3,2019,Odisha,289,Odisha - 10,Neha Ansari,7,Ishaan Ansari,2,37142,3.12
+3,2019,Maharashtra,263,Maharashtra - 38,Lakshmi Sheikh,3,Diya Marak,1,35638,3.17
+3,2019,Odisha,295,Odisha - 16,Sunita Fernandes,7,Kavya Ao,1,43539,3.18
+3,2019,Tamil Nadu,352,Tamil Nadu - 13,Ananya Iyer,2,Farhan Sharma,9,38869,3.21
+3,2019,Odisha,291,Odisha - 12,Rohan Ao,7,Manpreet Reddy,2,34995,3.22
+3,2019,Odisha,296,Odisha - 17,Sunita Chatterjee,7,Riya Shah,6,37148,3.22
+3,2019,Uttar Pradesh,440,Uttar Pradesh - 43,Zoya Patel,9,Zoya Iyer,2,40646,3.26
+3,2019,West Bengal,496,West Bengal - 14,Elizabeth Mukherjee,6,Zoya Kapoor,9,33060,3.3
+3,2019,Gujarat,111,Gujarat - 17,Mary Naidu,9,Ishaan Pillai,2,47582,3.31
+3,2019,Maharashtra,265,Maharashtra - 40,Farhan Khan,6,Elizabeth Desai,2,35911,3.31
+3,2019,Chhattisgarh,85,Chhattisgarh - 04,Imran Ao,11,Neha Desai,4,47440,3.32
+3,2019,Uttar Pradesh,425,Uttar Pradesh - 28,Vikram Khan,8,Vivaan Kumar,3,33239,3.32
+3,2019,West Bengal,484,West Bengal - 02,George Gupta,7,Ishaan Das,2,52700,3.35
+3,2019,West Bengal,501,West Bengal - 19,Krishna Marak,7,Reyansh Kumar,8,40064,3.37
+3,2019,Manipur,274,Manipur - 01,Saanvi Menon,7,Lakshmi Thomas,2,50055,3.39
+3,2019,Karnataka,169,Karnataka - 21,Kavya Khan,2,Arjun Bhatt,6,34252,3.4
+3,2019,Madhya Pradesh,220,Madhya Pradesh - 24,Radha Ao,7,Deepak Malhotra,6,48750,3.4
+3,2019,Bihar,76,Bihar - 35,Kavita Menon,3,Vikram Joshi,7,32782,3.44
+3,2019,Odisha,293,Odisha - 14,Thomas Chatterjee,2,Imran Joshi,1,29699,3.48
+3,2019,Himachal Pradesh,131,Himachal Pradesh - 01,Vivaan Bhatt,6,Aadhya Verma,8,52457,3.49
+3,2019,Maharashtra,232,Maharashtra - 07,Vivaan Menon,7,Riya Sharma,3,44652,3.51
+3,2019,Uttar Pradesh,401,Uttar Pradesh - 04,Zoya Pillai,9,Saanvi Yadav,4,29430,3.52
+3,2019,Gujarat,102,Gujarat - 08,Mary Chatterjee,2,Kavya Pillai,6,39051,3.53
+3,2019,Madhya Pradesh,225,Madhya Pradesh - 29,Farhan Sharma,7,Vivaan Joshi,2,38119,3.59
+3,2019,Tamil Nadu,372,Tamil Nadu - 33,Kavita Desai,6,Farhan Sharma,9,32140,3.62
+3,2019,Bihar,67,Bihar - 26,Reyansh Nair,2,Reyansh Joshi,7,51386,3.63
+3,2019,Tamil Nadu,374,Tamil Nadu - 35,Aditya Marak,7,Sunita Patel,8,29005,3.63
+3,2019,Andaman and Nicobar Islands,525,Andaman and Nicobar Islands - 01,Saanvi Patel,2,Meera Thomas,7,47008,3.63
+3,2019,Jharkhand,142,Jharkhand - 08,George Ao,7,Kavita Naidu,8,38493,3.66
+3,2019,Karnataka,159,Karnataka - 11,Vivaan Gupta,1,Imran Kumar,5,39413,3.66
+3,2019,Uttar Pradesh,414,Uttar Pradesh - 17,Vivaan Lyngdoh,2,Vikram Verma,6,38354,3.7
+3,2019,Odisha,285,Odisha - 06,Reyansh Thomas,9,Kavita Khan,3,38886,3.72
+3,2019,Kerala,181,Kerala - 05,Vikram Lyngdoh,1,Kavita Shah,8,45573,3.76
+3,2019,Karnataka,151,Karnataka - 03,Riya Kapoor,6,Aadhya Naidu,9,38451,3.84
+3,2019,Bihar,44,Bihar - 03,Sanjay Kapoor,6,Diya Marak,7,54506,3.86
+3,2019,Rajasthan,325,Rajasthan - 12,Vivaan Marak,7,Mahesh Nair,9,33705,3.86
+3,2019,Chhattisgarh,90,Chhattisgarh - 09,Ramesh Mukherjee,6,Neha Kulkarni,8,49171,3.9
+3,2019,Maharashtra,229,Maharashtra - 04,Manpreet Ao,2,Gurpreet Kulkarni,8,48598,3.92
+3,2019,Karnataka,150,Karnataka - 02,Vikram Reddy,6,Sanjay Yadav,2,44394,3.94
+3,2019,Rajasthan,324,Rajasthan - 11,Farhan Lyngdoh,2,Gurpreet Malhotra,7,29708,3.95
+3,2019,Telangana,379,Telangana - 01,Deepak Ao,8,Anil Singh,3,33015,3.95
+3,2019,Haryana,126,Haryana - 06,Saanvi Malhotra,7,Radha Sangma,2,33026,3.98
+3,2019,Andhra Pradesh,25,Andhra Pradesh - 25,Harpreet Lyngdoh,7,Manpreet Patel,6,47581,3.99
+3,2019,Maharashtra,233,Maharashtra - 08,Ayesha Singh,3,Imran Pillai,2,56460,3.99
+3,2019,Tamil Nadu,368,Tamil Nadu - 29,Harpreet Kapoor,2,Priya Khan,6,54926,4.02
+3,2019,Madhya Pradesh,206,Madhya Pradesh - 10,Sai Das,2,Deepak Choudhary,7,52281,4.03
+3,2019,Bihar,53,Bihar - 12,Elizabeth Shah,1,Ishaan Singh,2,43538,4.05
+3,2019,Rajasthan,334,Rajasthan - 21,Vikram Desai,2,Imran Chauhan,7,48022,4.06
+3,2019,West Bengal,485,West Bengal - 03,Mahesh Ansari,2,Sai Desai,1,45833,4.08
+3,2019,Rajasthan,322,Rajasthan - 09,Rohan Khan,9,Imran Reddy,11,41418,4.1
+3,2019,Punjab,302,Punjab - 02,Saanvi Chauhan,8,Aarav Ao,3,50266,4.11
+3,2019,Andhra Pradesh,22,Andhra Pradesh - 22,Diya Gupta,7,Imran Yadav,8,54854,4.12
+3,2019,Madhya Pradesh,215,Madhya Pradesh - 19,Ananya Patel,2,Saanvi Shah,9,37219,4.12
+3,2019,Dadra and Nagar Haveli and Daman and Diu,527,Dadra and Nagar Haveli and Daman and Diu - 01,George Ao,2,Mary Joshi,8,39478,4.13
+3,2019,Karnataka,174,Karnataka - 26,Neha Malhotra,2,Neha Kumar,7,45362,4.14
+3,2019,Uttar Pradesh,426,Uttar Pradesh - 29,Aditya Sharma,7,Vikram Naidu,9,68157,4.16
+3,2019,Assam,28,Assam - 01,Diya Sheikh,5,Pooja Reddy,10,62557,4.18
+3,2019,Gujarat,109,Gujarat - 15,Farhan Menon,8,Lakshmi Ansari,3,36119,4.19
+3,2019,Gujarat,106,Gujarat - 12,Rajesh Mukherjee,9,Suresh Singh,6,41107,4.31
+3,2019,Karnataka,163,Karnataka - 15,Reyansh Ansari,8,Mahesh Ao,11,45439,4.33
+3,2019,Rajasthan,333,Rajasthan - 20,Neha Kulkarni,1,Sanjay Singh,5,39168,4.37
+3,2019,Bihar,73,Bihar - 32,Sai D'Souza,1,Imran Singh,3,43918,4.41
+3,2019,Tamil Nadu,342,Tamil Nadu - 03,Suresh Gupta,2,Zoya Lyngdoh,8,45603,4.43
+3,2019,Jharkhand,148,Jharkhand - 14,Suresh Thomas,7,Riya Verma,2,60501,4.44
+3,2019,Delhi,532,Delhi - 04,Harpreet Desai,6,Vikram Patel,9,53828,4.44
+3,2019,Tamil Nadu,351,Tamil Nadu - 12,Kavya Malhotra,2,Aditya Das,3,44227,4.55
+3,2019,Uttar Pradesh,436,Uttar Pradesh - 39,Farhan Ao,9,Vikram Choudhary,8,48984,4.55
+3,2019,Odisha,300,Odisha - 21,Vikram Yadav,8,Ramesh Pillai,6,52940,4.59
+3,2019,Telangana,382,Telangana - 04,Deepak Naidu,3,Vihaan Sheikh,1,41813,4.6
+3,2019,Bihar,69,Bihar - 28,Manpreet Iyer,9,Riya Mukherjee,3,52339,4.61
+3,2019,Gujarat,103,Gujarat - 09,Farhan Kapoor,6,Vivaan Singh,2,44130,4.68
+3,2019,Chhattisgarh,91,Chhattisgarh - 10,Mary Choudhary,2,Anil Joshi,7,63856,4.72
+3,2019,Bihar,49,Bihar - 08,Krishna Malhotra,2,Kavita Lyngdoh,4,43798,4.74
+3,2019,Andhra Pradesh,8,Andhra Pradesh - 08,Radha Patel,8,Mary Reddy,6,49002,4.75
+3,2019,Maharashtra,254,Maharashtra - 29,Anil Sharma,6,Aditya Das,7,41796,4.75
+3,2019,Bihar,52,Bihar - 11,Mahesh Verma,1,Kavita D'Souza,2,59846,4.8
+3,2019,Uttar Pradesh,448,Uttar Pradesh - 51,Neha Bhatt,6,Radha Sharma,3,72989,4.81
+3,2019,Kerala,195,Kerala - 19,Zoya Ansari,7,Imran Yadav,7,69945,4.82
+3,2019,Maharashtra,226,Maharashtra - 01,Neha Kumar,9,George Mukherjee,7,48373,4.85
+3,2019,Madhya Pradesh,214,Madhya Pradesh - 18,Rajesh Sangma,7,Reyansh Pillai,9,49627,4.93
+3,2019,Jharkhand,141,Jharkhand - 07,Reyansh Shah,4,Farhan Sheikh,5,48056,4.94
+3,2019,Haryana,123,Haryana - 03,Ananya Sheikh,6,Rajesh Khan,7,68646,4.95
+3,2019,Tamil Nadu,370,Tamil Nadu - 31,Sunita Nair,7,Harpreet Shah,6,47505,4.95
+3,2019,Dadra and Nagar Haveli and Daman and Diu,528,Dadra and Nagar Haveli and Daman and Diu - 02,Riya Das,7,Ramesh Bhatt,1,45690,4.95
+3,2019,Karnataka,153,Karnataka - 05,Kavita Yadav,7,Aditya Kapoor,6,59408,4.96
+3,2019,Tamil Nadu,365,Tamil Nadu - 26,Mahesh Ao,2,Sai Patel,1,58271,4.97
+3,2019,Bihar,42,Bihar - 01,Deepak Thomas,9,Kavita Kulkarni,3,45127,4.98
+3,2019,Uttar Pradesh,452,Uttar Pradesh - 55,Vihaan Singh,2,George Shah,1,43085,5.0
+3,2019,Delhi,535,Delhi - 07,Radha Ao,2,Vihaan Bhatt,3,65941,5.01
+3,2019,Kerala,192,Kerala - 16,Vikram Naidu,7,George Ansari,8,62276,5.02
+3,2019,Uttar Pradesh,418,Uttar Pradesh - 21,Meera Ansari,5,Sai Reddy,4,53974,5.05
+3,2019,Andhra Pradesh,17,Andhra Pradesh - 17,Sanjay Fernandes,2,Aarav Fernandes,7,46102,5.06
+3,2019,Uttar Pradesh,398,Uttar Pradesh - 01,Kavya Nair,7,Mary Mukherjee,9,36205,5.07
+3,2019,Jharkhand,137,Jharkhand - 03,Krishna Das,9,Zoya Menon,9,56938,5.09
+3,2019,Uttar Pradesh,444,Uttar Pradesh - 47,Meera Mukherjee,6,Vihaan Rao,9,65031,5.12
+3,2019,Maharashtra,252,Maharashtra - 27,Vivaan Khan,2,Pooja Sangma,9,49307,5.19
+3,2019,Odisha,284,Odisha - 05,Meera Kumar,6,Ishaan Lyngdoh,1,67124,5.21
+3,2019,Uttar Pradesh,439,Uttar Pradesh - 42,Imran Sharma,3,Neha Sangma,8,75682,5.22
+3,2019,Madhya Pradesh,198,Madhya Pradesh - 02,Ayesha Khan,6,Kavya Fernandes,8,62672,5.26
+3,2019,Maharashtra,242,Maharashtra - 17,Meera Das,2,Kavya Rao,3,43021,5.29
+3,2019,Haryana,121,Haryana - 01,Neha Shah,6,Reyansh Fernandes,3,49342,5.37
+3,2019,Bihar,68,Bihar - 27,Meera Malhotra,2,Krishna Ansari,8,62986,5.43
+3,2019,Bihar,61,Bihar - 20,Reyansh Bhatt,7,Ramesh Joshi,9,76437,5.44
+3,2019,Punjab,304,Punjab - 04,Sanjay Yadav,7,Elizabeth Verma,6,64211,5.49
+3,2019,West Bengal,514,West Bengal - 32,Vikram Fernandes,9,Pooja Das,2,67726,5.49
+3,2019,West Bengal,483,West Bengal - 01,Ayesha Nair,6,Sai Marak,7,69025,5.54
+3,2019,Karnataka,154,Karnataka - 06,Mahesh Verma,7,Ayesha D'Souza,7,72867,5.57
+3,2019,Karnataka,149,Karnataka - 01,Ananya Verma,6,Arjun Yadav,6,69465,5.61
+3,2019,Chhattisgarh,89,Chhattisgarh - 08,Riya Sangma,7,Krishna Kumar,9,77163,5.63
+3,2019,Andhra Pradesh,13,Andhra Pradesh - 13,Elizabeth Bhatt,8,Sai Reddy,2,63499,5.66
+3,2019,Kerala,186,Kerala - 10,Ananya Sharma,1,Sanjay D'Souza,3,67733,5.72
+3,2019,Andhra Pradesh,3,Andhra Pradesh - 03,Ishaan Lyngdoh,6,Ayesha Shah,9,76499,5.79
+3,2019,Punjab,306,Punjab - 06,Kavya Kapoor,7,Ishaan Desai,6,59497,5.8
+3,2019,Bihar,55,Bihar - 14,Aadhya Rao,7,Sanjay Yadav,9,89308,5.86
+3,2019,Maharashtra,269,Maharashtra - 44,Thomas Ansari,2,Riya Gupta,9,83960,5.88
+3,2019,Rajasthan,315,Rajasthan - 02,Ishaan Kulkarni,9,Gurpreet Menon,2,48765,5.9
+3,2019,Haryana,130,Haryana - 10,Anil Thomas,2,Mahesh Shah,6,70473,5.92
+3,2019,Karnataka,171,Karnataka - 23,Aadhya Marak,6,Ramesh Desai,8,62621,5.93
+3,2019,Telangana,392,Telangana - 14,Rajesh Ao,8,Zoya Chauhan,7,63067,5.93
+3,2019,Maharashtra,272,Maharashtra - 47,Vikram Gupta,6,Pooja Chauhan,7,101220,5.94
+3,2019,Uttar Pradesh,467,Uttar Pradesh - 70,Mahesh Desai,2,Ramesh Kulkarni,7,63505,6.01
+3,2019,Bihar,74,Bihar - 33,Neha Kumar,7,Imran Sharma,2,66914,6.06
+3,2019,Madhya Pradesh,218,Madhya Pradesh - 22,Meera Sangma,6,Pooja Naidu,2,60852,6.1
+3,2019,Jammu and Kashmir,538,Jammu and Kashmir - 03,Farhan D'Souza,2,Vihaan Marak,2,53427,6.18
+3,2019,Madhya Pradesh,209,Madhya Pradesh - 13,Lakshmi Ao,2,Vikram Joshi,8,77745,6.19
+3,2019,Assam,32,Assam - 05,Ishaan Menon,9,Reyansh Pillai,11,90639,6.22
+3,2019,Tamil Nadu,357,Tamil Nadu - 18,Riya Malhotra,9,Lakshmi Marak,6,75849,6.22
+3,2019,Karnataka,165,Karnataka - 17,Suresh Naidu,8,Riya Iyer,10,57503,6.27
+3,2019,West Bengal,504,West Bengal - 22,Sanjay Bhatt,7,Kavya Choudhary,6,88391,6.29
+3,2019,Madhya Pradesh,199,Madhya Pradesh - 03,Sanjay Sharma,6,Meera Sheikh,3,63952,6.3
+3,2019,Gujarat,117,Gujarat - 23,Harpreet Desai,8,Sunita Sharma,4,86484,6.34
+3,2019,Uttarakhand,480,Uttarakhand - 03,Farhan Kapoor,7,George Desai,8,64460,6.35
+3,2019,Maharashtra,245,Maharashtra - 20,Rajesh Iyer,7,Mary Sangma,6,58319,6.39
+3,2019,Maharashtra,238,Maharashtra - 13,Vihaan Patel,7,Saanvi Yadav,8,63229,6.41
+3,2019,Mizoram,278,Mizoram - 01,Suresh Ao,7,Gurpreet Malhotra,2,65935,6.49
+3,2019,Uttar Pradesh,474,Uttar Pradesh - 77,Sunita Sharma,2,Aadhya Singh,6,97571,6.49
+3,2019,Madhya Pradesh,212,Madhya Pradesh - 16,Lakshmi Ao,9,Vikram Menon,2,65361,6.5
+3,2019,Puducherry,543,Puducherry - 01,Vivaan D'Souza,7,Rajesh Chauhan,2,54260,6.52
+3,2019,Tamil Nadu,348,Tamil Nadu - 09,Ananya Kapoor,6,Sunita Khan,6,64486,6.54
+3,2019,Maharashtra,258,Maharashtra - 33,Manpreet Sheikh,2,Ananya Menon,9,63829,6.56
+3,2019,Chandigarh,526,Chandigarh - 01,Kavya Ansari,2,Anil Shah,8,77578,6.57
+3,2019,Kerala,177,Kerala - 01,Arjun Patel,2,Priya Gupta,9,58147,6.59
+3,2019,Maharashtra,236,Maharashtra - 11,Priya Rao,6,Ishaan D'Souza,4,89746,6.62
+3,2019,Madhya Pradesh,222,Madhya Pradesh - 26,Zoya Lyngdoh,9,Thomas Kumar,2,70575,6.75
+3,2019,West Bengal,523,West Bengal - 41,Diya Bhatt,2,Meera Desai,9,80550,6.75
+3,2019,Uttar Pradesh,446,Uttar Pradesh - 49,Riya Malhotra,9,Kavya Yadav,6,83594,6.79
+3,2019,Delhi,534,Delhi - 06,Zoya Patel,2,Deepak Choudhary,7,95303,6.86
+3,2019,Uttar Pradesh,470,Uttar Pradesh - 73,Sunita Khan,7,Pooja Das,3,114066,6.89
+3,2019,Madhya Pradesh,217,Madhya Pradesh - 21,Ishaan Naidu,6,Aadhya Fernandes,5,80270,7.0
+3,2019,Uttar Pradesh,427,Uttar Pradesh - 30,Harpreet Naidu,2,Priya Shah,7,68692,7.01
+3,2019,Tamil Nadu,356,Tamil Nadu - 17,Radha Fernandes,6,Aarav Ao,3,80140,7.09
+3,2019,Uttar Pradesh,447,Uttar Pradesh - 50,Gurpreet D'Souza,2,Anil Kumar,4,58018,7.09
+3,2019,Karnataka,176,Karnataka - 28,Sai Sangma,7,Ananya Chauhan,2,89093,7.1
+3,2019,Uttar Pradesh,432,Uttar Pradesh - 35,Riya Thomas,1,Manpreet Yadav,11,97027,7.14
+3,2019,West Bengal,507,West Bengal - 25,George Kumar,9,Manpreet Gupta,4,65997,7.21
+3,2019,Uttar Pradesh,409,Uttar Pradesh - 12,Manpreet Bhatt,7,Reyansh Sharma,6,75221,7.22
+3,2019,Tamil Nadu,364,Tamil Nadu - 25,Rohan Kumar,6,Meera Sheikh,3,70310,7.24
+3,2019,Telangana,395,Telangana - 17,Krishna Kapoor,8,Kavya Sangma,5,88924,7.26
+3,2019,Maharashtra,257,Maharashtra - 32,Zoya Iyer,7,Aarav Lyngdoh,2,61479,7.28
+3,2019,Bihar,75,Bihar - 34,George Das,2,Suresh Pillai,8,100638,7.32
+3,2019,Bihar,59,Bihar - 18,Aadhya Khan,7,Harpreet Naidu,8,91018,7.4
+3,2019,Gujarat,115,Gujarat - 21,Priya Chatterjee,6,Mary Sheikh,10,84047,7.4
+3,2019,Rajasthan,320,Rajasthan - 07,Pooja Mukherjee,6,Suresh Sangma,8,56605,7.46
+3,2019,Odisha,280,Odisha - 01,Aadhya D'Souza,2,Aadhya Singh,3,104936,7.48
+3,2019,Gujarat,99,Gujarat - 05,Mahesh Mukherjee,2,Farhan Sharma,7,64980,7.58
+3,2019,Telangana,391,Telangana - 13,Rajesh Lyngdoh,2,Pooja Lyngdoh,2,54038,7.58
+3,2019,Jharkhand,135,Jharkhand - 01,Mary Naidu,6,Aditya Reddy,1,98557,7.59
+3,2019,Uttar Pradesh,465,Uttar Pradesh - 68,Saanvi Shah,2,Arjun Choudhary,7,101809,7.63
+3,2019,Uttar Pradesh,405,Uttar Pradesh - 08,Aditya Nair,6,Anil Bhatt,2,76697,7.65
+3,2019,Andhra Pradesh,7,Andhra Pradesh - 07,Ishaan Sheikh,6,Ayesha Mukherjee,7,108770,7.67
+3,2019,Andhra Pradesh,24,Andhra Pradesh - 24,Sanjay Thomas,8,Reyansh Pillai,2,93138,7.7
+3,2019,Chhattisgarh,82,Chhattisgarh - 01,Thomas Choudhary,7,Riya Nair,6,67005,7.71
+3,2019,Maharashtra,271,Maharashtra - 46,Neha D'Souza,3,Priya Thomas,8,93502,7.72
+3,2019,Goa,93,Goa - 01,Mahesh Singh,8,Sunita Verma,9,78145,7.76
+3,2019,Tamil Nadu,376,Tamil Nadu - 37,Aadhya Kulkarni,9,Sanjay Singh,1,92520,7.82
+3,2019,Uttar Pradesh,419,Uttar Pradesh - 22,Diya Das,2,Priya Rao,8,88559,7.89
+3,2019,Bihar,81,Bihar - 40,Kavita Das,6,Ramesh Yadav,3,93533,7.95
+3,2019,Maharashtra,239,Maharashtra - 14,Kavya Sheikh,2,Imran Iyer,7,66803,7.96
+3,2019,Kerala,187,Kerala - 11,Thomas Joshi,7,Farhan Verma,7,73174,8.04
+3,2019,Tamil Nadu,375,Tamil Nadu - 36,Rajesh Das,1,Aadhya Yadav,8,88504,8.04
+3,2019,Jharkhand,136,Jharkhand - 02,Elizabeth D'Souza,2,Gurpreet Verma,7,64290,8.06
+3,2019,West Bengal,487,West Bengal - 05,Imran Ansari,2,Rajesh Joshi,1,89960,8.08
+3,2019,Uttar Pradesh,449,Uttar Pradesh - 52,Anil Malhotra,7,Elizabeth Naidu,6,107948,8.1
+3,2019,Uttar Pradesh,416,Uttar Pradesh - 19,George Ansari,2,Kavya Pillai,9,97203,8.11
+3,2019,Uttar Pradesh,421,Uttar Pradesh - 24,Priya Chauhan,6,Radha Shah,2,97724,8.11
+3,2019,Odisha,290,Odisha - 11,Saanvi Rao,8,Mary Verma,7,66840,8.24
+3,2019,Rajasthan,317,Rajasthan - 04,Ishaan Sharma,7,Manpreet Reddy,9,63789,8.27
+3,2019,Uttarakhand,482,Uttarakhand - 05,Reyansh Ao,7,Aadhya Menon,3,104115,8.31
+3,2019,Uttar Pradesh,471,Uttar Pradesh - 74,Farhan Yadav,2,Sai Iyer,6,118762,8.32
+3,2019,Telangana,388,Telangana - 10,Aadhya Yadav,2,Ayesha Chatterjee,7,117290,8.33
+3,2019,West Bengal,512,West Bengal - 30,Farhan Kumar,2,Ishaan Chatterjee,1,91628,8.39
+3,2019,Uttar Pradesh,424,Uttar Pradesh - 27,Zoya Chauhan,7,Manpreet Sheikh,6,121378,8.4
+3,2019,West Bengal,508,West Bengal - 26,Zoya D'Souza,7,Krishna Malhotra,6,117424,8.49
+3,2019,West Bengal,503,West Bengal - 21,Arjun Das,1,Aadhya Chatterjee,3,65076,8.55
+3,2019,Madhya Pradesh,216,Madhya Pradesh - 20,Anil Chauhan,7,Sanjay Pillai,2,90062,8.57
+3,2019,Kerala,196,Kerala - 20,Meera Menon,9,Aditya Gupta,1,67742,8.59
+3,2019,West Bengal,520,West Bengal - 38,Vikram Kapoor,7,Priya Das,1,99656,8.59
+3,2019,Madhya Pradesh,202,Madhya Pradesh - 06,George Sangma,1,Riya Yadav,4,75835,8.72
+3,2019,Andhra Pradesh,16,Andhra Pradesh - 16,Arjun Fernandes,2,Sunita D'Souza,3,87513,8.74
+3,2019,Haryana,124,Haryana - 04,Meera Kapoor,7,Manpreet Mukherjee,8,81406,8.76
+3,2019,Rajasthan,329,Rajasthan - 16,George Kapoor,7,Thomas Malhotra,1,100113,8.78
+3,2019,Kerala,189,Kerala - 13,Arjun Bhatt,9,Meera Yadav,4,107925,8.82
+3,2019,Kerala,179,Kerala - 03,Elizabeth Choudhary,9,Vikram Malhotra,3,94542,8.85
+3,2019,Andhra Pradesh,21,Andhra Pradesh - 21,Reyansh Kumar,2,Kavya Yadav,3,112932,8.88
+3,2019,Kerala,193,Kerala - 17,Thomas Ao,2,Aarav Kumar,1,114786,8.9
+3,2019,Uttar Pradesh,473,Uttar Pradesh - 76,Vivaan Chatterjee,7,Anil Fernandes,3,71282,8.91
+3,2019,Tamil Nadu,346,Tamil Nadu - 07,Elizabeth Kumar,1,Krishna Ao,4,74910,9.0
+3,2019,Andhra Pradesh,10,Andhra Pradesh - 10,Imran Kulkarni,7,Elizabeth Patel,8,136884,9.03
+3,2019,Haryana,122,Haryana - 02,Aarav Patel,6,Manpreet Verma,7,96838,9.04
+3,2019,West Bengal,491,West Bengal - 09,Kavita Naidu,7,Sunita Das,3,90994,9.26
+3,2019,Uttar Pradesh,403,Uttar Pradesh - 06,Aadhya Iyer,2,Mahesh Fernandes,9,148144,9.37
+3,2019,Uttar Pradesh,463,Uttar Pradesh - 66,Radha Rao,2,Harpreet Sheikh,5,84726,9.38
+3,2019,Maharashtra,262,Maharashtra - 37,Kavita Patel,7,Priya Naidu,6,69061,9.39
+3,2019,Bihar,71,Bihar - 30,Vivaan Verma,2,Anil Mukherjee,6,76023,9.48
+3,2019,Jammu and Kashmir,536,Jammu and Kashmir - 01,Riya Naidu,6,George Sheikh,7,129228,9.5
+3,2019,Uttar Pradesh,404,Uttar Pradesh - 07,Manpreet Fernandes,7,Sai D'Souza,9,120196,9.55
+3,2019,Gujarat,116,Gujarat - 22,Reyansh Gupta,2,Imran Shah,5,85641,9.56
+3,2019,Himachal Pradesh,132,Himachal Pradesh - 02,Elizabeth Kapoor,2,Neha Lyngdoh,1,83076,9.56
+3,2019,West Bengal,486,West Bengal - 04,Sunita Das,2,Pooja Singh,8,143801,9.6
+3,2019,West Bengal,506,West Bengal - 24,Imran Ao,2,Ananya Yadav,7,86574,9.62
+3,2019,Goa,94,Goa - 02,Diya Iyer,2,George Sheikh,1,109223,9.67
+3,2019,Karnataka,162,Karnataka - 14,Aditya Fernandes,7,George Gupta,1,81680,9.69
+3,2019,Telangana,386,Telangana - 08,Ramesh Malhotra,7,Diya Bhatt,2,140669,9.77
+3,2019,West Bengal,488,West Bengal - 06,Farhan Nair,7,Diya Patel,2,129756,9.77
+3,2019,West Bengal,515,West Bengal - 33,Lakshmi Naidu,6,Vihaan Kapoor,3,116435,9.89
+3,2019,Andhra Pradesh,5,Andhra Pradesh - 05,Vikram Patel,2,Sunita D'Souza,6,112331,10.02
+3,2019,Odisha,281,Odisha - 02,Radha Das,7,Kavita Kulkarni,1,92433,10.27
+3,2019,Maharashtra,246,Maharashtra - 21,Vikram Gupta,7,Sunita Reddy,2,140557,10.39
+3,2019,Telangana,393,Telangana - 15,Sai D'Souza,9,Farhan Iyer,4,105589,10.47
+3,2019,Madhya Pradesh,223,Madhya Pradesh - 27,Reyansh Fernandes,8,Arjun Kumar,4,149903,10.57
+3,2019,Maharashtra,228,Maharashtra - 03,Riya Reddy,9,Gurpreet Yadav,6,158846,10.69
+3,2019,Uttar Pradesh,459,Uttar Pradesh - 62,Aditya Ao,2,Saanvi Lyngdoh,9,126563,10.71
+3,2019,Uttar Pradesh,443,Uttar Pradesh - 46,Vihaan Marak,7,Mahesh Kapoor,6,124384,10.74
+3,2019,Chhattisgarh,86,Chhattisgarh - 05,Sunita Joshi,7,Ishaan Yadav,1,150152,10.76
+3,2019,Tamil Nadu,355,Tamil Nadu - 16,Suresh Choudhary,7,Suresh Pillai,6,130323,10.76
+3,2019,Uttar Pradesh,408,Uttar Pradesh - 11,Neha Kulkarni,8,Rohan Kapoor,3,91833,10.77
+3,2019,Gujarat,96,Gujarat - 02,Ananya Menon,8,Imran Khan,6,111171,10.85
+3,2019,Gujarat,112,Gujarat - 18,Suresh Mukherjee,7,Ayesha Iyer,4,151184,10.91
+3,2019,Uttarakhand,481,Uttarakhand - 04,Meera Ao,7,Gurpreet Bhatt,9,141692,10.91
+3,2019,Rajasthan,323,Rajasthan - 10,Lakshmi Sharma,2,Saanvi Malhotra,6,144517,10.92
+3,2019,Maharashtra,237,Maharashtra - 12,Ramesh Nair,6,Deepak Gupta,3,135098,10.96
+3,2019,Gujarat,107,Gujarat - 13,Harpreet Kulkarni,6,Pooja Desai,9,160064,10.99
+3,2019,Rajasthan,318,Rajasthan - 05,Ramesh Singh,7,Priya Rao,7,122097,11.04
+3,2019,Manipur,275,Manipur - 02,Aditya Marak,8,Krishna Yadav,6,108124,11.11
+3,2019,Bihar,45,Bihar - 04,Reyansh Yadav,2,Riya Sangma,9,143349,11.23
+3,2019,Chhattisgarh,92,Chhattisgarh - 11,Gurpreet D'Souza,2,Elizabeth Nair,9,133640,11.24
+3,2019,Punjab,313,Punjab - 13,Aarav Das,6,Suresh Patel,2,145816,11.4
+3,2019,Andhra Pradesh,20,Andhra Pradesh - 20,Ayesha Thomas,6,Saanvi Choudhary,3,108968,11.47
+3,2019,Maharashtra,248,Maharashtra - 23,Meera Yadav,7,Ishaan Naidu,4,156637,11.48
+3,2019,Bihar,58,Bihar - 17,Ananya Naidu,7,Rohan Pillai,3,147471,11.51
+3,2019,Assam,36,Assam - 09,Kavya Yadav,6,Ananya Rao,7,142695,11.54
+3,2019,Assam,34,Assam - 07,Lakshmi Kulkarni,7,Ananya Kulkarni,8,123498,11.62
+3,2019,Karnataka,157,Karnataka - 09,George Gupta,2,Saanvi Verma,1,149820,11.74
+3,2019,Rajasthan,330,Rajasthan - 17,Ramesh Lyngdoh,7,Diya Joshi,1,133590,11.8
+3,2019,Tamil Nadu,369,Tamil Nadu - 30,Kavita Singh,7,Zoya Nair,4,147997,11.82
+3,2019,Delhi,531,Delhi - 03,Krishna Kumar,7,Rajesh Gupta,8,94241,11.84
+3,2019,Assam,33,Assam - 06,Gurpreet Patel,4,Mary Thomas,3,84899,11.93
+3,2019,Uttar Pradesh,411,Uttar Pradesh - 14,Pooja Chauhan,6,Radha Kapoor,4,105311,11.97
+3,2019,Madhya Pradesh,200,Madhya Pradesh - 04,Meera Das,8,Zoya Ao,11,162911,11.99
+3,2019,Karnataka,155,Karnataka - 07,Rajesh Yadav,9,Deepak Malhotra,3,192250,12.0
+3,2019,Jammu and Kashmir,539,Jammu and Kashmir - 04,Riya Rao,9,Sai Thomas,8,92366,12.02
+3,2019,Telangana,381,Telangana - 03,Mary Naidu,6,Vivaan Thomas,9,115371,12.04
+3,2019,Karnataka,161,Karnataka - 13,Ayesha Thomas,2,Vihaan Das,11,115825,12.05
+3,2019,Gujarat,118,Gujarat - 24,Vihaan Pillai,6,Anil Shah,3,179999,12.13
+3,2019,Uttar Pradesh,423,Uttar Pradesh - 26,Neha Bhatt,2,Gurpreet Ansari,6,102402,12.19
+3,2019,Uttar Pradesh,466,Uttar Pradesh - 69,Imran Malhotra,6,Mary Sheikh,2,117250,12.2
+3,2019,Karnataka,166,Karnataka - 18,Vihaan Sharma,7,Krishna Sheikh,2,123461,12.26
+3,2019,Jammu and Kashmir,537,Jammu and Kashmir - 02,Thomas Patel,7,Harpreet Pillai,6,192482,12.29
+3,2019,Gujarat,113,Gujarat - 19,Sunita Sangma,7,Pooja Chauhan,11,206915,12.32
+3,2019,Tripura,397,Tripura - 02,Ayesha Pillai,7,Ayesha Kapoor,8,150011,12.35
+3,2019,Tamil Nadu,343,Tamil Nadu - 04,Deepak Chauhan,6,Imran D'Souza,2,130767,12.36
+3,2019,Bihar,63,Bihar - 22,Krishna Shah,9,Rohan Kumar,6,157323,12.43
+3,2019,West Bengal,522,West Bengal - 40,Neha Sangma,7,Aadhya Kapoor,6,165238,12.43
+3,2019,Uttar Pradesh,469,Uttar Pradesh - 72,Farhan Thomas,7,Sai Lyngdoh,9,90410,12.46
+3,2019,Jharkhand,146,Jharkhand - 12,Radha Thomas,6,Manpreet Chatterjee,1,93712,12.48
+3,2019,Andhra Pradesh,6,Andhra Pradesh - 06,Elizabeth Singh,6,Riya Pillai,7,149674,12.57
+3,2019,Uttar Pradesh,415,Uttar Pradesh - 18,Manpreet Nair,9,Rajesh Iyer,3,109253,12.6
+3,2019,Haryana,129,Haryana - 09,Sai Chauhan,6,Aadhya Patel,1,110607,12.63
+3,2019,Punjab,311,Punjab - 11,Saanvi Choudhary,6,Saanvi Sheikh,2,159754,12.63
+3,2019,Uttar Pradesh,457,Uttar Pradesh - 60,Ayesha Das,2,Vihaan Reddy,5,169644,12.69
+3,2019,Maharashtra,266,Maharashtra - 41,Pooja Thomas,8,Priya Fernandes,7,138816,12.86
+3,2019,Kerala,191,Kerala - 15,Aadhya Kumar,7,Suresh Verma,1,121400,12.91
+3,2019,Uttar Pradesh,422,Uttar Pradesh - 25,Pooja Khan,2,Kavita Patel,8,132956,12.91
+3,2019,Kerala,185,Kerala - 09,Priya Reddy,6,Neha Das,3,176279,13.04
+3,2019,Kerala,178,Kerala - 02,Vihaan D'Souza,7,Aadhya Verma,4,179013,13.05
+3,2019,West Bengal,513,West Bengal - 31,Lakshmi Sheikh,7,Pooja Naidu,2,190075,13.07
+3,2019,Bihar,62,Bihar - 21,Diya Joshi,9,Kavya Malhotra,6,96184,13.35
+3,2019,Tamil Nadu,353,Tamil Nadu - 14,Radha Chauhan,2,Meera Sangma,1,143542,13.35
+3,2019,West Bengal,517,West Bengal - 35,Meera Ao,7,Aarav Chatterjee,6,111320,13.37
+3,2019,Rajasthan,335,Rajasthan - 22,Ayesha Fernandes,7,Ishaan Yadav,1,175653,13.41
+3,2019,Tamil Nadu,345,Tamil Nadu - 06,Manpreet Malhotra,7,Thomas Sangma,3,93599,13.44
+3,2019,Madhya Pradesh,224,Madhya Pradesh - 28,Mahesh Verma,7,Meera Mukherjee,5,188267,13.5
+3,2019,Delhi,533,Delhi - 05,Meera Das,5,Sunita Menon,11,180402,13.58
+3,2019,Uttar Pradesh,435,Uttar Pradesh - 38,Kavya Sheikh,8,Ishaan Pillai,1,132411,13.75
+3,2019,Tamil Nadu,361,Tamil Nadu - 22,Radha Reddy,6,Radha Verma,11,200534,14.18
+3,2019,Odisha,294,Odisha - 15,Anil Joshi,7,Neha Marak,4,115355,14.26
+3,2019,Assam,38,Assam - 11,Sai Sheikh,6,Manpreet Choudhary,10,184161,14.4
+3,2019,Delhi,529,Delhi - 01,Vikram Naidu,2,Ishaan Sangma,8,114084,14.41
+3,2019,Bihar,54,Bihar - 13,Vihaan Kumar,2,Vihaan Rao,7,137802,14.44
+3,2019,Punjab,303,Punjab - 03,Diya Kapoor,7,Vivaan Marak,8,163466,14.5
+3,2019,Telangana,385,Telangana - 07,Thomas Patel,8,Neha Verma,5,143093,14.67
+3,2019,Meghalaya,276,Meghalaya - 01,Priya Kapoor,7,Riya Rao,1,143133,14.75
+3,2019,Madhya Pradesh,201,Madhya Pradesh - 05,Zoya Joshi,6,Deepak Ansari,11,131410,15.22
+3,2019,West Bengal,490,West Bengal - 08,Priya Fernandes,2,Sai Reddy,6,136884,15.38
+3,2019,Bihar,72,Bihar - 31,Pooja Patel,6,Sai Khan,1,170960,15.69
+3,2019,Assam,40,Assam - 13,Ayesha Yadav,7,Aadhya Fernandes,3,153397,16.01
+3,2019,Maharashtra,267,Maharashtra - 42,Pooja Sheikh,6,Arjun Ao,10,178816,16.74
+3,2019,Madhya Pradesh,221,Madhya Pradesh - 25,Vihaan Das,9,Riya Verma,11,150182,16.96
+3,2019,Uttar Pradesh,464,Uttar Pradesh - 67,Elizabeth Ao,2,Rohan Patel,1,228430,17.19
+3,2019,Telangana,380,Telangana - 02,Aarav Joshi,6,Rohan Iyer,1,247597,17.57
+3,2019,Assam,31,Assam - 04,Diya Fernandes,7,Pooja Das,1,148967,17.58
+3,2019,Tamil Nadu,349,Tamil Nadu - 10,Vikram Malhotra,2,Krishna Marak,5,137343,18.44
+3,2019,Uttar Pradesh,429,Uttar Pradesh - 32,Ayesha Patel,7,Krishna Das,8,213921,18.56
+3,2019,Karnataka,175,Karnataka - 27,Ayesha Lyngdoh,2,Ananya Bhatt,11,268989,18.76
+3,2019,Gujarat,119,Gujarat - 25,Pooja Khan,6,Ayesha Shah,2,261172,19.08
+3,2019,Gujarat,105,Gujarat - 11,Suresh Reddy,2,Diya Verma,5,231478,19.6
+3,2019,Rajasthan,327,Rajasthan - 14,Krishna Pillai,7,Saanvi Chauhan,3,173289,19.73
+3,2019,Karnataka,168,Karnataka - 20,Vivaan Yadav,2,Gurpreet Marak,4,237962,19.81
+3,2019,Maharashtra,230,Maharashtra - 05,Krishna Chauhan,9,Neha Kapoor,11,219442,20.84
+3,2019,Uttar Pradesh,445,Uttar Pradesh - 48,Pooja Verma,2,Lakshmi Choudhary,6,282992,21.01
+3,2019,Rajasthan,321,Rajasthan - 08,Ishaan Naidu,2,Sai Chauhan,4,175742,21.25
+3,2019,West Bengal,519,West Bengal - 37,Meera Verma,6,Lakshmi Pillai,8,316252,21.49
+3,2019,Maharashtra,227,Maharashtra - 02,Harpreet Khan,7,Krishna Yadav,6,271034,21.9
+3,2019,Uttarakhand,478,Uttarakhand - 01,Pooja Lyngdoh,2,Mary Sheikh,11,274811,22.12
+3,2019,Jammu and Kashmir,540,Jammu and Kashmir - 05,Diya Rao,2,Zoya Ao,1,162472,22.35
+3,2019,Gujarat,101,Gujarat - 07,Saanvi Sangma,9,Suresh Ansari,10,261683,22.75
+3,2019,Odisha,287,Odisha - 08,Rajesh Singh,2,Kavita D'Souza,4,272310,23.99
+3,2019,Jharkhand,147,Jharkhand - 13,Kavita Fernandes,6,Ayesha Sheikh,10,258038,24.19
+3,2019,Maharashtra,255,Maharashtra - 30,Imran Sharma,6,Krishna Mukherjee,3,304108,24.5
+3,2019,Odisha,286,Odisha - 07,Elizabeth D'Souza,2,Imran Sheikh,5,306896,24.81
+3,2019,Tamil Nadu,363,Tamil Nadu - 24,Elizabeth Kapoor,6,Vihaan Reddy,10,224107,25.1
+3,2019,Rajasthan,328,Rajasthan - 15,Zoya Kumar,6,Thomas Marak,10,367731,29.04
+3,2019,Madhya Pradesh,211,Madhya Pradesh - 15,Vikram Khan,2,Farhan Bhatt,10,303765,31.56
+3,2019,Jharkhand,139,Jharkhand - 05,Zoya Verma,6,Kavya Iyer,5,495614,38.94
+3,2019,Madhya Pradesh,205,Madhya Pradesh - 09,Krishna Ao,7,Ishaan Iyer,3,516127,40.43
+4,2024,Tamil Nadu,365,Tamil Nadu - 26,Saanvi Iyer,2,Thomas Rao,7,20,0.0
+4,2024,Telangana,382,Telangana - 04,George Desai,1,Vikram Kulkarni,9,77,0.0
+4,2024,Karnataka,174,Karnataka - 26,Pooja Kulkarni,1,Sai Menon,7,81,0.01
+4,2024,Tamil Nadu,375,Tamil Nadu - 36,Ramesh Shah,1,Neha Shah,9,48,0.01
+4,2024,Uttar Pradesh,456,Uttar Pradesh - 59,Sunita Khan,7,Anil Reddy,2,124,0.01
+4,2024,Jammu and Kashmir,537,Jammu and Kashmir - 02,Imran Khan,2,Ishaan Lyngdoh,2,248,0.02
+4,2024,Gujarat,99,Gujarat - 05,Riya Patel,6,Saanvi Kumar,3,481,0.06
+4,2024,West Bengal,497,West Bengal - 15,Sunita Sheikh,8,Aadhya Chatterjee,6,560,0.06
+4,2024,Bihar,52,Bihar - 11,Deepak Reddy,2,Aadhya D'Souza,7,911,0.07
+4,2024,Karnataka,158,Karnataka - 10,Vikram Marak,8,Imran Fernandes,7,523,0.07
+4,2024,Uttar Pradesh,435,Uttar Pradesh - 38,Rohan Yadav,8,Deepak Iyer,2,749,0.07
+4,2024,Tamil Nadu,372,Tamil Nadu - 33,Reyansh Verma,4,Priya Verma,9,820,0.08
+4,2024,Haryana,122,Haryana - 02,Pooja D'Souza,8,Reyansh Verma,2,1178,0.1
+4,2024,Haryana,128,Haryana - 08,Vihaan Kulkarni,7,Aarav Bhatt,9,1141,0.11
+4,2024,Gujarat,113,Gujarat - 19,Lakshmi Rao,7,Sai Desai,7,1039,0.12
+4,2024,Maharashtra,231,Maharashtra - 06,Mahesh Menon,8,Sai Marak,6,1680,0.17
+4,2024,Punjab,305,Punjab - 05,Ramesh Shah,7,Ananya Joshi,9,2286,0.19
+4,2024,Tamil Nadu,373,Tamil Nadu - 34,Pooja Thomas,7,Sunita Malhotra,6,1891,0.2
+4,2024,Jharkhand,137,Jharkhand - 03,Radha Ao,7,Neha Thomas,6,2614,0.21
+4,2024,West Bengal,518,West Bengal - 36,Suresh Kapoor,6,George Kulkarni,2,2189,0.26
+4,2024,Bihar,61,Bihar - 20,Aditya Desai,9,Vikram Menon,8,2580,0.28
+4,2024,Gujarat,107,Gujarat - 13,Radha Singh,9,Pooja Patel,7,3587,0.28
+4,2024,Andhra Pradesh,2,Andhra Pradesh - 02,Reyansh Chatterjee,7,Pooja Rao,1,3174,0.3
+4,2024,Tamil Nadu,364,Tamil Nadu - 25,Gurpreet Das,6,Rohan Gupta,2,3425,0.32
+4,2024,Uttar Pradesh,401,Uttar Pradesh - 04,Deepak Kumar,8,Vivaan Singh,2,4660,0.33
+4,2024,Gujarat,112,Gujarat - 18,Diya Singh,8,Pooja Kapoor,9,4408,0.34
+4,2024,Maharashtra,229,Maharashtra - 04,Kavita Khan,2,Sai Ao,7,3827,0.37
+4,2024,Maharashtra,236,Maharashtra - 11,Pooja Nair,7,Harpreet Chauhan,6,5689,0.37
+4,2024,Maharashtra,247,Maharashtra - 22,Harpreet Pillai,2,Ananya Choudhary,6,3714,0.38
+4,2024,Uttar Pradesh,448,Uttar Pradesh - 51,Farhan Chauhan,2,Kavya D'Souza,8,5438,0.38
+4,2024,Dadra and Nagar Haveli and Daman and Diu,527,Dadra and Nagar Haveli and Daman and Diu - 01,Radha Verma,6,Farhan Menon,9,4329,0.4
+4,2024,Jharkhand,146,Jharkhand - 12,Vihaan Kapoor,7,Vivaan Khan,2,5917,0.41
+4,2024,Odisha,292,Odisha - 13,Manpreet Ansari,2,Lakshmi Yadav,7,6460,0.44
+4,2024,Rajasthan,314,Rajasthan - 01,Vikram Singh,2,Saanvi Pillai,3,5348,0.44
+4,2024,Uttar Pradesh,409,Uttar Pradesh - 12,Priya Naidu,6,Manpreet Das,8,5111,0.46
+4,2024,Delhi,533,Delhi - 05,Vivaan Das,6,Aditya Reddy,1,4489,0.46
+4,2024,Madhya Pradesh,204,Madhya Pradesh - 08,Pooja Desai,9,Ramesh Rao,3,5792,0.49
+4,2024,Madhya Pradesh,217,Madhya Pradesh - 21,Krishna Chatterjee,3,Sanjay Verma,8,6521,0.49
+4,2024,Karnataka,165,Karnataka - 17,Saanvi Gupta,6,Vikram Kapoor,3,5516,0.5
+4,2024,Odisha,296,Odisha - 17,Saanvi Kulkarni,9,Rohan Singh,8,5804,0.52
+4,2024,Tamil Nadu,367,Tamil Nadu - 28,Aditya Chatterjee,8,Aarav Joshi,1,7024,0.52
+4,2024,Gujarat,119,Gujarat - 25,Aarav Ansari,6,Ramesh Joshi,9,6566,0.53
+4,2024,Andhra Pradesh,1,Andhra Pradesh - 01,Ayesha Joshi,7,Sai Sangma,2,7003,0.54
+4,2024,Andhra Pradesh,19,Andhra Pradesh - 19,Elizabeth Naidu,9,Aditya Marak,1,7477,0.54
+4,2024,Haryana,121,Haryana - 01,Anil Marak,2,Zoya Khan,6,6928,0.55
+4,2024,Uttar Pradesh,400,Uttar Pradesh - 03,Ayesha Ao,2,Diya Fernandes,7,4496,0.56
+4,2024,Andhra Pradesh,10,Andhra Pradesh - 10,Rohan D'Souza,8,Diya Naidu,8,8573,0.57
+4,2024,Gujarat,114,Gujarat - 20,Meera Menon,9,Ramesh Bhatt,4,5897,0.59
+4,2024,Himachal Pradesh,133,Himachal Pradesh - 03,Krishna Menon,1,Reyansh Joshi,8,5320,0.6
+4,2024,Tamil Nadu,349,Tamil Nadu - 10,Ayesha Ao,7,Pooja Khan,7,5757,0.6
+4,2024,Odisha,286,Odisha - 07,Vihaan Bhatt,7,Anil Iyer,4,7650,0.61
+4,2024,Punjab,312,Punjab - 12,Manpreet Yadav,2,Aditya Fernandes,1,6059,0.64
+4,2024,Karnataka,161,Karnataka - 13,Saanvi Fernandes,1,George Ao,2,7571,0.68
+4,2024,Uttar Pradesh,443,Uttar Pradesh - 46,Farhan Ansari,8,Vivaan Thomas,7,9372,0.68
+4,2024,Bihar,46,Bihar - 05,Krishna Singh,9,Riya Chatterjee,7,10661,0.72
+4,2024,Karnataka,173,Karnataka - 25,Krishna Menon,2,Kavita Kapoor,7,6047,0.72
+4,2024,West Bengal,493,West Bengal - 11,Ananya Lyngdoh,2,Ishaan Khan,7,6690,0.73
+4,2024,Chhattisgarh,87,Chhattisgarh - 06,Mary Das,8,Diya Shah,1,9897,0.74
+4,2024,Andhra Pradesh,6,Andhra Pradesh - 06,Arjun Iyer,9,Ishaan Khan,2,6657,0.75
+4,2024,Bihar,66,Bihar - 25,Ishaan Ao,7,Imran Gupta,1,11785,0.79
+4,2024,Karnataka,160,Karnataka - 12,Anil Thomas,7,Ayesha Malhotra,3,9986,0.79
+4,2024,Tamil Nadu,376,Tamil Nadu - 37,Ishaan D'Souza,7,Radha Ansari,5,9297,0.79
+4,2024,Andhra Pradesh,16,Andhra Pradesh - 16,Aditya Fernandes,2,Ramesh Kumar,7,6620,0.86
+4,2024,Uttar Pradesh,429,Uttar Pradesh - 32,Kavita Choudhary,2,Meera Singh,8,11225,0.87
+4,2024,Bihar,49,Bihar - 08,Neha Gupta,11,Arjun Kumar,9,7573,0.9
+4,2024,Kerala,186,Kerala - 10,Harpreet Reddy,3,Imran Fernandes,2,9204,0.9
+4,2024,Bihar,44,Bihar - 03,Sunita Shah,6,Elizabeth Ansari,9,8319,0.94
+4,2024,Uttar Pradesh,425,Uttar Pradesh - 28,Pooja Thomas,7,George Naidu,1,14379,0.95
+4,2024,Jharkhand,147,Jharkhand - 13,Ramesh Marak,6,Pooja Iyer,7,12137,0.98
+4,2024,Karnataka,162,Karnataka - 14,Pooja Ansari,7,Rohan Kumar,3,13770,0.98
+4,2024,Odisha,294,Odisha - 15,Reyansh Fernandes,10,Elizabeth Ao,4,10820,0.98
+4,2024,Uttar Pradesh,474,Uttar Pradesh - 77,Aarav Khan,1,Harpreet Khan,5,11896,0.99
+4,2024,Telangana,386,Telangana - 08,Ishaan Naidu,6,Anil Thomas,2,9626,1.01
+4,2024,Arunachal Pradesh,26,Arunachal Pradesh - 01,Saanvi Mukherjee,11,Aditya Sangma,6,9233,1.02
+4,2024,Odisha,281,Odisha - 02,Vikram D'Souza,2,Sai Singh,6,9804,1.03
+4,2024,Andhra Pradesh,24,Andhra Pradesh - 24,Mahesh Ao,2,Sunita Fernandes,6,14087,1.04
+4,2024,Assam,35,Assam - 08,Ayesha Lyngdoh,6,Radha Patel,9,10526,1.05
+4,2024,Bihar,60,Bihar - 19,Kavya Kapoor,9,Sanjay Mukherjee,6,14065,1.05
+4,2024,Meghalaya,276,Meghalaya - 01,Saanvi Verma,8,Vikram Sangma,2,13907,1.05
+4,2024,Uttar Pradesh,433,Uttar Pradesh - 36,Pooja Sangma,8,Thomas Thomas,5,15104,1.06
+4,2024,Odisha,300,Odisha - 21,Kavya Choudhary,7,Vikram Naidu,2,10859,1.07
+4,2024,West Bengal,503,West Bengal - 21,Imran Ansari,8,Riya Menon,2,9199,1.07
+4,2024,Goa,94,Goa - 02,Ayesha Yadav,5,Deepak D'Souza,3,9482,1.09
+4,2024,Maharashtra,254,Maharashtra - 29,Neha Das,5,Sanjay Singh,8,7878,1.09
+4,2024,Punjab,307,Punjab - 07,Reyansh Sheikh,11,Riya Malhotra,7,10522,1.11
+4,2024,Telangana,380,Telangana - 02,Ishaan Lyngdoh,8,Reyansh Iyer,5,10649,1.11
+4,2024,Punjab,301,Punjab - 01,Thomas Chatterjee,7,Ayesha Menon,1,12740,1.13
+4,2024,West Bengal,500,West Bengal - 18,Vihaan Menon,2,Mahesh Lyngdoh,1,10579,1.15
+4,2024,Karnataka,164,Karnataka - 16,Farhan Malhotra,8,Arjun Mukherjee,2,9963,1.17
+4,2024,West Bengal,492,West Bengal - 10,Aditya Joshi,7,Pooja Pillai,1,15697,1.17
+4,2024,Rajasthan,328,Rajasthan - 15,Rohan Mukherjee,2,Imran Marak,2,13230,1.23
+4,2024,Andhra Pradesh,18,Andhra Pradesh - 18,Imran Bhatt,7,Sunita Chauhan,1,12258,1.26
+4,2024,Madhya Pradesh,210,Madhya Pradesh - 14,Arjun Thomas,8,Deepak Joshi,3,15511,1.26
+4,2024,Jammu and Kashmir,540,Jammu and Kashmir - 05,Saanvi Menon,6,Ishaan Das,7,16605,1.26
+4,2024,Tamil Nadu,368,Tamil Nadu - 29,Elizabeth Kulkarni,9,Aarav Ao,2,19296,1.29
+4,2024,Rajasthan,323,Rajasthan - 10,Aarav Lyngdoh,2,Mary Patel,8,12219,1.3
+4,2024,Gujarat,100,Gujarat - 06,Vihaan Iyer,2,Thomas Desai,1,12116,1.31
+4,2024,Maharashtra,257,Maharashtra - 32,Imran Lyngdoh,5,Suresh Malhotra,11,10879,1.31
+4,2024,Odisha,282,Odisha - 03,Aditya Desai,5,Arjun Rao,1,21137,1.31
+4,2024,Karnataka,168,Karnataka - 20,Ramesh D'Souza,6,Sanjay Naidu,3,15751,1.32
+4,2024,Tamil Nadu,361,Tamil Nadu - 22,Kavita Menon,9,Rohan Thomas,8,14547,1.33
+4,2024,Gujarat,117,Gujarat - 23,Priya Naidu,7,George Sangma,6,10875,1.34
+4,2024,Tamil Nadu,378,Tamil Nadu - 39,Vikram Shah,5,Manpreet Kumar,10,17154,1.34
+4,2024,Jharkhand,138,Jharkhand - 04,Vikram Kulkarni,2,Aadhya Naidu,6,16201,1.37
+4,2024,Uttar Pradesh,461,Uttar Pradesh - 64,Vikram Malhotra,3,Kavita Kumar,4,17396,1.37
+4,2024,Jharkhand,142,Jharkhand - 08,Manpreet Menon,6,Farhan Khan,8,12467,1.38
+4,2024,Uttar Pradesh,418,Uttar Pradesh - 21,Pooja Mukherjee,8,Imran Patel,9,17620,1.4
+4,2024,Uttar Pradesh,439,Uttar Pradesh - 42,Thomas Iyer,2,Pooja Chatterjee,9,17424,1.42
+4,2024,Meghalaya,277,Meghalaya - 02,Diya Joshi,1,Kavya Naidu,6,16778,1.44
+4,2024,Bihar,56,Bihar - 15,Aadhya Das,7,Vihaan Menon,6,18174,1.45
+4,2024,Madhya Pradesh,199,Madhya Pradesh - 03,Rohan Rao,7,Thomas Rao,8,13274,1.45
+4,2024,Tamil Nadu,355,Tamil Nadu - 16,Elizabeth Choudhary,3,Radha Khan,9,14479,1.45
+4,2024,Uttar Pradesh,405,Uttar Pradesh - 08,Vihaan Patel,2,Sai Chauhan,1,15266,1.46
+4,2024,West Bengal,488,West Bengal - 06,Kavya Gupta,11,Priya Lyngdoh,2,18603,1.46
+4,2024,Rajasthan,327,Rajasthan - 14,Saanvi Sheikh,7,Aditya Kulkarni,2,15770,1.48
+4,2024,Uttar Pradesh,432,Uttar Pradesh - 35,Pooja Rao,7,Deepak Kulkarni,8,12259,1.5
+4,2024,Uttar Pradesh,428,Uttar Pradesh - 31,Ananya Bhatt,7,Anil Thomas,2,15392,1.51
+4,2024,West Bengal,483,West Bengal - 01,Manpreet Shah,3,Reyansh Kumar,11,22293,1.51
+4,2024,Karnataka,153,Karnataka - 05,Mary Lyngdoh,2,Saanvi Chatterjee,1,17808,1.54
+4,2024,Uttar Pradesh,454,Uttar Pradesh - 57,Aadhya Yadav,2,Ramesh Joshi,7,19760,1.55
+4,2024,Karnataka,170,Karnataka - 22,Saanvi Ao,8,Thomas Chatterjee,5,16937,1.56
+4,2024,Rajasthan,331,Rajasthan - 18,Lakshmi Fernandes,8,Ramesh Lyngdoh,9,11569,1.56
+4,2024,Maharashtra,263,Maharashtra - 38,Rajesh D'Souza,8,Ramesh Sharma,1,12913,1.57
+4,2024,Uttar Pradesh,477,Uttar Pradesh - 80,Sai Nair,6,Suresh Marak,9,16045,1.57
+4,2024,Chhattisgarh,90,Chhattisgarh - 09,Deepak Marak,9,Radha Kumar,6,16586,1.59
+4,2024,Maharashtra,250,Maharashtra - 25,Sunita Thomas,7,Ananya Ao,2,16100,1.59
+4,2024,Punjab,311,Punjab - 11,Deepak Singh,4,Sunita Ansari,9,18518,1.59
+4,2024,Madhya Pradesh,215,Madhya Pradesh - 19,Aditya Malhotra,9,Vikram Kulkarni,8,22752,1.61
+4,2024,Tamil Nadu,345,Tamil Nadu - 06,Elizabeth Malhotra,7,Vikram Kumar,1,16244,1.61
+4,2024,Uttar Pradesh,402,Uttar Pradesh - 05,Manpreet Joshi,7,Riya Chatterjee,2,18927,1.62
+4,2024,Uttar Pradesh,413,Uttar Pradesh - 16,Rajesh Singh,7,Diya Joshi,7,20115,1.62
+4,2024,Andaman and Nicobar Islands,525,Andaman and Nicobar Islands - 01,Gurpreet Joshi,7,Diya Verma,8,21975,1.62
+4,2024,Assam,36,Assam - 09,Anil Chatterjee,7,Mahesh Rao,7,19439,1.63
+4,2024,Jammu and Kashmir,538,Jammu and Kashmir - 03,Meera Kumar,2,Ishaan Fernandes,9,14429,1.63
+4,2024,Karnataka,159,Karnataka - 11,Farhan Joshi,2,Kavya Ansari,8,17022,1.64
+4,2024,Chhattisgarh,89,Chhattisgarh - 08,Harpreet Mukherjee,2,Ramesh Reddy,6,16264,1.65
+4,2024,Telangana,388,Telangana - 10,Imran Nair,7,Vivaan Ansari,9,20751,1.69
+4,2024,Uttarakhand,482,Uttarakhand - 05,Kavya Kapoor,1,Vihaan Joshi,6,22108,1.69
+4,2024,Maharashtra,244,Maharashtra - 19,Zoya Naidu,7,Deepak Shah,9,21623,1.71
+4,2024,Chhattisgarh,84,Chhattisgarh - 03,Rohan Marak,3,Elizabeth Shah,6,12659,1.72
+4,2024,Jharkhand,144,Jharkhand - 10,Reyansh Rao,6,Meera Rao,6,14486,1.72
+4,2024,Bihar,76,Bihar - 35,Rajesh Shah,7,George Patel,7,26610,1.75
+4,2024,West Bengal,515,West Bengal - 33,Anil Naidu,8,Elizabeth Patel,9,22973,1.75
+4,2024,West Bengal,495,West Bengal - 13,Sanjay Ansari,7,Gurpreet Thomas,2,20027,1.78
+4,2024,Bihar,72,Bihar - 31,Pooja Ansari,8,Vivaan Verma,7,18846,1.79
+4,2024,Madhya Pradesh,203,Madhya Pradesh - 07,Radha Sheikh,8,Deepak Thomas,8,16676,1.8
+4,2024,Chandigarh,526,Chandigarh - 01,Neha Bhatt,2,Ramesh Singh,3,23693,1.8
+4,2024,Odisha,297,Odisha - 18,Pooja Verma,6,Vihaan Rao,8,27264,1.82
+4,2024,Telangana,379,Telangana - 01,Vihaan Bhatt,7,Aditya Bhatt,6,15163,1.82
+4,2024,Karnataka,172,Karnataka - 24,Mahesh Mukherjee,9,Pooja Marak,7,18198,1.89
+4,2024,Chhattisgarh,92,Chhattisgarh - 11,Riya Lyngdoh,6,Meera Thomas,8,28053,1.91
+4,2024,Haryana,125,Haryana - 05,Ananya Sangma,2,Kavya Gupta,8,22834,1.92
+4,2024,Odisha,288,Odisha - 09,Rohan Menon,7,Vivaan Ao,2,27414,1.94
+4,2024,Rajasthan,324,Rajasthan - 11,Diya Choudhary,8,Deepak Patel,1,26673,1.95
+4,2024,Uttar Pradesh,473,Uttar Pradesh - 76,Imran Malhotra,9,Elizabeth Nair,6,18464,1.97
+4,2024,Uttar Pradesh,462,Uttar Pradesh - 65,Gurpreet Sheikh,2,Anil Joshi,6,32301,2.0
+4,2024,Andhra Pradesh,14,Andhra Pradesh - 14,Sanjay Ansari,7,Rajesh Yadav,8,20915,2.01
+4,2024,Uttar Pradesh,468,Uttar Pradesh - 71,Sai D'Souza,8,Elizabeth Kumar,7,26763,2.04
+4,2024,Gujarat,95,Gujarat - 01,Harpreet Menon,2,Anil D'Souza,8,24997,2.07
+4,2024,Maharashtra,246,Maharashtra - 21,Sai Desai,11,Riya Yadav,11,22328,2.07
+4,2024,Uttar Pradesh,457,Uttar Pradesh - 60,Sai Choudhary,9,Manpreet Shah,6,26679,2.09
+4,2024,Assam,30,Assam - 03,Vikram Kulkarni,8,George Ansari,5,25819,2.12
+4,2024,Haryana,123,Haryana - 03,Saanvi Mukherjee,9,Harpreet Shah,2,29775,2.14
+4,2024,Manipur,275,Manipur - 02,Ramesh Thomas,9,Krishna Sheikh,8,26564,2.14
+4,2024,West Bengal,485,West Bengal - 03,Krishna Sharma,2,Meera Marak,7,15499,2.15
+4,2024,Assam,33,Assam - 06,Aadhya Naidu,7,Aarav Lyngdoh,8,26822,2.22
+4,2024,Odisha,283,Odisha - 04,Sai Choudhary,9,Manpreet Lyngdoh,7,26382,2.22
+4,2024,West Bengal,513,West Bengal - 31,Farhan Sheikh,3,Kavya Chauhan,5,32093,2.22
+4,2024,Madhya Pradesh,211,Madhya Pradesh - 15,Ishaan Lyngdoh,7,Rajesh Fernandes,6,22549,2.24
+4,2024,Tamil Nadu,342,Tamil Nadu - 03,Saanvi Pillai,2,Vivaan Choudhary,7,18639,2.24
+4,2024,Bihar,62,Bihar - 21,Radha Singh,6,Kavita Nair,8,23640,2.25
+4,2024,Madhya Pradesh,209,Madhya Pradesh - 13,Sunita Malhotra,9,George Sharma,7,28788,2.28
+4,2024,West Bengal,506,West Bengal - 24,Arjun Bhatt,8,Ramesh Marak,9,21653,2.31
+4,2024,Chhattisgarh,85,Chhattisgarh - 04,George Naidu,3,Farhan Chatterjee,6,27426,2.34
+4,2024,Madhya Pradesh,213,Madhya Pradesh - 17,Riya Kapoor,2,Aditya Chauhan,6,29684,2.34
+4,2024,Maharashtra,237,Maharashtra - 12,Meera Gupta,2,Ishaan Menon,8,23622,2.36
+4,2024,Chhattisgarh,83,Chhattisgarh - 02,Ishaan Verma,7,Ramesh Das,9,29041,2.38
+4,2024,Uttar Pradesh,442,Uttar Pradesh - 45,Mary Ansari,8,Lakshmi Menon,2,22810,2.38
+4,2024,Jharkhand,136,Jharkhand - 02,Reyansh Ansari,11,Aadhya Sharma,5,24238,2.39
+4,2024,Kerala,183,Kerala - 07,Rohan Ansari,2,Manpreet Chatterjee,6,24201,2.39
+4,2024,Maharashtra,261,Maharashtra - 36,Zoya Nair,2,Pooja Mukherjee,9,29265,2.42
+4,2024,Tamil Nadu,350,Tamil Nadu - 11,Vivaan Fernandes,7,Reyansh Pillai,3,34951,2.43
+4,2024,Uttar Pradesh,441,Uttar Pradesh - 44,George Shah,7,Riya Ao,2,32681,2.45
+4,2024,Maharashtra,265,Maharashtra - 40,Ayesha Kumar,7,Sunita Desai,8,27681,2.47
+4,2024,Bihar,53,Bihar - 12,Sanjay Shah,8,Riya Chauhan,1,24943,2.49
+4,2024,Bihar,68,Bihar - 27,Mary Gupta,7,Mahesh Pillai,2,23562,2.5
+4,2024,Maharashtra,241,Maharashtra - 16,Vikram Thomas,6,Harpreet Desai,2,27718,2.52
+4,2024,West Bengal,490,West Bengal - 08,Aadhya Bhatt,7,George Gupta,6,41095,2.52
+4,2024,Kerala,191,Kerala - 15,Aadhya Yadav,1,Manpreet Verma,3,31066,2.53
+4,2024,West Bengal,501,West Bengal - 19,Ramesh Singh,1,Aarav Singh,8,26764,2.53
+4,2024,Punjab,304,Punjab - 04,Manpreet Sangma,2,Sai Menon,6,30536,2.55
+4,2024,Punjab,313,Punjab - 13,Sai Naidu,7,Vikram Das,8,31045,2.55
+4,2024,Maharashtra,262,Maharashtra - 37,Rajesh Fernandes,3,Zoya Bhatt,9,35958,2.56
+4,2024,Madhya Pradesh,202,Madhya Pradesh - 06,Elizabeth Kulkarni,7,Sanjay Kapoor,3,33345,2.57
+4,2024,Tamil Nadu,377,Tamil Nadu - 38,Thomas Ao,8,Sunita Patel,7,34389,2.58
+4,2024,Uttarakhand,480,Uttarakhand - 03,Rohan Ao,7,Ishaan Iyer,9,27663,2.59
+4,2024,Tamil Nadu,357,Tamil Nadu - 18,Mahesh Rao,6,Reyansh Lyngdoh,9,35858,2.62
+4,2024,Bihar,63,Bihar - 22,Aarav Patel,6,Thomas Singh,11,43729,2.63
+4,2024,Kerala,189,Kerala - 13,Diya D'Souza,2,Deepak Pillai,7,30935,2.63
+4,2024,Tamil Nadu,341,Tamil Nadu - 02,Mahesh Mukherjee,8,Priya Iyer,2,23759,2.67
+4,2024,Kerala,196,Kerala - 20,Ananya Sharma,6,Gurpreet Malhotra,11,20633,2.68
+4,2024,Maharashtra,267,Maharashtra - 42,Vihaan Lyngdoh,6,Lakshmi Thomas,7,27998,2.7
+4,2024,Tamil Nadu,347,Tamil Nadu - 08,Vihaan D'Souza,2,Saanvi Thomas,1,23973,2.7
+4,2024,Maharashtra,258,Maharashtra - 33,Pooja Chatterjee,7,Vivaan Ao,7,25710,2.71
+4,2024,Jammu and Kashmir,539,Jammu and Kashmir - 04,Vivaan Reddy,2,Riya Patel,6,29824,2.74
+4,2024,Uttar Pradesh,465,Uttar Pradesh - 68,Reyansh Kulkarni,6,Meera Nair,9,23969,2.76
+4,2024,Assam,31,Assam - 04,Aadhya Malhotra,2,Ananya Sharma,6,38630,2.78
+4,2024,Assam,40,Assam - 13,Priya Choudhary,2,Imran Ao,7,26937,2.79
+4,2024,Uttar Pradesh,452,Uttar Pradesh - 55,Sunita Naidu,7,Elizabeth Patel,2,40925,2.79
+4,2024,Tamil Nadu,343,Tamil Nadu - 04,Mahesh Sheikh,6,Diya Sangma,1,30392,2.82
+4,2024,Madhya Pradesh,219,Madhya Pradesh - 23,Ishaan Patel,6,Krishna Rao,8,42960,2.85
+4,2024,Ladakh,541,Ladakh - 01,Aadhya Lyngdoh,1,Imran Naidu,7,34450,2.85
+4,2024,Karnataka,157,Karnataka - 09,Sunita Patel,6,Aadhya Pillai,2,25175,2.9
+4,2024,Tripura,396,Tripura - 01,Kavya Rao,7,Aditya Patel,6,38679,2.9
+4,2024,Kerala,180,Kerala - 04,Suresh Lyngdoh,2,George Yadav,9,28537,2.92
+4,2024,Uttar Pradesh,410,Uttar Pradesh - 13,Thomas Ansari,8,Sai Yadav,8,34088,2.94
+4,2024,Andhra Pradesh,4,Andhra Pradesh - 04,Sunita Fernandes,2,Gurpreet Rao,8,22843,2.95
+4,2024,Maharashtra,228,Maharashtra - 03,Harpreet Das,1,Ishaan Bhatt,8,29473,2.96
+4,2024,Maharashtra,245,Maharashtra - 20,Krishna Das,1,Vihaan Menon,7,27206,2.98
+4,2024,Uttar Pradesh,419,Uttar Pradesh - 22,Imran Choudhary,9,Sunita Gupta,7,42474,3.0
+4,2024,Maharashtra,233,Maharashtra - 08,Elizabeth Nair,8,Anil Desai,6,45161,3.02
+4,2024,Uttar Pradesh,438,Uttar Pradesh - 41,Aarav Gupta,7,Rohan Fernandes,8,38913,3.04
+4,2024,Uttar Pradesh,455,Uttar Pradesh - 58,Vihaan Menon,7,Sanjay D'Souza,6,42382,3.04
+4,2024,Andhra Pradesh,3,Andhra Pradesh - 03,Reyansh Patel,6,Vihaan Lyngdoh,4,36365,3.05
+4,2024,Maharashtra,234,Maharashtra - 09,Thomas Kapoor,7,Vihaan Choudhary,3,28465,3.05
+4,2024,Tamil Nadu,371,Tamil Nadu - 32,Riya Malhotra,7,Ishaan Joshi,7,25655,3.06
+4,2024,Maharashtra,238,Maharashtra - 13,Sanjay Naidu,2,Zoya Mukherjee,9,49085,3.08
+4,2024,Odisha,287,Odisha - 08,Diya Khan,6,Ishaan Nair,8,23463,3.08
+4,2024,Punjab,302,Punjab - 02,Zoya Kumar,2,Manpreet Joshi,8,30166,3.09
+4,2024,Gujarat,115,Gujarat - 21,Vikram Thomas,7,Lakshmi Rao,8,38531,3.12
+4,2024,Kerala,181,Kerala - 05,Vikram Yadav,6,Ananya Malhotra,4,36872,3.13
+4,2024,Maharashtra,243,Maharashtra - 18,Kavya Thomas,2,Ayesha Verma,11,40614,3.13
+4,2024,Odisha,293,Odisha - 14,Priya Bhatt,2,Kavita Bhatt,9,44702,3.14
+4,2024,Uttar Pradesh,449,Uttar Pradesh - 52,Ayesha Sangma,7,George Patel,8,32628,3.14
+4,2024,Haryana,130,Haryana - 10,Kavya Rao,2,Rajesh Chatterjee,7,50855,3.27
+4,2024,Karnataka,169,Karnataka - 21,Neha Singh,2,Aarav Malhotra,7,28315,3.28
+4,2024,Uttar Pradesh,445,Uttar Pradesh - 48,Aarav Thomas,1,Aarav Kumar,7,37615,3.29
+4,2024,West Bengal,486,West Bengal - 04,Sai Kulkarni,7,Vikram Mukherjee,9,27857,3.32
+4,2024,Himachal Pradesh,131,Himachal Pradesh - 01,Priya Lyngdoh,2,Rajesh Rao,7,28157,3.35
+4,2024,Uttar Pradesh,422,Uttar Pradesh - 25,Sanjay Nair,7,Reyansh Yadav,8,25644,3.36
+4,2024,Uttar Pradesh,430,Uttar Pradesh - 33,Mahesh Thomas,7,Deepak Joshi,8,36637,3.36
+4,2024,Rajasthan,318,Rajasthan - 05,Aadhya Gupta,7,Ananya Reddy,9,37103,3.4
+4,2024,Bihar,59,Bihar - 18,Elizabeth Naidu,2,Vihaan Marak,7,38202,3.44
+4,2024,Bihar,77,Bihar - 36,Meera Reddy,2,Sanjay Das,8,28146,3.46
+4,2024,Andhra Pradesh,25,Andhra Pradesh - 25,Rohan Gupta,6,Harpreet Verma,3,53768,3.57
+4,2024,Madhya Pradesh,205,Madhya Pradesh - 09,Thomas Malhotra,9,Thomas Ao,1,36870,3.61
+4,2024,Sikkim,339,Sikkim - 01,Sunita Singh,6,Zoya Fernandes,7,47855,3.61
+4,2024,Madhya Pradesh,198,Madhya Pradesh - 02,Aadhya Kapoor,7,Pooja Reddy,5,32775,3.63
+4,2024,Madhya Pradesh,200,Madhya Pradesh - 04,Krishna Chauhan,6,Imran Pillai,4,36455,3.64
+4,2024,Rajasthan,319,Rajasthan - 06,Vivaan Chauhan,7,Rohan Iyer,4,47680,3.64
+4,2024,Uttar Pradesh,471,Uttar Pradesh - 74,Kavita Menon,7,Sanjay Menon,6,37880,3.64
+4,2024,Bihar,71,Bihar - 30,Mary Kulkarni,7,Ramesh Das,6,51374,3.65
+4,2024,Bihar,73,Bihar - 32,Krishna Bhatt,1,Neha Joshi,4,50972,3.7
+4,2024,Madhya Pradesh,224,Madhya Pradesh - 28,George Kulkarni,8,Mahesh Thomas,1,29164,3.73
+4,2024,Uttar Pradesh,447,Uttar Pradesh - 50,Manpreet Nair,1,Manpreet Shah,11,37783,3.74
+4,2024,Karnataka,149,Karnataka - 01,Gurpreet Kulkarni,7,Kavya Kulkarni,3,41788,3.75
+4,2024,Gujarat,96,Gujarat - 02,Ramesh Sheikh,6,Farhan Kulkarni,8,53652,3.79
+4,2024,Uttar Pradesh,459,Uttar Pradesh - 62,Farhan Patel,7,Gurpreet Reddy,8,55582,3.82
+4,2024,Uttar Pradesh,460,Uttar Pradesh - 63,Kavita Kumar,9,George Lyngdoh,9,41167,3.83
+4,2024,Andhra Pradesh,5,Andhra Pradesh - 05,Imran Joshi,6,Sai Choudhary,8,57866,3.84
+4,2024,Uttar Pradesh,451,Uttar Pradesh - 54,Aarav Naidu,6,Krishna Malhotra,1,43588,3.9
+4,2024,Uttar Pradesh,472,Uttar Pradesh - 75,Lakshmi Lyngdoh,5,Farhan Gupta,7,44841,3.91
+4,2024,Maharashtra,255,Maharashtra - 30,Reyansh Reddy,7,Elizabeth Kumar,9,38807,3.92
+4,2024,Tamil Nadu,344,Tamil Nadu - 05,Ayesha Choudhary,7,Ishaan Chauhan,2,50736,3.94
+4,2024,Uttar Pradesh,463,Uttar Pradesh - 66,Manpreet Yadav,8,Gurpreet Desai,1,52020,3.94
+4,2024,Madhya Pradesh,220,Madhya Pradesh - 24,Sanjay Chauhan,6,Priya Marak,8,34008,3.96
+4,2024,Jharkhand,139,Jharkhand - 05,Zoya Das,7,Aadhya Kapoor,6,51411,4.0
+4,2024,West Bengal,523,West Bengal - 41,Vihaan Naidu,7,Lakshmi Fernandes,8,41462,4.03
+4,2024,Maharashtra,232,Maharashtra - 07,Radha Kumar,8,Gurpreet Kumar,6,44046,4.04
+4,2024,Haryana,127,Haryana - 07,Kavita Gupta,7,Gurpreet Menon,2,43462,4.08
+4,2024,Rajasthan,322,Rajasthan - 09,Sanjay Singh,7,Ramesh Fernandes,2,49454,4.08
+4,2024,Bihar,79,Bihar - 38,Neha Naidu,6,Deepak Chatterjee,3,68194,4.09
+4,2024,Rajasthan,336,Rajasthan - 23,Sai Marak,7,Pooja Iyer,2,61232,4.1
+4,2024,Kerala,192,Kerala - 16,Riya Chatterjee,8,Vikram Ansari,11,49200,4.11
+4,2024,Bihar,51,Bihar - 10,Rohan Ansari,6,Arjun Sangma,9,40331,4.12
+4,2024,West Bengal,499,West Bengal - 17,Gurpreet Naidu,7,Mahesh Chatterjee,9,41053,4.12
+4,2024,West Bengal,509,West Bengal - 27,Farhan Joshi,7,Suresh Das,1,47306,4.13
+4,2024,Gujarat,111,Gujarat - 17,Anil Das,7,Thomas Chatterjee,1,58012,4.15
+4,2024,Nagaland,279,Nagaland - 01,Sai Singh,9,Kavita Kulkarni,4,61427,4.18
+4,2024,Tamil Nadu,366,Tamil Nadu - 27,Ayesha Chauhan,2,Arjun Nair,7,31660,4.19
+4,2024,Jharkhand,135,Jharkhand - 01,Reyansh Lyngdoh,6,Pooja Sheikh,7,56763,4.26
+4,2024,Uttar Pradesh,470,Uttar Pradesh - 73,Elizabeth Naidu,2,Sunita Chauhan,9,43709,4.3
+4,2024,Odisha,284,Odisha - 05,Zoya Gupta,9,Ayesha Khan,2,39003,4.34
+4,2024,West Bengal,521,West Bengal - 39,Imran Sharma,1,Kavya Malhotra,7,52885,4.35
+4,2024,Bihar,69,Bihar - 28,Imran Nair,8,Riya Kumar,1,49718,4.36
+4,2024,Tamil Nadu,358,Tamil Nadu - 19,Aadhya Mukherjee,8,Imran Bhatt,7,35669,4.43
+4,2024,Telangana,395,Telangana - 17,Rohan Sharma,2,Reyansh Kapoor,8,58407,4.43
+4,2024,Gujarat,120,Gujarat - 26,Ramesh Chatterjee,4,Zoya Lyngdoh,9,48364,4.53
+4,2024,West Bengal,489,West Bengal - 07,Krishna Gupta,3,Reyansh Rao,2,59445,4.55
+4,2024,Uttar Pradesh,434,Uttar Pradesh - 37,Zoya Marak,7,Vivaan Thomas,9,41700,4.57
+4,2024,Assam,39,Assam - 12,Priya Desai,2,Imran Nair,6,37739,4.58
+4,2024,Uttar Pradesh,423,Uttar Pradesh - 26,Sanjay Nair,6,Pooja Bhatt,11,64444,4.58
+4,2024,West Bengal,514,West Bengal - 32,Riya Verma,7,Ishaan Das,9,57025,4.59
+4,2024,Andhra Pradesh,12,Andhra Pradesh - 12,Harpreet Patel,1,Vihaan Ao,5,36727,4.62
+4,2024,Uttar Pradesh,446,Uttar Pradesh - 49,Aadhya Verma,2,Mary Mukherjee,2,39129,4.63
+4,2024,Tamil Nadu,374,Tamil Nadu - 35,Mahesh Sharma,8,Manpreet Das,1,32256,4.67
+4,2024,Telangana,391,Telangana - 13,Sai Bhatt,7,Pooja Reddy,2,57975,4.69
+4,2024,Madhya Pradesh,197,Madhya Pradesh - 01,Arjun Khan,2,Lakshmi Reddy,6,47411,4.7
+4,2024,Kerala,190,Kerala - 14,Mary Sheikh,2,Thomas Naidu,7,59065,4.71
+4,2024,Odisha,295,Odisha - 16,Neha Kapoor,9,Aadhya Malhotra,3,61072,4.72
+4,2024,Chhattisgarh,91,Chhattisgarh - 10,Anil Chatterjee,7,Ishaan Nair,9,56628,4.73
+4,2024,Assam,38,Assam - 11,Aadhya Menon,3,Ananya Malhotra,5,41952,4.75
+4,2024,Gujarat,116,Gujarat - 22,Mary Malhotra,2,Riya Joshi,9,54495,4.75
+4,2024,Kerala,178,Kerala - 02,Lakshmi Sangma,2,Elizabeth Patel,6,69379,4.81
+4,2024,Kerala,179,Kerala - 03,Aadhya Ao,8,Ishaan Sangma,6,41743,4.81
+4,2024,Delhi,530,Delhi - 02,Ramesh Pillai,2,Imran Menon,7,44909,4.87
+4,2024,Uttar Pradesh,414,Uttar Pradesh - 17,Vivaan Gupta,2,Aadhya Singh,1,35251,4.88
+4,2024,Rajasthan,332,Rajasthan - 19,Aadhya Patel,1,Elizabeth Sheikh,10,37967,4.9
+4,2024,Tamil Nadu,346,Tamil Nadu - 07,Kavya Patel,6,Saanvi Iyer,1,40943,4.9
+4,2024,Odisha,289,Odisha - 10,Anil Singh,2,Pooja Naidu,6,59630,4.92
+4,2024,Maharashtra,264,Maharashtra - 39,Manpreet Desai,9,Riya Gupta,3,68119,4.95
+4,2024,Himachal Pradesh,134,Himachal Pradesh - 04,Meera Naidu,2,Ananya Menon,7,54915,4.96
+4,2024,Uttar Pradesh,458,Uttar Pradesh - 61,George Kumar,7,Thomas Thomas,2,70394,4.98
+4,2024,Bihar,50,Bihar - 09,Priya Marak,6,Ramesh Pillai,9,56066,5.05
+4,2024,Punjab,309,Punjab - 09,Vikram Bhatt,3,Diya Chauhan,1,51805,5.08
+4,2024,Lakshadweep,542,Lakshadweep - 01,Anil Ansari,3,Rohan Ansari,11,55193,5.1
+4,2024,Kerala,185,Kerala - 09,Ayesha D'Souza,7,Mary Chatterjee,8,43406,5.11
+4,2024,Maharashtra,230,Maharashtra - 05,Priya Choudhary,7,Neha Das,8,46274,5.11
+4,2024,Tamil Nadu,354,Tamil Nadu - 15,Ramesh Reddy,2,Aarav Khan,6,44739,5.11
+4,2024,Maharashtra,248,Maharashtra - 23,Meera Kapoor,2,Farhan Lyngdoh,7,64568,5.15
+4,2024,Tamil Nadu,348,Tamil Nadu - 09,Farhan Choudhary,2,Reyansh Nair,6,47828,5.16
+4,2024,Punjab,308,Punjab - 08,Kavita Marak,9,Krishna D'Souza,8,69592,5.22
+4,2024,Telangana,390,Telangana - 12,Aditya Sharma,2,Aditya Kulkarni,9,51807,5.22
+4,2024,Rajasthan,315,Rajasthan - 02,Priya Nair,2,Diya Das,11,55002,5.23
+4,2024,Gujarat,105,Gujarat - 11,Harpreet Joshi,6,Aadhya Joshi,2,47118,5.25
+4,2024,West Bengal,510,West Bengal - 28,Aadhya Shah,7,Kavya Khan,1,53664,5.25
+4,2024,Uttar Pradesh,403,Uttar Pradesh - 06,Zoya Joshi,2,Ananya Kapoor,4,67553,5.27
+4,2024,Madhya Pradesh,214,Madhya Pradesh - 18,Sanjay Patel,9,Kavita Lyngdoh,11,62913,5.29
+4,2024,Maharashtra,249,Maharashtra - 24,Vikram Lyngdoh,8,Deepak Sheikh,7,75907,5.34
+4,2024,Andhra Pradesh,22,Andhra Pradesh - 22,Saanvi Lyngdoh,7,Vikram Kulkarni,1,76058,5.45
+4,2024,Bihar,54,Bihar - 13,Vivaan Ao,2,Diya Lyngdoh,7,61193,5.47
+4,2024,Maharashtra,226,Maharashtra - 01,Harpreet Fernandes,6,Imran Chauhan,3,53137,5.55
+4,2024,Maharashtra,273,Maharashtra - 48,Rohan Malhotra,9,Ramesh Verma,2,60462,5.58
+4,2024,Karnataka,156,Karnataka - 08,Vivaan Kapoor,2,Suresh Chauhan,9,62889,5.6
+4,2024,Bihar,65,Bihar - 24,Anil Gupta,7,Anil Khan,1,77376,5.61
+4,2024,Maharashtra,253,Maharashtra - 28,Zoya Kulkarni,6,Vivaan Naidu,3,52386,5.63
+4,2024,Jharkhand,141,Jharkhand - 07,Farhan D'Souza,2,Manpreet Bhatt,8,60616,5.64
+4,2024,Madhya Pradesh,208,Madhya Pradesh - 12,Vikram Khan,7,Priya Verma,9,53120,5.65
+4,2024,Maharashtra,240,Maharashtra - 15,Sunita Ansari,2,Krishna Khan,10,59476,5.65
+4,2024,Assam,29,Assam - 02,Sunita Verma,7,Ramesh Yadav,2,42923,5.67
+4,2024,West Bengal,507,West Bengal - 25,Imran Kapoor,7,Rohan Patel,9,41720,5.68
+4,2024,Gujarat,108,Gujarat - 14,Saanvi Sangma,2,Ananya Khan,8,70195,5.72
+4,2024,Madhya Pradesh,218,Madhya Pradesh - 22,Krishna Yadav,2,Rajesh Khan,2,70364,5.73
+4,2024,Bihar,81,Bihar - 40,Krishna Sangma,2,Neha Sangma,1,64115,5.75
+4,2024,Tamil Nadu,360,Tamil Nadu - 21,Ayesha Khan,6,Rajesh Fernandes,3,69220,5.75
+4,2024,Uttar Pradesh,417,Uttar Pradesh - 20,George Khan,2,Vivaan Sangma,6,86395,5.78
+4,2024,Telangana,381,Telangana - 03,Krishna Sangma,7,Aditya Patel,6,65400,5.85
+4,2024,Uttar Pradesh,426,Uttar Pradesh - 29,Farhan Naidu,2,Deepak Reddy,8,88658,5.88
+4,2024,Madhya Pradesh,212,Madhya Pradesh - 16,Rohan Rao,4,Manpreet Sheikh,6,51389,5.92
+4,2024,Telangana,393,Telangana - 15,Thomas D'Souza,8,Saanvi Chatterjee,7,57990,5.92
+4,2024,Bihar,43,Bihar - 02,Mahesh Sangma,7,Rohan Lyngdoh,9,92878,5.93
+4,2024,West Bengal,491,West Bengal - 09,Deepak Menon,7,Mahesh Thomas,8,73825,5.93
+4,2024,Assam,28,Assam - 01,Reyansh Ansari,7,Vivaan Kulkarni,2,65682,5.94
+4,2024,Uttar Pradesh,421,Uttar Pradesh - 24,Vivaan Kapoor,2,Reyansh Shah,8,59446,5.94
+4,2024,Uttar Pradesh,399,Uttar Pradesh - 02,Diya Thomas,2,Ananya Das,3,69554,5.98
+4,2024,Haryana,124,Haryana - 04,Ishaan Nair,2,Priya Lyngdoh,1,59340,6.0
+4,2024,Uttar Pradesh,398,Uttar Pradesh - 01,Anil Verma,6,Arjun Malhotra,4,64869,6.0
+4,2024,Uttar Pradesh,431,Uttar Pradesh - 34,Zoya Patel,2,Suresh Thomas,8,84038,6.0
+4,2024,Delhi,532,Delhi - 04,Aditya Lyngdoh,2,Suresh Naidu,1,49758,6.03
+4,2024,Uttar Pradesh,440,Uttar Pradesh - 43,Elizabeth Sheikh,7,Kavya Nair,9,81970,6.04
+4,2024,Rajasthan,337,Rajasthan - 24,Riya Gupta,2,Ramesh Fernandes,9,77000,6.08
+4,2024,Bihar,48,Bihar - 07,Kavita Bhatt,7,Vikram Singh,8,76390,6.13
+4,2024,Punjab,310,Punjab - 10,Rohan Bhatt,8,Diya Thomas,6,77810,6.15
+4,2024,Rajasthan,338,Rajasthan - 25,Ishaan Nair,6,Aadhya Naidu,1,78672,6.15
+4,2024,Andhra Pradesh,17,Andhra Pradesh - 17,Sai Ao,8,Gurpreet Gupta,9,64624,6.16
+4,2024,Uttar Pradesh,406,Uttar Pradesh - 09,Ayesha Joshi,7,Pooja Sangma,6,93626,6.16
+4,2024,Rajasthan,330,Rajasthan - 17,Thomas Pillai,7,Rajesh Sharma,6,57306,6.19
+4,2024,Odisha,298,Odisha - 19,Vivaan Patel,9,Aditya Kulkarni,4,66449,6.31
+4,2024,Chhattisgarh,86,Chhattisgarh - 05,Gurpreet Sheikh,2,Aadhya Verma,7,71528,6.36
+4,2024,Puducherry,543,Puducherry - 01,Arjun Menon,8,Vikram Gupta,9,90607,6.4
+4,2024,Dadra and Nagar Haveli and Daman and Diu,528,Dadra and Nagar Haveli and Daman and Diu - 02,Gurpreet Kulkarni,7,Vivaan Chatterjee,2,45264,6.52
+4,2024,Karnataka,154,Karnataka - 06,Manpreet Ao,9,Manpreet Shah,7,80448,6.56
+4,2024,Telangana,392,Telangana - 14,George Joshi,1,Anil Naidu,3,61124,6.56
+4,2024,Andhra Pradesh,7,Andhra Pradesh - 07,Reyansh Verma,2,Ayesha Choudhary,6,61268,6.57
+4,2024,Maharashtra,259,Maharashtra - 34,Arjun Reddy,7,Arjun Iyer,2,67585,6.59
+4,2024,Gujarat,102,Gujarat - 08,Reyansh Verma,5,Zoya Chauhan,10,59507,6.62
+4,2024,West Bengal,496,West Bengal - 14,Zoya Sheikh,8,Lakshmi Mukherjee,2,58122,6.62
+4,2024,Bihar,78,Bihar - 37,Sanjay Kulkarni,7,Zoya Chauhan,8,74655,6.65
+4,2024,Uttarakhand,478,Uttarakhand - 01,Reyansh Ansari,2,Neha Fernandes,6,54943,6.69
+4,2024,Maharashtra,251,Maharashtra - 26,Manpreet Chatterjee,2,Ayesha Lyngdoh,6,82499,6.83
+4,2024,Kerala,177,Kerala - 01,George Joshi,7,Rohan Yadav,8,99298,6.86
+4,2024,Assam,34,Assam - 07,Kavita Ansari,7,Anil Kapoor,4,66559,6.9
+4,2024,Goa,93,Goa - 01,Aadhya Iyer,6,Reyansh Khan,4,80362,6.9
+4,2024,Madhya Pradesh,223,Madhya Pradesh - 27,Thomas Gupta,6,Imran Thomas,2,63647,7.1
+4,2024,Odisha,299,Odisha - 20,Priya Desai,8,Arjun Sangma,7,94384,7.1
+4,2024,Uttar Pradesh,411,Uttar Pradesh - 14,Elizabeth Naidu,7,Vihaan Lyngdoh,2,106718,7.12
+4,2024,Delhi,534,Delhi - 06,Neha Kumar,2,Aditya Marak,9,72120,7.14
+4,2024,Tamil Nadu,351,Tamil Nadu - 12,Priya Kapoor,7,Pooja Naidu,9,94548,7.16
+4,2024,Rajasthan,334,Rajasthan - 21,Saanvi Nair,8,Anil Sheikh,4,65215,7.27
+4,2024,Gujarat,101,Gujarat - 07,Rajesh Desai,8,Aadhya Kulkarni,2,83938,7.28
+4,2024,Kerala,188,Kerala - 12,Zoya Sheikh,7,Diya Sheikh,2,72250,7.29
+4,2024,Telangana,389,Telangana - 11,Neha Verma,9,Reyansh Verma,3,88159,7.29
+4,2024,Gujarat,109,Gujarat - 15,Arjun Chauhan,6,Aadhya Fernandes,11,85632,7.3
+4,2024,Uttar Pradesh,476,Uttar Pradesh - 79,Farhan Desai,6,Suresh Sharma,9,93789,7.31
+4,2024,West Bengal,512,West Bengal - 30,Ishaan Fernandes,7,Reyansh D'Souza,8,106059,7.37
+4,2024,Assam,32,Assam - 05,Kavita Kapoor,3,Kavita Marak,4,115259,7.38
+4,2024,Madhya Pradesh,201,Madhya Pradesh - 05,Ayesha Das,7,Imran Chauhan,11,64902,7.4
+4,2024,Uttar Pradesh,469,Uttar Pradesh - 72,Meera Naidu,7,Sanjay Thomas,2,51729,7.4
+4,2024,West Bengal,520,West Bengal - 38,Meera Desai,2,Sanjay Chatterjee,8,96591,7.44
+4,2024,Delhi,535,Delhi - 07,Ishaan Malhotra,2,Ishaan Patel,8,98172,7.47
+4,2024,Telangana,387,Telangana - 09,Deepak Chauhan,7,Krishna Chauhan,2,63838,7.53
+4,2024,Kerala,187,Kerala - 11,Pooja Ansari,7,Elizabeth Chauhan,3,115325,7.55
+4,2024,Andhra Pradesh,9,Andhra Pradesh - 09,Arjun Marak,2,Sai Thomas,8,77509,7.56
+4,2024,Telangana,383,Telangana - 05,Vivaan Verma,6,Reyansh Kulkarni,8,80507,7.6
+4,2024,Chhattisgarh,88,Chhattisgarh - 07,Sunita Menon,6,Neha Chauhan,8,65546,7.64
+4,2024,Jharkhand,148,Jharkhand - 14,Diya Singh,8,Farhan Thomas,4,103320,7.65
+4,2024,Tamil Nadu,370,Tamil Nadu - 31,Sunita Mukherjee,2,Kavita Reddy,3,77944,7.65
+4,2024,Bihar,74,Bihar - 33,Krishna Das,6,Radha Pillai,5,70887,7.69
+4,2024,West Bengal,498,West Bengal - 16,Mahesh Rao,6,Zoya Nair,8,96128,7.76
+4,2024,Uttar Pradesh,450,Uttar Pradesh - 53,Deepak Desai,7,Vikram Bhatt,3,102240,7.8
+4,2024,Karnataka,155,Karnataka - 07,Vivaan Bhatt,7,Deepak Iyer,11,88972,7.82
+4,2024,Maharashtra,235,Maharashtra - 10,Ayesha Nair,2,Riya Chauhan,9,79141,7.85
+4,2024,Bihar,67,Bihar - 26,Aditya Iyer,2,Rohan Ansari,2,96371,7.88
+4,2024,Uttar Pradesh,420,Uttar Pradesh - 23,Aadhya Gupta,9,Lakshmi Kulkarni,6,97390,8.0
+4,2024,Bihar,80,Bihar - 39,Priya Ao,6,Ishaan Sharma,3,86633,8.04
+4,2024,Uttar Pradesh,464,Uttar Pradesh - 67,Vihaan Kulkarni,7,Farhan Ao,6,113923,8.08
+4,2024,West Bengal,516,West Bengal - 34,Anil Shah,6,Kavya Yadav,3,76741,8.18
+4,2024,Haryana,126,Haryana - 06,Aditya Yadav,8,Meera Desai,7,77181,8.2
+4,2024,Karnataka,167,Karnataka - 19,Saanvi Thomas,7,Reyansh Ansari,2,70850,8.23
+4,2024,Jharkhand,143,Jharkhand - 09,Thomas Singh,7,Pooja Sheikh,9,57944,8.26
+4,2024,Andhra Pradesh,21,Andhra Pradesh - 21,Rajesh Chauhan,2,Ishaan Sangma,3,83725,8.47
+4,2024,Kerala,194,Kerala - 18,Sai Sangma,2,Lakshmi Yadav,7,81916,8.47
+4,2024,Jharkhand,145,Jharkhand - 11,Aarav D'Souza,2,Mahesh Gupta,6,77155,8.48
+4,2024,Delhi,529,Delhi - 01,Arjun Kapoor,2,Anil Rao,9,80255,8.5
+4,2024,Uttar Pradesh,404,Uttar Pradesh - 07,Reyansh Shah,2,Radha Verma,4,81791,8.74
+4,2024,Bihar,57,Bihar - 16,Suresh Choudhary,7,Priya Das,2,82886,8.76
+4,2024,Maharashtra,269,Maharashtra - 44,Aadhya Malhotra,2,Radha D'Souza,1,100401,8.81
+4,2024,West Bengal,487,West Bengal - 05,Harpreet Desai,9,Vikram Bhatt,2,82147,8.89
+4,2024,Jammu and Kashmir,536,Jammu and Kashmir - 01,Aditya Menon,3,Suresh Sheikh,5,122419,8.94
+4,2024,Odisha,285,Odisha - 06,Vivaan Choudhary,7,Rohan Kapoor,8,102259,9.03
+4,2024,Madhya Pradesh,206,Madhya Pradesh - 10,Ayesha Lyngdoh,2,Ayesha Patel,7,99695,9.08
+4,2024,Gujarat,97,Gujarat - 03,Imran Verma,2,Harpreet Nair,7,83797,9.11
+4,2024,Madhya Pradesh,225,Madhya Pradesh - 29,Reyansh D'Souza,2,Krishna Shah,9,116328,9.15
+4,2024,Rajasthan,326,Rajasthan - 13,Aadhya Bhatt,7,Lakshmi Nair,9,122680,9.17
+4,2024,Uttar Pradesh,437,Uttar Pradesh - 40,Ayesha Khan,2,Ayesha Bhatt,2,95423,9.23
+4,2024,Bihar,58,Bihar - 17,Ishaan Menon,6,Manpreet Chauhan,8,123387,9.25
+4,2024,Punjab,306,Punjab - 06,Manpreet Thomas,7,Aditya Patel,4,134031,9.28
+4,2024,Telangana,394,Telangana - 16,Sunita Ansari,2,Aarav Das,8,123233,9.32
+4,2024,Telangana,385,Telangana - 07,Ramesh Fernandes,8,George Sharma,6,126004,9.39
+4,2024,Maharashtra,256,Maharashtra - 31,Ayesha Patel,7,Pooja Sangma,1,135522,9.46
+4,2024,Karnataka,175,Karnataka - 27,Pooja Menon,2,Ayesha Patel,8,137994,9.53
+4,2024,Rajasthan,317,Rajasthan - 04,Manpreet Chatterjee,2,Lakshmi Marak,1,83979,9.6
+4,2024,Uttar Pradesh,427,Uttar Pradesh - 30,Sunita Nair,2,Radha Sheikh,6,87805,9.66
+4,2024,Maharashtra,272,Maharashtra - 47,Deepak Rao,2,Kavya Naidu,7,68527,9.7
+4,2024,West Bengal,505,West Bengal - 23,Aarav Khan,7,Thomas Kumar,3,80870,9.72
+4,2024,West Bengal,511,West Bengal - 29,Vivaan Bhatt,2,Aarav Marak,8,98531,9.73
+4,2024,Uttar Pradesh,453,Uttar Pradesh - 56,Lakshmi Nair,7,Thomas Desai,7,97742,9.76
+4,2024,Karnataka,176,Karnataka - 28,Radha Rao,7,Vikram Rao,9,104922,9.84
+4,2024,Himachal Pradesh,132,Himachal Pradesh - 02,Suresh Das,2,Vivaan Shah,8,109365,9.87
+4,2024,Gujarat,106,Gujarat - 12,Reyansh Chatterjee,2,Anil Lyngdoh,8,82794,9.89
+4,2024,West Bengal,504,West Bengal - 22,Sai Sheikh,7,Sanjay Mukherjee,1,131705,9.89
+4,2024,Manipur,274,Manipur - 01,Rajesh Nair,2,Meera Verma,9,112414,9.91
+4,2024,West Bengal,517,West Bengal - 35,George Naidu,6,Sunita Choudhary,9,126310,9.91
+4,2024,Kerala,184,Kerala - 08,Gurpreet Fernandes,7,Sanjay Yadav,4,83786,9.93
+4,2024,Kerala,182,Kerala - 06,Vikram Marak,2,Aadhya Khan,8,92361,10.07
+4,2024,Bihar,42,Bihar - 01,Vikram Menon,8,Aadhya Patel,2,102038,10.53
+4,2024,Bihar,47,Bihar - 06,Vihaan Gupta,7,Diya Shah,3,102993,10.61
+4,2024,Gujarat,118,Gujarat - 24,Mary Yadav,6,Neha Desai,2,101532,10.62
+4,2024,Maharashtra,239,Maharashtra - 14,Deepak Naidu,8,Ayesha Chatterjee,3,119836,10.78
+4,2024,Tamil Nadu,363,Tamil Nadu - 24,Sanjay Shah,7,Vikram Reddy,5,104786,10.78
+4,2024,Kerala,195,Kerala - 19,Reyansh Rao,2,Mahesh Ansari,3,135201,10.91
+4,2024,Rajasthan,335,Rajasthan - 22,Sai Kapoor,6,Lakshmi Pillai,10,128140,11.09
+4,2024,Uttar Pradesh,444,Uttar Pradesh - 47,Kavya Singh,1,Kavita Ansari,5,130302,11.21
+4,2024,Maharashtra,252,Maharashtra - 27,Gurpreet Iyer,2,Krishna Fernandes,2,77179,11.32
+4,2024,Uttar Pradesh,416,Uttar Pradesh - 19,Vivaan Pillai,2,Kavya Das,3,121603,11.45
+4,2024,Uttar Pradesh,408,Uttar Pradesh - 11,Ramesh Yadav,2,Kavya Desai,3,109000,11.66
+4,2024,Gujarat,104,Gujarat - 10,Elizabeth Ao,2,Kavita Chatterjee,7,122508,11.72
+4,2024,Uttarakhand,479,Uttarakhand - 02,Zoya Thomas,2,Thomas Desai,9,120103,11.75
+4,2024,Tamil Nadu,362,Tamil Nadu - 23,Kavita Mukherjee,7,Zoya Ansari,9,111357,11.88
+4,2024,Maharashtra,260,Maharashtra - 35,Farhan Kulkarni,2,Manpreet Fernandes,3,101635,11.89
+4,2024,West Bengal,524,West Bengal - 42,Aadhya Ansari,6,Priya Marak,4,161906,11.96
+4,2024,Uttar Pradesh,436,Uttar Pradesh - 39,Imran Nair,2,Neha Kulkarni,9,116831,11.99
+4,2024,Andhra Pradesh,11,Andhra Pradesh - 11,Rajesh Mukherjee,2,Kavita Fernandes,8,105827,12.11
+4,2024,Rajasthan,316,Rajasthan - 03,Neha Sheikh,8,Vikram Pillai,11,134512,12.12
+4,2024,Punjab,303,Punjab - 03,Vihaan Nair,2,Ramesh Desai,9,117193,12.14
+4,2024,Delhi,531,Delhi - 03,Vihaan Malhotra,7,Gurpreet Pillai,10,174188,12.18
+4,2024,Uttar Pradesh,407,Uttar Pradesh - 10,Pooja Joshi,2,Ayesha Thomas,11,143692,12.28
+4,2024,Gujarat,103,Gujarat - 09,Gurpreet Singh,9,Saanvi Ansari,9,195170,12.35
+4,2024,Bihar,70,Bihar - 29,Sai Choudhary,6,Radha Malhotra,4,131747,12.49
+4,2024,Tamil Nadu,359,Tamil Nadu - 20,Kavita Patel,2,Vihaan Khan,4,135363,12.58
+4,2024,Karnataka,150,Karnataka - 02,Ananya Rao,2,Zoya Chauhan,5,179548,12.61
+4,2024,Rajasthan,329,Rajasthan - 16,Kavita D'Souza,6,Vivaan Iyer,8,129792,12.75
+4,2024,Tamil Nadu,369,Tamil Nadu - 30,Mary Chatterjee,2,Priya Mukherjee,1,209539,12.78
+4,2024,Maharashtra,266,Maharashtra - 41,Reyansh Rao,2,Reyansh Khan,9,165664,12.86
+4,2024,Madhya Pradesh,222,Madhya Pradesh - 26,Vikram Naidu,2,Thomas Lyngdoh,7,116250,12.87
+4,2024,Andhra Pradesh,8,Andhra Pradesh - 08,Radha Khan,2,Vihaan Sheikh,8,152878,13.03
+4,2024,Uttar Pradesh,467,Uttar Pradesh - 70,Vihaan Marak,7,Sanjay Sangma,6,138053,13.09
+4,2024,Arunachal Pradesh,27,Arunachal Pradesh - 02,Vikram Joshi,9,Aarav Mukherjee,11,163016,13.14
+4,2024,Gujarat,98,Gujarat - 04,Ramesh Joshi,2,Arjun Ao,6,139892,13.14
+4,2024,Maharashtra,242,Maharashtra - 17,Mary Bhatt,9,Aarav Desai,3,155079,13.2
+4,2024,Assam,41,Assam - 14,Kavya Choudhary,7,Diya Nair,3,146766,13.31
+4,2024,Odisha,280,Odisha - 01,Priya Ao,7,Aditya Rao,11,132886,13.69
+4,2024,Bihar,75,Bihar - 34,Aarav Desai,7,Aadhya Bhatt,7,155354,13.73
+4,2024,West Bengal,508,West Bengal - 26,Sanjay Menon,7,Ananya Gupta,9,126469,13.95
+4,2024,Karnataka,166,Karnataka - 18,Pooja Patel,6,Ramesh Sangma,11,141030,13.96
+4,2024,Bihar,55,Bihar - 14,Saanvi Kulkarni,7,Zoya Thomas,1,142324,13.99
+4,2024,Odisha,291,Odisha - 12,Thomas Ansari,6,Radha Patel,9,164975,14.37
+4,2024,Uttar Pradesh,415,Uttar Pradesh - 18,Rohan Kumar,2,Harpreet Chatterjee,3,144243,14.37
+4,2024,Tripura,397,Tripura - 02,Ananya Singh,9,Suresh Das,1,153675,14.43
+4,2024,West Bengal,494,West Bengal - 12,Diya Sheikh,7,Krishna Marak,10,179055,14.46
+4,2024,West Bengal,519,West Bengal - 37,Kavita Rao,11,Manpreet Khan,3,163761,14.5
+4,2024,Bihar,64,Bihar - 23,Mahesh Singh,2,Diya D'Souza,8,211058,14.75
+4,2024,West Bengal,522,West Bengal - 40,Farhan Shah,7,Arjun D'Souza,5,159775,14.75
+4,2024,Tamil Nadu,356,Tamil Nadu - 17,Suresh Kumar,6,Gurpreet Yadav,9,178179,14.86
+4,2024,Karnataka,171,Karnataka - 23,Sanjay Yadav,7,Sai Chauhan,4,191277,14.95
+4,2024,Tamil Nadu,352,Tamil Nadu - 13,Diya Kumar,6,Aditya Kumar,4,165767,14.97
+4,2024,West Bengal,502,West Bengal - 20,Lakshmi Kapoor,2,Ayesha Chatterjee,8,174520,14.97
+4,2024,West Bengal,484,West Bengal - 02,Manpreet Ansari,6,Zoya Choudhary,8,171089,14.99
+4,2024,Assam,37,Assam - 10,Harpreet Thomas,8,Radha Verma,9,143766,15.04
+4,2024,Madhya Pradesh,207,Madhya Pradesh - 11,Vikram Lyngdoh,2,Ishaan Joshi,8,210201,15.34
+4,2024,Karnataka,163,Karnataka - 15,Sai Singh,2,Mary Khan,7,183426,15.43
+4,2024,Bihar,45,Bihar - 04,Zoya Fernandes,2,Pooja Sangma,5,129592,15.44
+4,2024,Odisha,290,Odisha - 11,Kavya Singh,5,George Desai,4,239340,15.79
+4,2024,Madhya Pradesh,221,Madhya Pradesh - 25,Reyansh Rao,2,Elizabeth Naidu,9,138893,15.98
+4,2024,Rajasthan,333,Rajasthan - 20,Deepak Thomas,7,Riya Kulkarni,1,178555,16.13
+4,2024,Rajasthan,325,Rajasthan - 12,Rohan Singh,7,Meera Iyer,3,205050,16.18
+4,2024,Rajasthan,320,Rajasthan - 07,Manpreet Verma,7,Saanvi Patel,3,212406,16.79
+4,2024,Madhya Pradesh,216,Madhya Pradesh - 20,Zoya Thomas,9,Suresh Kapoor,11,216982,16.87
+4,2024,Tamil Nadu,353,Tamil Nadu - 14,Neha Verma,8,Aadhya Iyer,5,195773,17.39
+4,2024,Maharashtra,270,Maharashtra - 45,Priya Chatterjee,2,Reyansh Gupta,1,261408,18.1
+4,2024,Karnataka,151,Karnataka - 03,Ishaan Ao,7,Sanjay Kumar,9,190586,18.2
+4,2024,Andhra Pradesh,15,Andhra Pradesh - 15,Rajesh Gupta,2,Kavita Reddy,5,280518,18.66
+4,2024,Andhra Pradesh,20,Andhra Pradesh - 20,Mahesh Sangma,6,Ananya Joshi,1,194922,19.58
+4,2024,Uttar Pradesh,424,Uttar Pradesh - 27,Neha Pillai,7,Kavita Shah,4,190654,19.63
+4,2024,Haryana,129,Haryana - 09,Diya Lyngdoh,2,Reyansh Iyer,8,237352,19.76
+4,2024,Maharashtra,271,Maharashtra - 46,Priya Desai,2,Deepak Lyngdoh,3,254379,19.89
+4,2024,Chhattisgarh,82,Chhattisgarh - 01,Ramesh Ansari,7,Sai Sharma,9,238941,19.9
+4,2024,Mizoram,278,Mizoram - 01,Neha Thomas,7,Deepak Kapoor,9,216452,20.07
+4,2024,Tamil Nadu,340,Tamil Nadu - 01,Farhan Menon,7,Rajesh Singh,1,231484,20.08
+4,2024,Uttar Pradesh,475,Uttar Pradesh - 78,Vihaan Malhotra,2,Elizabeth Yadav,3,277857,20.14
+4,2024,Jharkhand,140,Jharkhand - 06,Aarav Kumar,9,Vikram Chauhan,3,240418,20.28
+4,2024,Karnataka,152,Karnataka - 04,Vikram Sheikh,7,Krishna D'Souza,8,195562,20.5
+4,2024,Kerala,193,Kerala - 17,Zoya Nair,6,Elizabeth Shah,9,252126,20.77
+4,2024,Uttar Pradesh,466,Uttar Pradesh - 69,Zoya Pillai,7,Thomas Nair,3,180370,21.25
+4,2024,Uttar Pradesh,412,Uttar Pradesh - 15,Saanvi Choudhary,7,Gurpreet Sheikh,9,231930,21.26
+4,2024,Gujarat,110,Gujarat - 16,Vihaan Mukherjee,2,Mahesh Malhotra,1,164226,21.49
+4,2024,Uttarakhand,481,Uttarakhand - 04,Harpreet Das,7,Kavya Singh,6,348665,22.61
+4,2024,Telangana,384,Telangana - 06,George Menon,7,Pooja Singh,8,329365,23.37
+4,2024,Maharashtra,227,Maharashtra - 02,Mahesh Menon,2,Mahesh Marak,10,295274,23.73
+4,2024,Andhra Pradesh,13,Andhra Pradesh - 13,Manpreet Verma,2,Vikram Naidu,10,218532,24.04
+4,2024,Andhra Pradesh,23,Andhra Pradesh - 23,Thomas Iyer,2,Manpreet Mukherjee,3,198777,25.3
+4,2024,Rajasthan,321,Rajasthan - 08,Kavya Gupta,7,Vihaan Pillai,6,304799,25.67
+4,2024,Maharashtra,268,Maharashtra - 43,Vihaan Das,7,Ayesha Nair,5,257155,26.3

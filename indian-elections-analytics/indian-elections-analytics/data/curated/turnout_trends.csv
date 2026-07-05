@@ -1,0 +1,5 @@
+year,election_name,national_avg_turnout_pct,total_electors,total_votes_polled,Central,East,North,Northeast,South,UT,West
+2009,General Election 2009,66.84,925967756,618979432,67.15,67.29,66.43,68.35,66.35,66.58,67.15
+2014,General Election 2014,66.41,924810068,614003822,66.24,66.98,66.55,66.83,66.26,66.72,65.44
+2019,General Election 2019,66.7,920497846,614213319,66.09,67.11,66.54,65.74,66.78,67.22,66.7
+2024,General Election 2024,66.4,919982591,610003366,66.35,67.79,66.6,64.54,65.63,67.52,65.6

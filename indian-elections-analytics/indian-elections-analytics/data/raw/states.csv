@@ -1,0 +1,37 @@
+state_id,state_name,region,seats
+1,Andhra Pradesh,South,25
+2,Arunachal Pradesh,Northeast,2
+3,Assam,Northeast,14
+4,Bihar,East,40
+5,Chhattisgarh,Central,11
+6,Goa,West,2
+7,Gujarat,West,26
+8,Haryana,North,10
+9,Himachal Pradesh,North,4
+10,Jharkhand,East,14
+11,Karnataka,South,28
+12,Kerala,South,20
+13,Madhya Pradesh,Central,29
+14,Maharashtra,West,48
+15,Manipur,Northeast,2
+16,Meghalaya,Northeast,2
+17,Mizoram,Northeast,1
+18,Nagaland,Northeast,1
+19,Odisha,East,21
+20,Punjab,North,13
+21,Rajasthan,North,25
+22,Sikkim,Northeast,1
+23,Tamil Nadu,South,39
+24,Telangana,South,17
+25,Tripura,Northeast,2
+26,Uttar Pradesh,North,80
+27,Uttarakhand,North,5
+28,West Bengal,East,42
+29,Andaman and Nicobar Islands,UT,1
+30,Chandigarh,UT,1
+31,Dadra and Nagar Haveli and Daman and Diu,UT,2
+32,Delhi,UT,7
+33,Jammu and Kashmir,UT,5
+34,Ladakh,UT,1
+35,Lakshadweep,UT,1
+36,Puducherry,UT,1

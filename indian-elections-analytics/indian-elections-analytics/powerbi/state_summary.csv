@@ -1,0 +1,145 @@
+year,election_name,state_id,state_name,region,avg_turnout_pct,total_electors,total_votes_polled,constituencies_declared,leading_party,leading_party_seats
+2009,General Election 2009,29,Andaman and Nicobar Islands,UT,76.5,1348627,1031699,1,Swaraj Nirman Party,1
+2009,General Election 2009,1,Andhra Pradesh,South,68.52,43363611,29785797,25,Bharat Development Alliance,6
+2009,General Election 2009,2,Arunachal Pradesh,Northeast,60.15,4291483,2583331,2,Loktantrik Ekta Party,2
+2009,General Election 2009,3,Assam,Northeast,69.06,25544341,17563891,14,Bahujan Mukti Morcha,3
+2009,General Election 2009,4,Bihar,East,66.13,70031318,46322582,40,Bharat Development Alliance,12
+2009,General Election 2009,30,Chandigarh,UT,77.5,1868385,1447998,1,Bharat Development Alliance,1
+2009,General Election 2009,5,Chhattisgarh,Central,65.88,17456282,11605695,11,Loktantrik Ekta Party,4
+2009,General Election 2009,31,Dadra and Nagar Haveli and Daman and Diu,UT,67.2,3717689,2483244,2,Bharat Development Alliance,1
+2009,General Election 2009,32,Delhi,UT,64.0,12852570,8234402,7,Bharat Development Alliance,3
+2009,General Election 2009,6,Goa,West,59.7,3295448,1942547,2,Bharat Development Alliance,1
+2009,General Election 2009,7,Gujarat,West,68.13,44813491,30511915,26,Bharat Development Alliance,8
+2009,General Election 2009,8,Haryana,North,66.81,17281679,11562286,10,Bharat Development Alliance,4
+2009,General Election 2009,9,Himachal Pradesh,North,64.5,7634695,4889366,4,Loktantrik Ekta Party,3
+2009,General Election 2009,33,Jammu and Kashmir,UT,64.8,8362416,5388563,5,Communist Workers Front,2
+2009,General Election 2009,10,Jharkhand,East,69.33,22377677,15592828,14,Swaraj Nirman Party,8
+2009,General Election 2009,11,Karnataka,South,66.41,45585165,30281718,28,Bharat Development Alliance,7
+2009,General Election 2009,12,Kerala,South,63.3,31864925,20197323,20,Bharat Development Alliance,7
+2009,General Election 2009,34,Ladakh,UT,73.0,1314411,959520,1,National Progress Congress,1
+2009,General Election 2009,35,Lakshadweep,UT,58.5,1272279,744283,1,Swaraj Nirman Party,1
+2009,General Election 2009,13,Madhya Pradesh,Central,67.63,47483707,32048338,29,Bharat Development Alliance,11
+2009,General Election 2009,14,Maharashtra,West,66.94,81264185,54368317,48,Swaraj Nirman Party,13
+2009,General Election 2009,15,Manipur,Northeast,71.0,3222719,2262662,2,Bharat Development Alliance,2
+2009,General Election 2009,16,Meghalaya,Northeast,62.3,2920878,1814784,2,Bahujan Mukti Morcha,1
+2009,General Election 2009,17,Mizoram,Northeast,71.6,1258953,901410,1,Swaraj Nirman Party,1
+2009,General Election 2009,18,Nagaland,Northeast,73.7,2061818,1519559,1,Communist Workers Front,1
+2009,General Election 2009,19,Odisha,East,65.51,36688291,24060222,21,Swaraj Nirman Party,7
+2009,General Election 2009,36,Puducherry,UT,73.2,1250156,915114,1,Samyukta Kisan Morcha,1
+2009,General Election 2009,20,Punjab,North,66.62,23800427,15853980,13,Swaraj Nirman Party,4
+2009,General Election 2009,21,Rajasthan,North,63.31,41503420,26252683,25,Loktantrik Ekta Party,9
+2009,General Election 2009,22,Sikkim,Northeast,67.4,1302416,877828,1,Bharat Development Alliance,1
+2009,General Election 2009,23,Tamil Nadu,South,66.87,69203371,46253316,39,Bharat Development Alliance,13
+2009,General Election 2009,24,Telangana,South,65.45,27872493,18150792,17,Loktantrik Ekta Party,6
+2009,General Election 2009,25,Tripura,Northeast,71.2,2777813,1967300,2,Swaraj Nirman Party,2
+2009,General Election 2009,26,Uttar Pradesh,North,67.4,137958102,93128818,80,Bharat Development Alliance,22
+2009,General Election 2009,27,Uttarakhand,North,66.84,8872327,5927598,5,Bahujan Mukti Morcha,1
+2009,General Election 2009,28,West Bengal,East,68.6,72250188,49547723,42,Swaraj Nirman Party,11
+2014,General Election 2014,29,Andaman and Nicobar Islands,UT,57.5,1664400,957030,1,Swaraj Nirman Party,1
+2014,General Election 2014,1,Andhra Pradesh,South,65.96,42160355,27738748,25,Swaraj Nirman Party,8
+2014,General Election 2014,2,Arunachal Pradesh,Northeast,66.3,3634787,2470626,2,Bharat Development Alliance,2
+2014,General Election 2014,3,Assam,Northeast,66.73,25658937,17038590,14,Bharat Development Alliance,6
+2014,General Election 2014,4,Bihar,East,66.67,68560250,45658564,40,Swaraj Nirman Party,18
+2014,General Election 2014,30,Chandigarh,UT,66.6,2065793,1375818,1,Swaraj Nirman Party,1
+2014,General Election 2014,5,Chhattisgarh,Central,66.64,18144094,12233979,11,Swaraj Nirman Party,4
+2014,General Election 2014,31,Dadra and Nagar Haveli and Daman and Diu,UT,68.15,4116775,2815999,2,Loktantrik Ekta Party,1
+2014,General Election 2014,32,Delhi,UT,68.2,11803281,8026115,7,Swaraj Nirman Party,3
+2014,General Election 2014,6,Goa,West,69.3,3427079,2363378,2,People's Justice Party,1
+2014,General Election 2014,7,Gujarat,West,65.76,43878458,28885979,26,Bahujan Mukti Morcha,6
+2014,General Election 2014,8,Haryana,North,67.27,17093946,11515107,10,Swaraj Nirman Party,4
+2014,General Election 2014,9,Himachal Pradesh,North,68.72,5898349,4085759,4,Bharat Development Alliance,1
+2014,General Election 2014,33,Jammu and Kashmir,UT,67.52,6993775,4733050,5,Bahujan Mukti Morcha,2
+2014,General Election 2014,10,Jharkhand,East,63.96,24969643,16029605,14,Bahujan Mukti Morcha,4
+2014,General Election 2014,11,Karnataka,South,65.08,49287285,32100673,28,Bharat Development Alliance,9
+2014,General Election 2014,12,Kerala,South,66.32,32907182,21639893,20,Swaraj Nirman Party,7
+2014,General Election 2014,34,Ladakh,UT,57.5,1565628,900236,1,Bharat Development Alliance,1
+2014,General Election 2014,35,Lakshadweep,UT,77.1,1986959,1531945,1,Swaraj Nirman Party,1
+2014,General Election 2014,13,Madhya Pradesh,Central,66.1,50196203,33106328,29,Bharat Development Alliance,8
+2014,General Election 2014,14,Maharashtra,West,65.1,79183224,51556959,48,Bharat Development Alliance,12
+2014,General Election 2014,15,Manipur,Northeast,70.15,3415838,2372691,2,Loktantrik Ekta Party,1
+2014,General Election 2014,16,Meghalaya,Northeast,68.8,3453451,2367208,2,Bharat Development Alliance,1
+2014,General Election 2014,17,Mizoram,Northeast,69.9,1388006,970216,1,Loktantrik Ekta Party,1
+2014,General Election 2014,18,Nagaland,Northeast,60.6,1448974,878078,1,Bahujan Mukti Morcha,1
+2014,General Election 2014,19,Odisha,East,69.42,34925409,24201494,21,Bharat Development Alliance,9
+2014,General Election 2014,36,Puducherry,UT,57.7,1271438,733619,1,Swaraj Nirman Party,1
+2014,General Election 2014,20,Punjab,North,65.78,22513423,14923772,13,Bahujan Mukti Morcha,4
+2014,General Election 2014,21,Rajasthan,North,65.6,45951684,30066349,25,Swaraj Nirman Party,9
+2014,General Election 2014,22,Sikkim,Northeast,58.0,1284004,744722,1,Communist Workers Front,1
+2014,General Election 2014,23,Tamil Nadu,South,67.45,64062411,43033043,39,Swaraj Nirman Party,14
+2014,General Election 2014,24,Telangana,South,65.83,27714915,18344409,17,Loktantrik Ekta Party,5
+2014,General Election 2014,25,Tripura,Northeast,68.75,3182662,2158514,2,Bharat Development Alliance,1
+2014,General Election 2014,26,Uttar Pradesh,North,66.84,139893150,93457778,80,Swaraj Nirman Party,34
+2014,General Election 2014,27,Uttarakhand,North,65.42,8577668,5664064,5,Bharat Development Alliance,3
+2014,General Election 2014,28,West Bengal,East,67.06,70530632,47323484,42,Swaraj Nirman Party,13
+2019,General Election 2019,29,Andaman and Nicobar Islands,UT,72.1,1796894,1295560,1,Bharat Development Alliance,1
+2019,General Election 2019,1,Andhra Pradesh,South,67.2,44535756,29837601,25,Swaraj Nirman Party,7
+2019,General Election 2019,2,Arunachal Pradesh,Northeast,73.4,3943824,2881362,2,Communist Workers Front,1
+2019,General Election 2019,3,Assam,Northeast,65.04,25009426,16343242,14,Bahujan Mukti Morcha,3
+2019,General Election 2019,4,Bihar,East,68.13,66643657,45479474,40,Bharat Development Alliance,9
+2019,General Election 2019,30,Chandigarh,UT,73.1,1616036,1181322,1,Bharat Development Alliance,1
+2019,General Election 2019,5,Chhattisgarh,Central,65.18,20361264,13320919,11,Bharat Development Alliance,3
+2019,General Election 2019,31,Dadra and Nagar Haveli and Daman and Diu,UT,62.95,3022080,1879831,2,Bharat Development Alliance,1
+2019,General Election 2019,32,Delhi,UT,67.57,12172748,8282880,7,Bharat Development Alliance,3
+2019,General Election 2019,6,Goa,West,68.05,3146453,2136621,2,Bharat Development Alliance,1
+2019,General Election 2019,7,Gujarat,West,67.17,46123409,30930177,26,Bharat Development Alliance,9
+2019,General Election 2019,8,Haryana,North,65.16,14852876,9690241,10,Loktantrik Ekta Party,5
+2019,General Election 2019,9,Himachal Pradesh,North,64.47,7173934,4572095,4,Bahujan Mukti Morcha,1
+2019,General Election 2019,33,Jammu and Kashmir,UT,65.8,7881698,5286693,5,Bharat Development Alliance,2
+2019,General Election 2019,10,Jharkhand,East,65.51,23438185,15358538,14,Loktantrik Ekta Party,5
+2019,General Election 2019,11,Karnataka,South,67.39,47194880,31738987,28,Swaraj Nirman Party,9
+2019,General Election 2019,12,Kerala,South,66.24,34279047,22721321,20,Bahujan Mukti Morcha,5
+2019,General Election 2019,34,Ladakh,UT,72.9,1651430,1203892,1,Bharat Development Alliance,1
+2019,General Election 2019,35,Lakshadweep,UT,70.5,1575961,1111052,1,Bharat Development Alliance,1
+2019,General Election 2019,13,Madhya Pradesh,Central,66.43,48413805,32184390,29,Swaraj Nirman Party,9
+2019,General Election 2019,14,Maharashtra,West,66.39,81026648,53845250,48,Swaraj Nirman Party,14
+2019,General Election 2019,15,Manipur,Northeast,69.55,3497579,2447166,2,Communist Workers Front,1
+2019,General Election 2019,16,Meghalaya,Northeast,62.0,3187630,1976111,2,Bharat Development Alliance,1
+2019,General Election 2019,17,Mizoram,Northeast,70.5,1441193,1016041,1,Swaraj Nirman Party,1
+2019,General Election 2019,18,Nagaland,Northeast,61.0,2193155,1337824,1,Loktantrik Ekta Party,1
+2019,General Election 2019,19,Odisha,East,65.42,34512712,22485418,21,Bharat Development Alliance,6
+2019,General Election 2019,36,Puducherry,UT,60.6,1373238,832182,1,Swaraj Nirman Party,1
+2019,General Election 2019,20,Punjab,North,64.97,22411832,14604564,13,Swaraj Nirman Party,5
+2019,General Election 2019,21,Rajasthan,North,66.74,39667847,26537043,25,Swaraj Nirman Party,9
+2019,General Election 2019,22,Sikkim,Northeast,60.8,1732766,1053521,1,People's Justice Party,1
+2019,General Election 2019,23,Tamil Nadu,South,66.53,64538531,42705192,39,Bharat Development Alliance,13
+2019,General Election 2019,24,Telangana,South,66.37,28313874,18879317,17,Bharat Development Alliance,6
+2019,General Election 2019,25,Tripura,Northeast,65.4,2854590,1903937,2,Loktantrik Ekta Party,1
+2019,General Election 2019,26,Uttar Pradesh,North,67.24,136176481,91762396,80,Bharat Development Alliance,23
+2019,General Election 2019,27,Uttarakhand,North,62.88,8939676,5635207,5,Swaraj Nirman Party,3
+2019,General Election 2019,28,West Bengal,East,67.53,73796731,49755952,42,Swaraj Nirman Party,13
+2024,General Election 2024,29,Andaman and Nicobar Islands,UT,69.9,1937965,1354637,1,Swaraj Nirman Party,1
+2024,General Election 2024,1,Andhra Pradesh,South,64.11,43047793,27682483,25,Bharat Development Alliance,11
+2024,General Election 2024,2,Arunachal Pradesh,Northeast,60.6,3537702,2142706,2,Bahujan Mukti Morcha,1
+2024,General Election 2024,3,Assam,Northeast,64.46,23591193,15134009,14,Swaraj Nirman Party,6
+2024,General Election 2024,4,Bihar,East,67.99,68789658,46760460,40,Swaraj Nirman Party,13
+2024,General Election 2024,30,Chandigarh,UT,71.4,1843179,1316029,1,Bharat Development Alliance,1
+2024,General Election 2024,5,Chhattisgarh,Central,70.66,17451812,12345227,11,Swaraj Nirman Party,3
+2024,General Election 2024,31,Dadra and Nagar Haveli and Daman and Diu,UT,58.05,3080053,1802192,2,Loktantrik Ekta Party,1
+2024,General Election 2024,32,Delhi,UT,67.13,11122210,7412591,7,Bharat Development Alliance,5
+2024,General Election 2024,6,Goa,West,72.5,2799457,2035939,2,Loktantrik Ekta Party,1
+2024,General Election 2024,7,Gujarat,West,65.0,43783480,28279222,26,Bharat Development Alliance,9
+2024,General Election 2024,8,Haryana,North,67.34,17557318,11784004,10,Bharat Development Alliance,5
+2024,General Election 2024,9,Himachal Pradesh,North,64.78,6159702,3942907,4,Bharat Development Alliance,3
+2024,General Election 2024,33,Jammu and Kashmir,UT,70.78,8265543,5812877,5,Bharat Development Alliance,3
+2024,General Election 2024,10,Jharkhand,East,65.73,23914206,15750084,14,Loktantrik Ekta Party,4
+2024,General Election 2024,11,Karnataka,South,67.27,45239644,30413161,28,Swaraj Nirman Party,9
+2024,General Election 2024,12,Kerala,South,64.16,34595715,22123439,20,Bharat Development Alliance,8
+2024,General Election 2024,34,Ladakh,UT,60.1,2011232,1208750,1,National Progress Congress,1
+2024,General Election 2024,35,Lakshadweep,UT,67.9,1591224,1080441,1,People's Justice Party,1
+2024,General Election 2024,13,Madhya Pradesh,Central,64.71,49281849,31724716,29,Bharat Development Alliance,8
+2024,General Election 2024,14,Maharashtra,West,65.63,80773778,52942596,48,Bharat Development Alliance,18
+2024,General Election 2024,15,Manipur,Northeast,61.65,3847672,2373080,2,Bahujan Mukti Morcha,1
+2024,General Election 2024,16,Meghalaya,Northeast,69.95,3600482,2488176,2,Communist Workers Front,1
+2024,General Election 2024,17,Mizoram,Northeast,57.7,1868799,1078297,1,Swaraj Nirman Party,1
+2024,General Election 2024,18,Nagaland,Northeast,74.2,1979222,1468582,1,Bahujan Mukti Morcha,1
+2024,General Election 2024,19,Odisha,East,70.01,36212937,25388220,21,Bahujan Mukti Morcha,5
+2024,General Election 2024,36,Puducherry,UT,73.6,1922686,1415096,1,Communist Workers Front,1
+2024,General Election 2024,20,Punjab,North,63.5,23523956,14828094,13,Bharat Development Alliance,4
+2024,General Election 2024,21,Rajasthan,North,65.7,42731168,28008222,25,Swaraj Nirman Party,11
+2024,General Election 2024,22,Sikkim,Northeast,60.3,2196355,1324402,1,Loktantrik Ekta Party,1
+2024,General Election 2024,23,Tamil Nadu,South,66.52,62298443,41566634,39,Swaraj Nirman Party,11
+2024,General Election 2024,24,Telangana,South,64.84,28989608,18688808,17,Swaraj Nirman Party,6
+2024,General Election 2024,25,Tripura,Northeast,67.15,3563356,2396381,2,Bahujan Mukti Morcha,1
+2024,General Election 2024,26,Uttar Pradesh,North,67.46,138606878,93511692,80,Swaraj Nirman Party,28
+2024,General Election 2024,27,Uttarakhand,North,65.28,8811634,5762024,5,Bharat Development Alliance,2
+2024,General Election 2024,28,West Bengal,East,67.19,69454682,46657188,42,Swaraj Nirman Party,17

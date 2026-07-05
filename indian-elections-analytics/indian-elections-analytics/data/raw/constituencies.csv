@@ -1,0 +1,544 @@
+constituency_id,constituency_name,state_id,reserved_category,area_type
+1,Andhra Pradesh - 01,1,General,Urban
+2,Andhra Pradesh - 02,1,General,Urban
+3,Andhra Pradesh - 03,1,General,Rural
+4,Andhra Pradesh - 04,1,General,Rural
+5,Andhra Pradesh - 05,1,General,Rural
+6,Andhra Pradesh - 06,1,General,Urban
+7,Andhra Pradesh - 07,1,General,Semi-Urban
+8,Andhra Pradesh - 08,1,General,Urban
+9,Andhra Pradesh - 09,1,General,Semi-Urban
+10,Andhra Pradesh - 10,1,General,Rural
+11,Andhra Pradesh - 11,1,ST,Urban
+12,Andhra Pradesh - 12,1,SC,Urban
+13,Andhra Pradesh - 13,1,General,Urban
+14,Andhra Pradesh - 14,1,General,Semi-Urban
+15,Andhra Pradesh - 15,1,General,Rural
+16,Andhra Pradesh - 16,1,General,Rural
+17,Andhra Pradesh - 17,1,General,Urban
+18,Andhra Pradesh - 18,1,General,Urban
+19,Andhra Pradesh - 19,1,General,Rural
+20,Andhra Pradesh - 20,1,General,Rural
+21,Andhra Pradesh - 21,1,General,Urban
+22,Andhra Pradesh - 22,1,SC,Rural
+23,Andhra Pradesh - 23,1,General,Rural
+24,Andhra Pradesh - 24,1,General,Semi-Urban
+25,Andhra Pradesh - 25,1,General,Urban
+26,Arunachal Pradesh - 01,2,ST,Urban
+27,Arunachal Pradesh - 02,2,General,Semi-Urban
+28,Assam - 01,3,General,Rural
+29,Assam - 02,3,General,Rural
+30,Assam - 03,3,SC,Rural
+31,Assam - 04,3,SC,Rural
+32,Assam - 05,3,General,Rural
+33,Assam - 06,3,General,Rural
+34,Assam - 07,3,SC,Semi-Urban
+35,Assam - 08,3,General,Rural
+36,Assam - 09,3,General,Rural
+37,Assam - 10,3,General,Semi-Urban
+38,Assam - 11,3,SC,Urban
+39,Assam - 12,3,General,Rural
+40,Assam - 13,3,General,Rural
+41,Assam - 14,3,General,Urban
+42,Bihar - 01,4,General,Semi-Urban
+43,Bihar - 02,4,General,Urban
+44,Bihar - 03,4,General,Semi-Urban
+45,Bihar - 04,4,General,Rural
+46,Bihar - 05,4,General,Semi-Urban
+47,Bihar - 06,4,SC,Semi-Urban
+48,Bihar - 07,4,General,Rural
+49,Bihar - 08,4,General,Semi-Urban
+50,Bihar - 09,4,ST,Urban
+51,Bihar - 10,4,General,Urban
+52,Bihar - 11,4,General,Rural
+53,Bihar - 12,4,General,Urban
+54,Bihar - 13,4,General,Rural
+55,Bihar - 14,4,General,Rural
+56,Bihar - 15,4,ST,Rural
+57,Bihar - 16,4,General,Rural
+58,Bihar - 17,4,General,Urban
+59,Bihar - 18,4,SC,Semi-Urban
+60,Bihar - 19,4,SC,Semi-Urban
+61,Bihar - 20,4,General,Rural
+62,Bihar - 21,4,General,Rural
+63,Bihar - 22,4,General,Urban
+64,Bihar - 23,4,General,Urban
+65,Bihar - 24,4,General,Urban
+66,Bihar - 25,4,General,Urban
+67,Bihar - 26,4,General,Rural
+68,Bihar - 27,4,General,Semi-Urban
+69,Bihar - 28,4,General,Urban
+70,Bihar - 29,4,General,Rural
+71,Bihar - 30,4,General,Urban
+72,Bihar - 31,4,SC,Semi-Urban
+73,Bihar - 32,4,General,Rural
+74,Bihar - 33,4,General,Urban
+75,Bihar - 34,4,General,Urban
+76,Bihar - 35,4,SC,Urban
+77,Bihar - 36,4,General,Semi-Urban
+78,Bihar - 37,4,General,Urban
+79,Bihar - 38,4,General,Urban
+80,Bihar - 39,4,General,Semi-Urban
+81,Bihar - 40,4,SC,Rural
+82,Chhattisgarh - 01,5,General,Rural
+83,Chhattisgarh - 02,5,General,Semi-Urban
+84,Chhattisgarh - 03,5,General,Semi-Urban
+85,Chhattisgarh - 04,5,General,Urban
+86,Chhattisgarh - 05,5,SC,Semi-Urban
+87,Chhattisgarh - 06,5,SC,Semi-Urban
+88,Chhattisgarh - 07,5,SC,Rural
+89,Chhattisgarh - 08,5,General,Rural
+90,Chhattisgarh - 09,5,General,Urban
+91,Chhattisgarh - 10,5,General,Urban
+92,Chhattisgarh - 11,5,General,Rural
+93,Goa - 01,6,ST,Rural
+94,Goa - 02,6,ST,Semi-Urban
+95,Gujarat - 01,7,ST,Rural
+96,Gujarat - 02,7,General,Urban
+97,Gujarat - 03,7,General,Urban
+98,Gujarat - 04,7,General,Semi-Urban
+99,Gujarat - 05,7,SC,Rural
+100,Gujarat - 06,7,General,Semi-Urban
+101,Gujarat - 07,7,General,Rural
+102,Gujarat - 08,7,ST,Semi-Urban
+103,Gujarat - 09,7,SC,Rural
+104,Gujarat - 10,7,General,Semi-Urban
+105,Gujarat - 11,7,General,Semi-Urban
+106,Gujarat - 12,7,ST,Rural
+107,Gujarat - 13,7,General,Semi-Urban
+108,Gujarat - 14,7,General,Urban
+109,Gujarat - 15,7,General,Urban
+110,Gujarat - 16,7,ST,Semi-Urban
+111,Gujarat - 17,7,General,Semi-Urban
+112,Gujarat - 18,7,ST,Rural
+113,Gujarat - 19,7,General,Rural
+114,Gujarat - 20,7,General,Urban
+115,Gujarat - 21,7,ST,Rural
+116,Gujarat - 22,7,General,Semi-Urban
+117,Gujarat - 23,7,General,Semi-Urban
+118,Gujarat - 24,7,SC,Urban
+119,Gujarat - 25,7,General,Urban
+120,Gujarat - 26,7,General,Rural
+121,Haryana - 01,8,General,Rural
+122,Haryana - 02,8,General,Semi-Urban
+123,Haryana - 03,8,General,Rural
+124,Haryana - 04,8,General,Semi-Urban
+125,Haryana - 05,8,General,Semi-Urban
+126,Haryana - 06,8,General,Rural
+127,Haryana - 07,8,General,Urban
+128,Haryana - 08,8,General,Urban
+129,Haryana - 09,8,General,Semi-Urban
+130,Haryana - 10,8,General,Rural
+131,Himachal Pradesh - 01,9,General,Rural
+132,Himachal Pradesh - 02,9,General,Rural
+133,Himachal Pradesh - 03,9,General,Semi-Urban
+134,Himachal Pradesh - 04,9,General,Rural
+135,Jharkhand - 01,10,General,Urban
+136,Jharkhand - 02,10,SC,Rural
+137,Jharkhand - 03,10,General,Semi-Urban
+138,Jharkhand - 04,10,ST,Rural
+139,Jharkhand - 05,10,General,Rural
+140,Jharkhand - 06,10,General,Rural
+141,Jharkhand - 07,10,General,Rural
+142,Jharkhand - 08,10,General,Semi-Urban
+143,Jharkhand - 09,10,General,Semi-Urban
+144,Jharkhand - 10,10,ST,Urban
+145,Jharkhand - 11,10,General,Semi-Urban
+146,Jharkhand - 12,10,SC,Urban
+147,Jharkhand - 13,10,General,Rural
+148,Jharkhand - 14,10,General,Urban
+149,Karnataka - 01,11,General,Rural
+150,Karnataka - 02,11,SC,Semi-Urban
+151,Karnataka - 03,11,General,Rural
+152,Karnataka - 04,11,General,Urban
+153,Karnataka - 05,11,SC,Semi-Urban
+154,Karnataka - 06,11,General,Semi-Urban
+155,Karnataka - 07,11,General,Rural
+156,Karnataka - 08,11,ST,Semi-Urban
+157,Karnataka - 09,11,General,Rural
+158,Karnataka - 10,11,General,Rural
+159,Karnataka - 11,11,General,Rural
+160,Karnataka - 12,11,General,Urban
+161,Karnataka - 13,11,General,Rural
+162,Karnataka - 14,11,General,Rural
+163,Karnataka - 15,11,General,Rural
+164,Karnataka - 16,11,General,Semi-Urban
+165,Karnataka - 17,11,SC,Semi-Urban
+166,Karnataka - 18,11,General,Urban
+167,Karnataka - 19,11,General,Semi-Urban
+168,Karnataka - 20,11,General,Urban
+169,Karnataka - 21,11,General,Semi-Urban
+170,Karnataka - 22,11,SC,Urban
+171,Karnataka - 23,11,General,Semi-Urban
+172,Karnataka - 24,11,General,Rural
+173,Karnataka - 25,11,General,Urban
+174,Karnataka - 26,11,General,Rural
+175,Karnataka - 27,11,General,Semi-Urban
+176,Karnataka - 28,11,General,Semi-Urban
+177,Kerala - 01,12,General,Semi-Urban
+178,Kerala - 02,12,General,Semi-Urban
+179,Kerala - 03,12,General,Rural
+180,Kerala - 04,12,General,Semi-Urban
+181,Kerala - 05,12,General,Urban
+182,Kerala - 06,12,General,Urban
+183,Kerala - 07,12,General,Urban
+184,Kerala - 08,12,General,Urban
+185,Kerala - 09,12,General,Rural
+186,Kerala - 10,12,SC,Urban
+187,Kerala - 11,12,General,Urban
+188,Kerala - 12,12,General,Urban
+189,Kerala - 13,12,General,Urban
+190,Kerala - 14,12,General,Rural
+191,Kerala - 15,12,General,Rural
+192,Kerala - 16,12,ST,Urban
+193,Kerala - 17,12,SC,Rural
+194,Kerala - 18,12,General,Semi-Urban
+195,Kerala - 19,12,General,Rural
+196,Kerala - 20,12,General,Semi-Urban
+197,Madhya Pradesh - 01,13,General,Semi-Urban
+198,Madhya Pradesh - 02,13,General,Rural
+199,Madhya Pradesh - 03,13,General,Rural
+200,Madhya Pradesh - 04,13,General,Urban
+201,Madhya Pradesh - 05,13,General,Rural
+202,Madhya Pradesh - 06,13,General,Urban
+203,Madhya Pradesh - 07,13,General,Semi-Urban
+204,Madhya Pradesh - 08,13,SC,Rural
+205,Madhya Pradesh - 09,13,General,Urban
+206,Madhya Pradesh - 10,13,General,Rural
+207,Madhya Pradesh - 11,13,General,Rural
+208,Madhya Pradesh - 12,13,General,Semi-Urban
+209,Madhya Pradesh - 13,13,ST,Rural
+210,Madhya Pradesh - 14,13,General,Semi-Urban
+211,Madhya Pradesh - 15,13,General,Rural
+212,Madhya Pradesh - 16,13,General,Rural
+213,Madhya Pradesh - 17,13,General,Rural
+214,Madhya Pradesh - 18,13,General,Rural
+215,Madhya Pradesh - 19,13,General,Urban
+216,Madhya Pradesh - 20,13,General,Rural
+217,Madhya Pradesh - 21,13,General,Urban
+218,Madhya Pradesh - 22,13,General,Urban
+219,Madhya Pradesh - 23,13,General,Rural
+220,Madhya Pradesh - 24,13,SC,Rural
+221,Madhya Pradesh - 25,13,General,Semi-Urban
+222,Madhya Pradesh - 26,13,General,Rural
+223,Madhya Pradesh - 27,13,ST,Urban
+224,Madhya Pradesh - 28,13,General,Rural
+225,Madhya Pradesh - 29,13,General,Semi-Urban
+226,Maharashtra - 01,14,SC,Rural
+227,Maharashtra - 02,14,General,Semi-Urban
+228,Maharashtra - 03,14,General,Rural
+229,Maharashtra - 04,14,General,Semi-Urban
+230,Maharashtra - 05,14,SC,Semi-Urban
+231,Maharashtra - 06,14,General,Semi-Urban
+232,Maharashtra - 07,14,General,Rural
+233,Maharashtra - 08,14,General,Urban
+234,Maharashtra - 09,14,General,Rural
+235,Maharashtra - 10,14,General,Semi-Urban
+236,Maharashtra - 11,14,General,Rural
+237,Maharashtra - 12,14,General,Rural
+238,Maharashtra - 13,14,General,Urban
+239,Maharashtra - 14,14,SC,Rural
+240,Maharashtra - 15,14,General,Rural
+241,Maharashtra - 16,14,General,Urban
+242,Maharashtra - 17,14,General,Urban
+243,Maharashtra - 18,14,General,Urban
+244,Maharashtra - 19,14,General,Urban
+245,Maharashtra - 20,14,General,Semi-Urban
+246,Maharashtra - 21,14,General,Rural
+247,Maharashtra - 22,14,General,Rural
+248,Maharashtra - 23,14,SC,Rural
+249,Maharashtra - 24,14,General,Urban
+250,Maharashtra - 25,14,General,Urban
+251,Maharashtra - 26,14,General,Rural
+252,Maharashtra - 27,14,General,Urban
+253,Maharashtra - 28,14,General,Urban
+254,Maharashtra - 29,14,General,Rural
+255,Maharashtra - 30,14,General,Urban
+256,Maharashtra - 31,14,General,Rural
+257,Maharashtra - 32,14,General,Urban
+258,Maharashtra - 33,14,SC,Urban
+259,Maharashtra - 34,14,ST,Semi-Urban
+260,Maharashtra - 35,14,General,Rural
+261,Maharashtra - 36,14,SC,Semi-Urban
+262,Maharashtra - 37,14,General,Urban
+263,Maharashtra - 38,14,General,Semi-Urban
+264,Maharashtra - 39,14,General,Rural
+265,Maharashtra - 40,14,General,Rural
+266,Maharashtra - 41,14,ST,Urban
+267,Maharashtra - 42,14,SC,Rural
+268,Maharashtra - 43,14,SC,Rural
+269,Maharashtra - 44,14,General,Semi-Urban
+270,Maharashtra - 45,14,General,Urban
+271,Maharashtra - 46,14,General,Rural
+272,Maharashtra - 47,14,General,Rural
+273,Maharashtra - 48,14,General,Rural
+274,Manipur - 01,15,General,Semi-Urban
+275,Manipur - 02,15,General,Semi-Urban
+276,Meghalaya - 01,16,SC,Urban
+277,Meghalaya - 02,16,ST,Rural
+278,Mizoram - 01,17,ST,Urban
+279,Nagaland - 01,18,General,Rural
+280,Odisha - 01,19,ST,Rural
+281,Odisha - 02,19,General,Rural
+282,Odisha - 03,19,General,Urban
+283,Odisha - 04,19,General,Semi-Urban
+284,Odisha - 05,19,General,Semi-Urban
+285,Odisha - 06,19,General,Urban
+286,Odisha - 07,19,General,Urban
+287,Odisha - 08,19,General,Semi-Urban
+288,Odisha - 09,19,SC,Semi-Urban
+289,Odisha - 10,19,General,Semi-Urban
+290,Odisha - 11,19,ST,Rural
+291,Odisha - 12,19,General,Urban
+292,Odisha - 13,19,General,Rural
+293,Odisha - 14,19,SC,Rural
+294,Odisha - 15,19,General,Urban
+295,Odisha - 16,19,ST,Urban
+296,Odisha - 17,19,General,Rural
+297,Odisha - 18,19,General,Rural
+298,Odisha - 19,19,ST,Urban
+299,Odisha - 20,19,General,Rural
+300,Odisha - 21,19,General,Rural
+301,Punjab - 01,20,General,Urban
+302,Punjab - 02,20,General,Semi-Urban
+303,Punjab - 03,20,General,Urban
+304,Punjab - 04,20,ST,Semi-Urban
+305,Punjab - 05,20,General,Urban
+306,Punjab - 06,20,General,Urban
+307,Punjab - 07,20,General,Urban
+308,Punjab - 08,20,General,Urban
+309,Punjab - 09,20,General,Semi-Urban
+310,Punjab - 10,20,General,Rural
+311,Punjab - 11,20,General,Rural
+312,Punjab - 12,20,General,Rural
+313,Punjab - 13,20,General,Urban
+314,Rajasthan - 01,21,ST,Urban
+315,Rajasthan - 02,21,General,Rural
+316,Rajasthan - 03,21,SC,Urban
+317,Rajasthan - 04,21,General,Urban
+318,Rajasthan - 05,21,General,Rural
+319,Rajasthan - 06,21,ST,Semi-Urban
+320,Rajasthan - 07,21,SC,Urban
+321,Rajasthan - 08,21,General,Rural
+322,Rajasthan - 09,21,SC,Rural
+323,Rajasthan - 10,21,General,Urban
+324,Rajasthan - 11,21,General,Semi-Urban
+325,Rajasthan - 12,21,SC,Semi-Urban
+326,Rajasthan - 13,21,ST,Urban
+327,Rajasthan - 14,21,General,Urban
+328,Rajasthan - 15,21,General,Rural
+329,Rajasthan - 16,21,ST,Rural
+330,Rajasthan - 17,21,General,Semi-Urban
+331,Rajasthan - 18,21,General,Rural
+332,Rajasthan - 19,21,General,Semi-Urban
+333,Rajasthan - 20,21,General,Semi-Urban
+334,Rajasthan - 21,21,General,Rural
+335,Rajasthan - 22,21,General,Urban
+336,Rajasthan - 23,21,General,Rural
+337,Rajasthan - 24,21,General,Urban
+338,Rajasthan - 25,21,General,Rural
+339,Sikkim - 01,22,General,Urban
+340,Tamil Nadu - 01,23,General,Urban
+341,Tamil Nadu - 02,23,General,Rural
+342,Tamil Nadu - 03,23,ST,Rural
+343,Tamil Nadu - 04,23,SC,Rural
+344,Tamil Nadu - 05,23,General,Urban
+345,Tamil Nadu - 06,23,ST,Rural
+346,Tamil Nadu - 07,23,General,Urban
+347,Tamil Nadu - 08,23,General,Rural
+348,Tamil Nadu - 09,23,General,Urban
+349,Tamil Nadu - 10,23,General,Semi-Urban
+350,Tamil Nadu - 11,23,General,Urban
+351,Tamil Nadu - 12,23,General,Rural
+352,Tamil Nadu - 13,23,General,Urban
+353,Tamil Nadu - 14,23,SC,Rural
+354,Tamil Nadu - 15,23,General,Urban
+355,Tamil Nadu - 16,23,ST,Rural
+356,Tamil Nadu - 17,23,SC,Urban
+357,Tamil Nadu - 18,23,General,Semi-Urban
+358,Tamil Nadu - 19,23,General,Semi-Urban
+359,Tamil Nadu - 20,23,General,Urban
+360,Tamil Nadu - 21,23,General,Rural
+361,Tamil Nadu - 22,23,General,Semi-Urban
+362,Tamil Nadu - 23,23,General,Rural
+363,Tamil Nadu - 24,23,General,Semi-Urban
+364,Tamil Nadu - 25,23,General,Urban
+365,Tamil Nadu - 26,23,General,Rural
+366,Tamil Nadu - 27,23,SC,Semi-Urban
+367,Tamil Nadu - 28,23,General,Semi-Urban
+368,Tamil Nadu - 29,23,ST,Rural
+369,Tamil Nadu - 30,23,General,Semi-Urban
+370,Tamil Nadu - 31,23,General,Urban
+371,Tamil Nadu - 32,23,General,Rural
+372,Tamil Nadu - 33,23,General,Rural
+373,Tamil Nadu - 34,23,General,Urban
+374,Tamil Nadu - 35,23,General,Rural
+375,Tamil Nadu - 36,23,ST,Urban
+376,Tamil Nadu - 37,23,ST,Urban
+377,Tamil Nadu - 38,23,General,Semi-Urban
+378,Tamil Nadu - 39,23,SC,Rural
+379,Telangana - 01,24,General,Rural
+380,Telangana - 02,24,General,Semi-Urban
+381,Telangana - 03,24,General,Rural
+382,Telangana - 04,24,SC,Urban
+383,Telangana - 05,24,General,Semi-Urban
+384,Telangana - 06,24,SC,Urban
+385,Telangana - 07,24,General,Urban
+386,Telangana - 08,24,ST,Urban
+387,Telangana - 09,24,General,Semi-Urban
+388,Telangana - 10,24,General,Urban
+389,Telangana - 11,24,ST,Rural
+390,Telangana - 12,24,General,Rural
+391,Telangana - 13,24,General,Urban
+392,Telangana - 14,24,General,Semi-Urban
+393,Telangana - 15,24,ST,Rural
+394,Telangana - 16,24,ST,Urban
+395,Telangana - 17,24,General,Rural
+396,Tripura - 01,25,ST,Semi-Urban
+397,Tripura - 02,25,General,Urban
+398,Uttar Pradesh - 01,26,General,Rural
+399,Uttar Pradesh - 02,26,ST,Urban
+400,Uttar Pradesh - 03,26,SC,Rural
+401,Uttar Pradesh - 04,26,SC,Semi-Urban
+402,Uttar Pradesh - 05,26,General,Rural
+403,Uttar Pradesh - 06,26,General,Rural
+404,Uttar Pradesh - 07,26,SC,Urban
+405,Uttar Pradesh - 08,26,General,Semi-Urban
+406,Uttar Pradesh - 09,26,General,Urban
+407,Uttar Pradesh - 10,26,General,Rural
+408,Uttar Pradesh - 11,26,General,Semi-Urban
+409,Uttar Pradesh - 12,26,SC,Semi-Urban
+410,Uttar Pradesh - 13,26,General,Urban
+411,Uttar Pradesh - 14,26,General,Rural
+412,Uttar Pradesh - 15,26,General,Rural
+413,Uttar Pradesh - 16,26,General,Rural
+414,Uttar Pradesh - 17,26,General,Rural
+415,Uttar Pradesh - 18,26,General,Semi-Urban
+416,Uttar Pradesh - 19,26,General,Urban
+417,Uttar Pradesh - 20,26,SC,Urban
+418,Uttar Pradesh - 21,26,General,Rural
+419,Uttar Pradesh - 22,26,General,Urban
+420,Uttar Pradesh - 23,26,General,Urban
+421,Uttar Pradesh - 24,26,General,Semi-Urban
+422,Uttar Pradesh - 25,26,General,Rural
+423,Uttar Pradesh - 26,26,General,Semi-Urban
+424,Uttar Pradesh - 27,26,General,Urban
+425,Uttar Pradesh - 28,26,SC,Rural
+426,Uttar Pradesh - 29,26,ST,Urban
+427,Uttar Pradesh - 30,26,General,Semi-Urban
+428,Uttar Pradesh - 31,26,SC,Semi-Urban
+429,Uttar Pradesh - 32,26,General,Urban
+430,Uttar Pradesh - 33,26,General,Urban
+431,Uttar Pradesh - 34,26,ST,Rural
+432,Uttar Pradesh - 35,26,ST,Rural
+433,Uttar Pradesh - 36,26,SC,Rural
+434,Uttar Pradesh - 37,26,General,Semi-Urban
+435,Uttar Pradesh - 38,26,ST,Urban
+436,Uttar Pradesh - 39,26,General,Rural
+437,Uttar Pradesh - 40,26,General,Rural
+438,Uttar Pradesh - 41,26,General,Urban
+439,Uttar Pradesh - 42,26,General,Rural
+440,Uttar Pradesh - 43,26,General,Urban
+441,Uttar Pradesh - 44,26,General,Rural
+442,Uttar Pradesh - 45,26,General,Urban
+443,Uttar Pradesh - 46,26,General,Urban
+444,Uttar Pradesh - 47,26,SC,Rural
+445,Uttar Pradesh - 48,26,General,Urban
+446,Uttar Pradesh - 49,26,General,Rural
+447,Uttar Pradesh - 50,26,General,Urban
+448,Uttar Pradesh - 51,26,General,Rural
+449,Uttar Pradesh - 52,26,General,Urban
+450,Uttar Pradesh - 53,26,General,Semi-Urban
+451,Uttar Pradesh - 54,26,General,Rural
+452,Uttar Pradesh - 55,26,General,Rural
+453,Uttar Pradesh - 56,26,SC,Semi-Urban
+454,Uttar Pradesh - 57,26,General,Urban
+455,Uttar Pradesh - 58,26,General,Urban
+456,Uttar Pradesh - 59,26,General,Semi-Urban
+457,Uttar Pradesh - 60,26,General,Semi-Urban
+458,Uttar Pradesh - 61,26,General,Semi-Urban
+459,Uttar Pradesh - 62,26,General,Urban
+460,Uttar Pradesh - 63,26,General,Rural
+461,Uttar Pradesh - 64,26,General,Semi-Urban
+462,Uttar Pradesh - 65,26,General,Rural
+463,Uttar Pradesh - 66,26,General,Rural
+464,Uttar Pradesh - 67,26,General,Urban
+465,Uttar Pradesh - 68,26,General,Semi-Urban
+466,Uttar Pradesh - 69,26,General,Rural
+467,Uttar Pradesh - 70,26,SC,Semi-Urban
+468,Uttar Pradesh - 71,26,General,Urban
+469,Uttar Pradesh - 72,26,ST,Semi-Urban
+470,Uttar Pradesh - 73,26,General,Urban
+471,Uttar Pradesh - 74,26,ST,Rural
+472,Uttar Pradesh - 75,26,ST,Rural
+473,Uttar Pradesh - 76,26,SC,Urban
+474,Uttar Pradesh - 77,26,SC,Urban
+475,Uttar Pradesh - 78,26,General,Semi-Urban
+476,Uttar Pradesh - 79,26,SC,Urban
+477,Uttar Pradesh - 80,26,General,Rural
+478,Uttarakhand - 01,27,General,Rural
+479,Uttarakhand - 02,27,General,Urban
+480,Uttarakhand - 03,27,General,Semi-Urban
+481,Uttarakhand - 04,27,General,Rural
+482,Uttarakhand - 05,27,SC,Urban
+483,West Bengal - 01,28,SC,Urban
+484,West Bengal - 02,28,General,Rural
+485,West Bengal - 03,28,General,Rural
+486,West Bengal - 04,28,General,Rural
+487,West Bengal - 05,28,General,Rural
+488,West Bengal - 06,28,General,Rural
+489,West Bengal - 07,28,General,Rural
+490,West Bengal - 08,28,General,Urban
+491,West Bengal - 09,28,SC,Semi-Urban
+492,West Bengal - 10,28,General,Urban
+493,West Bengal - 11,28,General,Urban
+494,West Bengal - 12,28,General,Rural
+495,West Bengal - 13,28,General,Rural
+496,West Bengal - 14,28,General,Urban
+497,West Bengal - 15,28,General,Urban
+498,West Bengal - 16,28,General,Semi-Urban
+499,West Bengal - 17,28,General,Urban
+500,West Bengal - 18,28,General,Rural
+501,West Bengal - 19,28,ST,Urban
+502,West Bengal - 20,28,SC,Semi-Urban
+503,West Bengal - 21,28,General,Semi-Urban
+504,West Bengal - 22,28,General,Semi-Urban
+505,West Bengal - 23,28,General,Semi-Urban
+506,West Bengal - 24,28,ST,Urban
+507,West Bengal - 25,28,SC,Semi-Urban
+508,West Bengal - 26,28,General,Rural
+509,West Bengal - 27,28,SC,Urban
+510,West Bengal - 28,28,SC,Urban
+511,West Bengal - 29,28,SC,Urban
+512,West Bengal - 30,28,General,Semi-Urban
+513,West Bengal - 31,28,General,Urban
+514,West Bengal - 32,28,General,Rural
+515,West Bengal - 33,28,General,Urban
+516,West Bengal - 34,28,General,Semi-Urban
+517,West Bengal - 35,28,General,Semi-Urban
+518,West Bengal - 36,28,General,Semi-Urban
+519,West Bengal - 37,28,General,Rural
+520,West Bengal - 38,28,General,Rural
+521,West Bengal - 39,28,SC,Rural
+522,West Bengal - 40,28,General,Semi-Urban
+523,West Bengal - 41,28,General,Semi-Urban
+524,West Bengal - 42,28,General,Rural
+525,Andaman and Nicobar Islands - 01,29,SC,Urban
+526,Chandigarh - 01,30,ST,Rural
+527,Dadra and Nagar Haveli and Daman and Diu - 01,31,General,Semi-Urban
+528,Dadra and Nagar Haveli and Daman and Diu - 02,31,General,Urban
+529,Delhi - 01,32,General,Urban
+530,Delhi - 02,32,SC,Urban
+531,Delhi - 03,32,General,Semi-Urban
+532,Delhi - 04,32,General,Rural
+533,Delhi - 05,32,General,Urban
+534,Delhi - 06,32,General,Urban
+535,Delhi - 07,32,General,Rural
+536,Jammu and Kashmir - 01,33,General,Semi-Urban
+537,Jammu and Kashmir - 02,33,General,Urban
+538,Jammu and Kashmir - 03,33,General,Urban
+539,Jammu and Kashmir - 04,33,General,Rural
+540,Jammu and Kashmir - 05,33,General,Rural
+541,Ladakh - 01,34,General,Rural
+542,Lakshadweep - 01,35,General,Urban
+543,Puducherry - 01,36,General,Rural
